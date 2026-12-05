@@ -2,6 +2,11 @@ test_backup_hash_delta (test_center.CoreTests.test_backup_hash_delta) ... ok
 test_bridge_path_guard (test_center.CoreTests.test_bridge_path_guard) ... ok
 test_classification (test_center.CoreTests.test_classification) ... ok
 test_evidence_gate (test_center.CoreTests.test_evidence_gate) ... ok
+test_archive_only_known_hash (test_hotfix.HotfixTests.test_archive_only_known_hash) ... ok
+test_flat_acp_compat (test_hotfix.HotfixTests.test_flat_acp_compat) ... ok
+test_integrity_delta_preserves_guard (test_hotfix.HotfixTests.test_integrity_delta_preserves_guard) ... ok
+test_nested_acp_events (test_hotfix.HotfixTests.test_nested_acp_events) ... ok
+test_suppress_thought_and_token_spam (test_hotfix.HotfixTests.test_suppress_thought_and_token_spam) ... ok
 test_bounded (test_scheduler.SchedulerTests.test_bounded) ... ok
 test_cold_start (test_scheduler.SchedulerTests.test_cold_start) ... ok
 test_eligibility (test_scheduler.SchedulerTests.test_eligibility) ... ok
@@ -26,7 +31,9 @@ test_evidence_path_guard (test_team.TeamTests.test_evidence_path_guard) ... ok
 test_evidence_tamper_holds (test_team.TeamTests.test_evidence_tamper_holds) ... ok
 test_final_dependency_gate (test_team.TeamTests.test_final_dependency_gate) ... ok
 test_grouped_backends (test_team.TeamTests.test_grouped_backends) ... ok
-test_install_preserves_state (test_team.TeamTests.test_install_preserves_state) ... Development Center installed: /tmp/tmpu5fd7hx1/Automation/DevelopmentCenter
+test_install_preserves_state (test_team.TeamTests.test_install_preserves_state) ... Archived interrupted scratch: known.py
+Unrecognized version retained, do not run without review: other.py
+Development Center installed: /tmp/tmpgo7f5eor/Automation/DevelopmentCenter
 ok
 test_instruction_change_invalidates_candidate (test_team.TeamTests.test_instruction_change_invalidates_candidate) ... ok
 test_interrupted_recovery_requires_confirmation (test_team.TeamTests.test_interrupted_recovery_requires_confirmation) ... ok
@@ -56,6 +63,8 @@ test_raw_command_preserves_cmd_quote_pair (test_windows_cli.WindowsAdapterTests.
 test_real_windows_batch_with_space_path_and_stdin (test_windows_cli.WindowsAdapterTests.test_real_windows_batch_with_space_path_and_stdin) ... skipped 'Actual Windows cmd.exe unavailable on this platform'
 
 ----------------------------------------------------------------------
-Ran 55 tests in 2.208s
+Ran 60 tests in 2.208s
 
 OK (skipped=1)
+
+Replay of supplied Kiro log: {'[tool START]': 53, '[tool IN_PROGRESS]': 63, '[tool COMPLETED]': 44, '[tool FAILED]': 9}; expected 53 tool starts. PASS.

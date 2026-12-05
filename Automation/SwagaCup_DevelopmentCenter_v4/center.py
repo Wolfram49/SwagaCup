@@ -24,7 +24,7 @@ def gui(root):
     import tkinter as tk
     from tkinter import ttk, messagebox
     from tkinter.scrolledtext import ScrolledText
-    app=tk.Tk();app.title('SwagaCup Development Center v4.0 Preview');app.geometry('1180x800'); app.minsize(850,580)
+    app=tk.Tk();app.title('SwagaCup Development Center v4.0 Preview 1.1');app.geometry('1180x800'); app.minsize(850,580)
     events=queue.Queue();stop=threading.Event();emergency=threading.Event();active=None
     path=tk.StringVar(value=str(root));allow=tk.BooleanVar(value=False); count=tk.StringVar(value='0'); wait_enabled=tk.BooleanVar(value=True); architect=tk.BooleanVar(value=True); timeout=tk.StringVar(value='45'); idle=tk.StringVar(value='12')
     config=Path(root)/'Automation/DevelopmentCenter/ui_config.json'
@@ -115,7 +115,7 @@ def gui(root):
         tick[0]+=1
         if tick[0]%10==0:
             try:
-                state=json.loads((Path(path.get())/'Automation/DevelopmentCenter/state.json').read_text(encoding='utf8')); rec=state.get('tasks',{}); done=sum(v.get('status')=='reviewed' for v in rec.values()); blocked=sum(v.get('status')=='blocked' for v in rec.values()); inf=state.get('inflight',{}); bar['value']=done; summary.set(f'Проверено агентами: {done}/{len(TASKS)} | Заблокировано: {blocked} | '+ (f"{inf.get('task')} / {inf.get('role')} / {inf.get('agent')}" if inf else 'нет активного вызова'))
+                state=json.loads((Path(path.get())/'Automation/DevelopmentCenter/state.json').read_text(encoding='utf8')); rec=state.get('tasks',{}); done=sum(v.get('status')=='reviewed' for v in rec.values()); blocked=sum(v.get('status')=='blocked' for v in rec.values()); inf=state.get('inflight',{}); bar['value']=done; hold=(Path(path.get())/'Automation/DevelopmentCenter/recovery.json').exists(); running=bool(active and active.is_alive()); label='SAFETY HOLD — требуется восстановление' if hold else 'работает' if running else 'остановлено'; summary.set(f'Проверено агентами: {done}/{len(TASKS)} | Заблокировано: {blocked} | '+label+ (f" | {inf.get('task')} / {inf.get('role')} / {inf.get('agent')}" if inf else ''))
             except (OSError,ValueError,AttributeError):pass
         for _ in range(150):
             try:s=events.get_nowait()

@@ -88,19 +88,42 @@ def args_for(name,exe,prompt,model=None):
     if name=='Claude-compatible':return [exe,'--print','--permission-mode','bypassPermissions','--output-format','stream-json','--verbose',prompt],''
     raise ValueError(name)
 
-def display_line(line):
+def display_line(line, calls=None):
+    """Render public tool events, including Kiro v3 ACP's nested data.update."""
     try: d=json.loads(line)
     except (ValueError,TypeError):return line[:1200]
     if not isinstance(d,dict):return ''
-    kind=d.get('type',d.get('event','')); u=d.get('update',{})
+    kind=d.get('type',d.get('event','')); data=d.get('data',{})
+    if not isinstance(data,dict):data={}
+    u=d.get('update') or data.get('update') or {}
     if not isinstance(u,dict):u={}
     subtype=u.get('sessionUpdate','')
-    if subtype=='tool_call_update':return '[tool] '+str(u.get('title',''))+' '+str(u.get('status',''))
-    if subtype=='tool_call':return '[tool] '+str(u.get('title',''))
-    if subtype in ('agent_message_chunk','agent_thought_chunk'):
-        c=u.get('content',{});return str(c.get('text',''))[:1200] if isinstance(c,dict) else ''
+    if subtype in ('tool_call','tool_call_update'):
+        ident=str(u.get('toolCallId','')); raw=u.get('rawInput') or {}
+        if not isinstance(raw,dict):raw={}
+        title=u.get('title') or (calls or {}).get(ident) or 'Tool'
+        if calls is not None and ident and u.get('title'):calls[ident]=title
+        if subtype=='tool_call':
+            path=raw.get('path'); desc=raw.get('description')
+            detail=path or desc or ''
+            return '[tool START] '+str(title)+(' | '+str(detail)[:500] if detail and detail!=title else '')
+        status=str(u.get('status',''))
+        if status in ('completed','failed','cancelled','in_progress'):
+            output=u.get('rawOutput')
+            code=output.get('exitCode') if isinstance(output,dict) else None
+            return '[tool '+status.upper()+'] '+str(title)+(f' | exit={code}' if isinstance(code,int) else '')
+        return ''
+    if subtype=='agent_message_chunk':
+        # Chunked Kiro messages are preserved in agent.log; avoid token-by-token UI spam.
+        return '' if kind=='sessionUpdate' else str((u.get('content') or {}).get('text',''))[:1200]
+    if subtype=='agent_thought_chunk':return ''
+    if kind=='runStarted':return '[CLI] Run started'
+    if kind=='runFinished':return '[CLI] Run finished (not proof of task success)'
     if kind in ('error','turn.failed','result','step_finish'):return str(d.get('error',d.get('result',kind)))[:1200]
     item=d.get('item',{});part=d.get('part',{})
+    if isinstance(item,dict) and item.get('type')=='reasoning':return ''
+    if isinstance(item,dict) and item.get('type') in ('command_execution','file_change','mcp_tool_call'):
+        return '[tool] '+str(item.get('type'))+' '+str(item.get('status',kind))
     for obj in (item,part,d):
         if isinstance(obj,dict) and isinstance(obj.get('text'),str):return obj['text'][:1200]
     return ''
