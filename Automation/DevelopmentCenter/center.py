@@ -1,4 +1,4 @@
-"""SwagaCup Development Center v3.1 Team: local sequential CLI orchestration."""
+"""SwagaCup Development Center v4.0 Preview: local sequential CLI orchestration."""
 from __future__ import annotations
 import argparse
 import hashlib
@@ -24,13 +24,14 @@ def gui(root):
     import tkinter as tk
     from tkinter import ttk, messagebox
     from tkinter.scrolledtext import ScrolledText
-    app=tk.Tk();app.title('SwagaCup Development Center v3.1 Team');app.geometry('1180x800'); app.minsize(850,580)
+    app=tk.Tk();app.title('SwagaCup Development Center v4.0 Preview');app.geometry('1180x800'); app.minsize(850,580)
     events=queue.Queue();stop=threading.Event();emergency=threading.Event();active=None
     path=tk.StringVar(value=str(root));allow=tk.BooleanVar(value=False); count=tk.StringVar(value='0'); wait_enabled=tk.BooleanVar(value=True); architect=tk.BooleanVar(value=True); timeout=tk.StringVar(value='45'); idle=tk.StringVar(value='12')
     config=Path(root)/'Automation/DevelopmentCenter/ui_config.json'
     try: saved=json.loads(config.read_text(encoding='utf8'))
     except (OSError,ValueError):saved={}
-    picks={n:tk.BooleanVar(value=n in saved.get('providers',['Kiro']) and bool(agents.locate(n))) for n in agents.SPECS}
+    mode=tk.StringVar(value=saved.get('mode','AUTO'))
+    picks={n:tk.BooleanVar(value=n in saved.get('providers',list(agents.SPECS)) and bool(agents.locate(n))) for n in agents.SPECS}
     model_vars={n:tk.StringVar(value=saved.get('models',{}).get(n,agents.DEFAULT_MODELS[n])) for n in ('OpenCode','Kilo')}
     header=ttk.Frame(app,padding=12);header.pack(fill='x');ttk.Label(header,text='SwagaCup • автономная разработка',font=('Segoe UI',16,'bold')).pack(anchor='w');ttk.Entry(header,textvariable=path).pack(fill='x',pady=6)
     tools=ttk.Frame(header);tools.pack(fill='x');
@@ -40,7 +41,8 @@ def gui(root):
         ttk.Label(options,text=n+' model:').pack(side='left');ttk.Entry(options,textvariable=var,width=32).pack(side='left',padx=3)
     tools=ttk.Frame(header);tools.pack(fill='x')
     ttk.Label(tools,text='Макс. вызовов (0 = непрерывно):').pack(side='left',padx=8);ttk.Entry(tools,textvariable=count,width=5).pack(side='left')
-    ttk.Label(tools,text='Тайм-аут мин:').pack(side='left',padx=(15,2));ttk.Entry(tools,textvariable=timeout,width=4).pack(side='left');ttk.Label(tools,text='Без вывода мин:').pack(side='left',padx=(15,2));ttk.Entry(tools,textvariable=idle,width=4).pack(side='left');ttk.Checkbutton(tools,text='Архитектор сложных задач',variable=architect).pack(side='left',padx=8)
+    ttk.Label(tools,text='Тайм-аут мин:').pack(side='left',padx=(15,2));ttk.Entry(tools,textvariable=timeout,width=4).pack(side='left');ttk.Label(tools,text='Без вывода мин:').pack(side='left',padx=(15,2));ttk.Entry(tools,textvariable=idle,width=4).pack(side='left');ttk.Checkbutton(tools,text='Помощники SWARM',variable=architect).pack(side='left',padx=8)
+    route=ttk.Frame(header);route.pack(fill='x');ttk.Label(route,text='Режим:').pack(side='left');ttk.Combobox(route,textvariable=mode,values=('AUTO','BEST','SWARM'),state='readonly',width=12).pack(side='left',padx=5);ttk.Label(route,text='AUTO: лучший агент / параллельный анализ сложных задач').pack(side='left')
     ttk.Checkbutton(header,text='Разрешаю выбранным CLI выполнять команды и редактировать файлы без подтверждений (широкий доступ).',variable=allow).pack(anchor='w',pady=4)
     ttk.Checkbutton(header,text='Ждать восстановления доступности агентов (повтор после локального cooldown)',variable=wait_enabled).pack(anchor='w')
     ttk.Label(header,text='Запускай без администратора, если это возможно. Не запускай другие агенты одновременно.').pack(anchor='w')
@@ -68,10 +70,10 @@ def gui(root):
         try: n=int(count.get()); tm=int(timeout.get()); im=int(idle.get()); assert 0<=n<=1000 and 5<=tm<=240 and 2<=im<=tm
         except Exception:messagebox.showwarning('Циклы','Вызовы 0–1000, тайм-аут 5–240 мин, без вывода 2–тайм-аут мин.');return
         if not messagebox.askyesno('Запуск','Все выбранные агенты настроены на бесплатную квоту или разрешённые тобой кредиты? Автопополнение отключено? Остальные агенты остановлены, редактор сохранён? CLI получат широкие права и могут передавать код облачным провайдерам. Продолжить?'):return
-        save_notes();stop.clear();emergency.clear(); r=Path(path.get());providers=[k for k,v in picks.items() if v.get()]; wait=wait_enabled.get(); models={k:v.get().strip() for k,v in model_vars.items()}; use_arch=architect.get()
-        write_json(r/'Automation/DevelopmentCenter/ui_config.json',{'providers':providers,'models':models})
+        save_notes();stop.clear();emergency.clear(); r=Path(path.get());providers=[k for k,v in picks.items() if v.get()]; wait=wait_enabled.get(); models={k:v.get().strip() for k,v in model_vars.items()}; use_arch=architect.get(); route_mode=mode.get()
+        write_json(r/'Automation/DevelopmentCenter/ui_config.json',{'providers':providers,'models':models,'mode':route_mode})
         def work():
-            try:Runner(r,emit,stop,providers,n,wait,models,use_arch,tm,im,emergency).run()
+            try:Runner(r,emit,stop,providers,n,wait,models,use_arch,tm,im,emergency,mode=route_mode).run()
             except Exception as e:emit('STOP: '+str(e))
             finally:events.put(None)
         start_btn.config(state='disabled');active=threading.Thread(target=work,daemon=True);active.start()

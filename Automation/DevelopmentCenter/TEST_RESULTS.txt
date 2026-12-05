@@ -1,0 +1,61 @@
+test_backup_hash_delta (test_center.CoreTests.test_backup_hash_delta) ... ok
+test_bridge_path_guard (test_center.CoreTests.test_bridge_path_guard) ... ok
+test_classification (test_center.CoreTests.test_classification) ... ok
+test_evidence_gate (test_center.CoreTests.test_evidence_gate) ... ok
+test_bounded (test_scheduler.SchedulerTests.test_bounded) ... ok
+test_cold_start (test_scheduler.SchedulerTests.test_cold_start) ... ok
+test_eligibility (test_scheduler.SchedulerTests.test_eligibility) ... ok
+test_failure_not_rewarded_for_speed (test_scheduler.SchedulerTests.test_failure_not_rewarded_for_speed) ... ok
+test_faster_accepted_wins (test_scheduler.SchedulerTests.test_faster_accepted_wins) ... ok
+test_model_role_specific (test_scheduler.SchedulerTests.test_model_role_specific) ... ok
+test_retains_winner (test_scheduler.SchedulerTests.test_retains_winner) ... ok
+test_upgrade_not_double_counted (test_scheduler.SchedulerTests.test_upgrade_not_double_counted) ... ok
+test_allowlist (test_swarm.SwarmTests.test_allowlist) ... ok
+test_best_skips (test_swarm.SwarmTests.test_best_skips) ... ok
+test_parallel_workers (test_swarm.SwarmTests.test_parallel_workers) ... ok
+test_parse_agent_messages_only (test_swarm.SwarmTests.test_parse_agent_messages_only) ... ok
+test_sandbox_arguments (test_swarm.SwarmTests.test_sandbox_arguments) ... ok
+test_simple_auto (test_swarm.SwarmTests.test_simple_auto) ... ok
+test_actual_changes_and_registry (test_team.TeamTests.test_actual_changes_and_registry) ... ok
+test_architect_handoff (test_team.TeamTests.test_architect_handoff) ... ok
+test_backup_integrity (test_team.TeamTests.test_backup_integrity) ... ok
+test_candidate_hash_tamper (test_team.TeamTests.test_candidate_hash_tamper) ... ok
+test_cli_arguments (test_team.TeamTests.test_cli_arguments) ... ok
+test_editor_dirty_stops (test_team.TeamTests.test_editor_dirty_stops) ... ok
+test_evidence_path_guard (test_team.TeamTests.test_evidence_path_guard) ... ok
+test_evidence_tamper_holds (test_team.TeamTests.test_evidence_tamper_holds) ... ok
+test_final_dependency_gate (test_team.TeamTests.test_final_dependency_gate) ... ok
+test_grouped_backends (test_team.TeamTests.test_grouped_backends) ... ok
+test_install_preserves_state (test_team.TeamTests.test_install_preserves_state) ... Development Center installed: /tmp/tmpu5fd7hx1/Automation/DevelopmentCenter
+ok
+test_instruction_change_invalidates_candidate (test_team.TeamTests.test_instruction_change_invalidates_candidate) ... ok
+test_interrupted_recovery_requires_confirmation (test_team.TeamTests.test_interrupted_recovery_requires_confirmation) ... ok
+test_legacy_migration (test_team.TeamTests.test_legacy_migration) ... ok
+test_lock_exclusive (test_team.TeamTests.test_lock_exclusive) ... ok
+test_no_progress_bounded (test_team.TeamTests.test_no_progress_bounded) ... ok
+test_quota_switch_and_review (test_team.TeamTests.test_quota_switch_and_review) ... ok
+test_readonly_mutation_holds (test_team.TeamTests.test_readonly_mutation_holds) ... ok
+test_registry_bridge_path_guard (test_team.TeamTests.test_registry_bridge_path_guard) ... ok
+test_review_binds_candidate (test_team.TeamTests.test_review_binds_candidate) ... ok
+test_single_provider_cannot_self_review (test_team.TeamTests.test_single_provider_cannot_self_review) ... ok
+test_stale_recovery (test_team.TeamTests.test_stale_recovery) ... ok
+test_strict_manifest_and_fresh_evidence (test_team.TeamTests.test_strict_manifest_and_fresh_evidence) ... ok
+test_subprocess_capture (test_team.TeamTests.test_subprocess_capture) ... ok
+test_subprocess_timeout (test_team.TeamTests.test_subprocess_timeout) ... ok
+test_swarm_manager_handoff (test_team.TeamTests.test_swarm_manager_handoff) ... ok
+test_swarm_mutation_holds_before_writer (test_team.TeamTests.test_swarm_mutation_holds_before_writer) ... ok
+test_team_review_repair_same_task (test_team.TeamTests.test_team_review_repair_same_task) ... ok
+test_timeout_holds (test_team.TeamTests.test_timeout_holds) ... ok
+test_toolbox_graph (test_team.TeamTests.test_toolbox_graph) ... ok
+test_ansi_help (test_windows_cli.WindowsAdapterTests.test_ansi_help) ... ok
+test_confirmed_codex_and_copilot_args (test_windows_cli.WindowsAdapterTests.test_confirmed_codex_and_copilot_args) ... ok
+test_diagnostic_subprocess (test_windows_cli.WindowsAdapterTests.test_diagnostic_subprocess) ... ok
+test_help_exact_flags_and_error_reason (test_windows_cli.WindowsAdapterTests.test_help_exact_flags_and_error_reason) ... ok
+test_no_shell_metacharacters_or_prompt_injection (test_windows_cli.WindowsAdapterTests.test_no_shell_metacharacters_or_prompt_injection) ... ok
+test_raw_command_preserves_cmd_quote_pair (test_windows_cli.WindowsAdapterTests.test_raw_command_preserves_cmd_quote_pair) ... ok
+test_real_windows_batch_with_space_path_and_stdin (test_windows_cli.WindowsAdapterTests.test_real_windows_batch_with_space_path_and_stdin) ... skipped 'Actual Windows cmd.exe unavailable on this platform'
+
+----------------------------------------------------------------------
+Ran 55 tests in 2.208s
+
+OK (skipped=1)
