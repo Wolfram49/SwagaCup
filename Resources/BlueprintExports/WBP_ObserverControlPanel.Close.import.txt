@@ -1,0 +1,23 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_ComponentBoundEvent Name="K2Node_ComponentBoundEvent_SWG_CloseObserverSettings"
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=8FD87E2DE0B34AD3BD99CFFFE7D25AFB
+   DelegatePropertyName="OnClicked"
+   DelegateOwnerClass="/Script/CoreUObject.Class'/Script/UMG.Button'"
+   ComponentPropertyName="CloseSettingsButton"
+   EventReference=(MemberParent="/Script/CoreUObject.Package'/Script/UMG'",MemberName="OnButtonClickedEvent__DelegateSignature")
+   bInternalEvent=True
+   CustomFunctionName="BndEvt__WBP_ObserverControlPanel_CloseSettingsButton_K2Node_ComponentBoundEvent_5_OnButtonClickedEvent__DelegateSignature"
+   CustomProperties Pin (PinId=198E353FDF624D05ABFF54C6B2FF05E4,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=CAA7E0942C7E465899AE37867C733575,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RemoveObserverSettingsPanel 00158C2FA41B4CE9BEBEF60FC58FC1B2,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_RemoveObserverSettingsPanel"
+   NodePosX=400
+   NodePosY=0
+   NodeGuid=BE9D523D40A543C5AAB8E12080F5F375
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.Widget'",MemberName="RemoveFromParent")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=AA64A38CB68045948E3A3B4D1A0630CF,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.Widget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=00158C2FA41B4CE9BEBEF60FC58FC1B2,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_ComponentBoundEvent_SWG_CloseObserverSettings CAA7E0942C7E465899AE37867C733575,),)
+   CustomProperties Pin (PinId=F929BF17EEB748D28A670F5EEDB27C5B,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object

@@ -1,0 +1,517 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_Event Name="K2Node_Event_0" ExportPath="/Script/BlueprintGraph.K2Node_Event'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_Event_0'"
+
+   EventReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="ReceiveBeginPlay")
+
+   bOverrideFunction=True
+
+   EnabledState=Disabled
+
+   bCommentBubblePinned=True
+
+   bCommentBubbleVisible=True
+
+   NodeComment="Этот узел отключен и не будет вызываться.\nПеретащите контакты, чтобы построить функционал."
+
+   NodeGuid=C75F70BD4ED27C0832DA49BCE16F2FCB
+
+   CustomProperties Pin (PinId=AC68D6F84CC956782887E2AEB3311C85,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="ReceiveBeginPlay"),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=4C9AB16149020A8122026AB7C4EF194F,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_Event Name="K2Node_Event_1" ExportPath="/Script/BlueprintGraph.K2Node_Event'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_Event_1'"
+
+   EventReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="ReceiveActorBeginOverlap")
+
+   bOverrideFunction=True
+
+   NodePosY=208
+
+   EnabledState=Disabled
+
+   bCommentBubblePinned=True
+
+   bCommentBubbleVisible=True
+
+   NodeComment="Этот узел отключен и не будет вызываться.\nПеретащите контакты, чтобы построить функционал."
+
+   NodeGuid=8B6CB56A4ADDDB779FABD2898DB19A0B
+
+   CustomProperties Pin (PinId=1AE921EB454B137D5D68979A29AA982A,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="ReceiveActorBeginOverlap"),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=E9AA872E4CA48B6AC729D0A9F87695E5,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=DDCC412644F1B53F65F9128AC7ADEB53,PinName="OtherActor",PinToolTip="Other Actor\nActor Ссылка на объект",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_Event Name="K2Node_Event_2" ExportPath="/Script/BlueprintGraph.K2Node_Event'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_Event_2'"
+
+   EventReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="ReceiveTick")
+
+   bOverrideFunction=True
+
+   NodePosY=416
+
+   EnabledState=Disabled
+
+   bCommentBubblePinned=True
+
+   bCommentBubbleVisible=True
+
+   NodeComment="Этот узел отключен и не будет вызываться.\nПеретащите контакты, чтобы построить функционал."
+
+   NodeGuid=13366E8B44BAD18CFAF9DDB41DF98886
+
+   CustomProperties Pin (PinId=CF11B40F40135C7BF26DCFB6E5AD5B20,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="ReceiveTick"),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=37CF664243DEA1054B7C60BB7AFE256E,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=C19A08704915B7E561EA178C023A0B85,PinName="DeltaSeconds",PinToolTip="Delta Seconds\nПлавающее значение (с одиночной точностью)",Direction="EGPD_Output",PinType.PinCategory="real",PinType.PinSubCategory="float",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="0.0",AutogeneratedDefaultValue="0.0",PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CustomEvent Name="K2Node_CustomEvent_BuildObserverEntry" ExportPath="/Script/BlueprintGraph.K2Node_CustomEvent'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_CustomEvent_BuildObserverEntry'"
+
+   CustomFunctionName="BuildObserverEntry"
+
+   NodePosX=336
+
+   NodePosY=64
+
+   NodeGuid=4951DFFF47E56274BE0CAB9F27D46704
+
+   CustomProperties Pin (PinId=B13B1BBE2AB04A279AE040707C4E5824,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(MemberParent="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager_C'",MemberName="BuildObserverEntry",MemberGuid=4951DFFF47E56274BE0CAB9F27D46704),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=33BDB223B2824302AD6DCC6BECBF6AA9,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_IfThenElse_ServerOnly BD8D12E7EBDD4EF5B8665744780B105A,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=2A2EFEC1A430441F8DC289305FF0C378,PinName="KillerState",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerState'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CallFunction_ValidKiller 08932D61409344C79F6017BC18DEA5F2,K2Node_CallFunction_NameKiller BAFADABE2B154B368F7EA889BF5FB821,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=04D07C76532D42DAA024D3650EDD67AA,PinName="VictimState",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerState'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CallFunction_ValidVictim 7CBD6D323C1A4A308C4DB9DC7C1D3C61,K2Node_CallFunction_NameVictim 3729E452F7EB426C911D129C7F416C28,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=454DEAD9E64347EFA047C6A76F6808CF,PinName="KillerTeam",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_MakeStruct_ObserverEntry0 7A63BBB6896549C8BEEAA49D4AD0024E,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=8A995C98AECD4E029529D37F0F760B9A,PinName="VictimTeam",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_MakeStruct_ObserverEntry0 AEC7DA0F3DB84BDBA5CB4BC1032F5D93,K2Node_MakeStruct_ObserverEntry1 24920290EBF04BEDBE943050F43AF82A,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=9626C025F3934089BF4ACDA8FE052FAF,PinName="EventType",Direction="EGPD_Output",PinType.PinCategory="byte",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_MakeStruct_ObserverEntry0 115CE098DEC043A996C68D22530A84BE,K2Node_MakeStruct_ObserverEntry1 77BEFB37E5FC4EE78011E486BD2946BE,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=CD6FAA9CC629436FA7FDB8DB4FF9F571,PinName="WeaponClass",Direction="EGPD_Output",PinType.PinCategory="softclass",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQEquipableItem'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_MakeStruct_ObserverEntry0 42794E768CDA40F59C59A17D9F5076C6,K2Node_MakeStruct_ObserverEntry1 738306E831EA4D91A252684D62CEE07F,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=8C0A245C4A964CB29187C215A396D3A0,PinName="WeaponName",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_MakeStruct_ObserverEntry0 B1A72F231DFB44A2A7B15848DABF940C,K2Node_MakeStruct_ObserverEntry1 AF7725C1F0B942A9B02E22ABF7D817D5,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties UserDefinedPin (PinName="KillerState",PinType=(PinCategory="object",PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerState'"),DesiredPinDirection=EGPD_Output)
+
+   CustomProperties UserDefinedPin (PinName="VictimState",PinType=(PinCategory="object",PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerState'"),DesiredPinDirection=EGPD_Output)
+
+   CustomProperties UserDefinedPin (PinName="KillerTeam",PinType=(PinCategory="int"),DesiredPinDirection=EGPD_Output)
+
+   CustomProperties UserDefinedPin (PinName="VictimTeam",PinType=(PinCategory="int"),DesiredPinDirection=EGPD_Output)
+
+   CustomProperties UserDefinedPin (PinName="EventType",PinType=(PinCategory="byte"),DesiredPinDirection=EGPD_Output)
+
+   CustomProperties UserDefinedPin (PinName="WeaponClass",PinType=(PinCategory="softclass",PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQEquipableItem'"),DesiredPinDirection=EGPD_Output)
+
+   CustomProperties UserDefinedPin (PinName="WeaponName",PinType=(PinCategory="text"),DesiredPinDirection=EGPD_Output)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_Authority" ExportPath="/Script/BlueprintGraph.K2Node_CallFunction'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_CallFunction_Authority'"
+
+   bDefaultsToPureFunc=True
+
+   FunctionReference=(MemberName="HasAuthority",bSelfContext=True)
+
+   NodePosX=336
+
+   NodePosY=336
+
+   NodeGuid=372C2CFC46D313448A3043B940F17BE1
+
+   CustomProperties Pin (PinId=55D433A9ED844CE5A4AA5B2CE3E8EA64,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=DA09142470EC4C8087A97EF845FB155B,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="false",AutogeneratedDefaultValue="false",LinkedTo=(K2Node_IfThenElse_ServerOnly F36377885ADD404A8A731F554B892CCF,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_ServerOnly" ExportPath="/Script/BlueprintGraph.K2Node_IfThenElse'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_IfThenElse_ServerOnly'"
+
+   NodePosX=640
+
+   NodePosY=64
+
+   NodeGuid=2D2520474A59E9007E107383BAF93C89
+
+   CustomProperties Pin (PinId=BD8D12E7EBDD4EF5B8665744780B105A,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CustomEvent_BuildObserverEntry 33BDB223B2824302AD6DCC6BECBF6AA9,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=F36377885ADD404A8A731F554B892CCF,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="true",AutogeneratedDefaultValue="true",LinkedTo=(K2Node_CallFunction_Authority DA09142470EC4C8087A97EF845FB155B,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=7CBF9F64B28D4069857D34D26510A98B,PinName="then",PinFriendlyName=NSLOCTEXT("K2Node", "true", "true"),Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_IfThenElse_CheckVictim 138C2D6E0F36416FAD87086C7E274762,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=EF409BBD249D45EF9281730A59BED0E5,PinName="else",PinFriendlyName=NSLOCTEXT("K2Node", "false", "false"),Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_ValidVictim" ExportPath="/Script/BlueprintGraph.K2Node_CallFunction'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_CallFunction_ValidVictim'"
+
+   bDefaultsToPureFunc=True
+
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",MemberName="IsValid")
+
+   NodePosX=640
+
+   NodePosY=320
+
+   NodeGuid=F404464244C8339A21D876A6DBE2E2AF
+
+   CustomProperties Pin (PinId=947ADD7D249C47DC955793D5623D8072,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultObject="/Script/Engine.Default__KismetSystemLibrary",PersistentGuid=00000000000000000000000000000000,bHidden=True,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=7CBD6D323C1A4A308C4DB9DC7C1D3C61,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=True,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CustomEvent_BuildObserverEntry 04D07C76532D42DAA024D3650EDD67AA,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=265539A9E12145909C761B0E7F854479,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="false",AutogeneratedDefaultValue="false",LinkedTo=(K2Node_IfThenElse_CheckVictim FD82ACD6323E4F0EA6086F2616164B6A,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_CheckVictim" ExportPath="/Script/BlueprintGraph.K2Node_IfThenElse'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_IfThenElse_CheckVictim'"
+
+   NodePosX=928
+
+   NodePosY=64
+
+   NodeGuid=6F21EA58415487600C2BADA66505C572
+
+   CustomProperties Pin (PinId=138C2D6E0F36416FAD87086C7E274762,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_IfThenElse_ServerOnly 7CBF9F64B28D4069857D34D26510A98B,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=FD82ACD6323E4F0EA6086F2616164B6A,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="true",AutogeneratedDefaultValue="true",LinkedTo=(K2Node_CallFunction_ValidVictim 265539A9E12145909C761B0E7F854479,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=E81440267D424BA0B8483CCDA18F1B20,PinName="then",PinFriendlyName=NSLOCTEXT("K2Node", "true", "true"),Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_IfThenElse_CheckKiller 28DDE17A4CC14F678FA8773635D63B6A,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=3603E10C539F425AA8F11C80C2420255,PinName="else",PinFriendlyName=NSLOCTEXT("K2Node", "false", "false"),Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_NameVictim" ExportPath="/Script/BlueprintGraph.K2Node_CallFunction'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_CallFunction_NameVictim'"
+
+   bDefaultsToPureFunc=True
+
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.PlayerState'",MemberName="GetPlayerName")
+
+   NodePosX=736
+
+   NodePosY=544
+
+   NodeGuid=E96B58254DF3897ED7546E9292722BE5
+
+   CustomProperties Pin (PinId=3729E452F7EB426C911D129C7F416C28,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerState'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CustomEvent_BuildObserverEntry 04D07C76532D42DAA024D3650EDD67AA,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=6A627F336B2547978E984496E4840912,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CallFunction_TextVictim 5C54A873F28E4A4CAD1253867FC1D5B0,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_TextVictim" ExportPath="/Script/BlueprintGraph.K2Node_CallFunction'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_CallFunction_TextVictim'"
+
+   bDefaultsToPureFunc=True
+
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",MemberName="Conv_StringToText")
+
+   NodePosX=960
+
+   NodePosY=544
+
+   NodeGuid=B340073E4C97EA9287100DB199CBD713
+
+   CustomProperties Pin (PinId=018D4EFFC09B45D2993366CFB36471C8,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultObject="/Script/Engine.Default__KismetTextLibrary",PersistentGuid=00000000000000000000000000000000,bHidden=True,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=5C54A873F28E4A4CAD1253867FC1D5B0,PinName="InString",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CallFunction_NameVictim 6A627F336B2547978E984496E4840912,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=7F1B41CDD29343BC9B837AC1BA51B76F,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_MakeStruct_ObserverEntry0 DCACF942EF7C4179B42BA93887DE3F48,K2Node_MakeStruct_ObserverEntry1 9E3F541DF9B44825AB0BCC263225448C,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_ValidKiller" ExportPath="/Script/BlueprintGraph.K2Node_CallFunction'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_CallFunction_ValidKiller'"
+
+   bDefaultsToPureFunc=True
+
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",MemberName="IsValid")
+
+   NodePosX=928
+
+   NodePosY=320
+
+   NodeGuid=931DBCD94990A2EA238031BF19A1790F
+
+   CustomProperties Pin (PinId=D4C2F6965976446BB6D0E8285B8BD81E,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultObject="/Script/Engine.Default__KismetSystemLibrary",PersistentGuid=00000000000000000000000000000000,bHidden=True,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=08932D61409344C79F6017BC18DEA5F2,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=True,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CustomEvent_BuildObserverEntry 2A2EFEC1A430441F8DC289305FF0C378,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=C1D0DE4A9F4C47C692EF8D9122658D11,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="false",AutogeneratedDefaultValue="false",LinkedTo=(K2Node_IfThenElse_CheckKiller E6212293C0494D6E850171073859D1C0,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_CheckKiller" ExportPath="/Script/BlueprintGraph.K2Node_IfThenElse'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_IfThenElse_CheckKiller'"
+
+   NodePosX=1232
+
+   NodePosY=64
+
+   NodeGuid=FAA3C64A452F358A4E2DD6BFEA72162D
+
+   CustomProperties Pin (PinId=28DDE17A4CC14F678FA8773635D63B6A,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_IfThenElse_CheckVictim E81440267D424BA0B8483CCDA18F1B20,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=E6212293C0494D6E850171073859D1C0,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="true",AutogeneratedDefaultValue="true",LinkedTo=(K2Node_CallFunction_ValidKiller C1D0DE4A9F4C47C692EF8D9122658D11,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=966E7F31009E4145B1881E6D35D108EF,PinName="then",PinFriendlyName=NSLOCTEXT("K2Node", "true", "true"),Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_VariableSet_SaveEntry0 EFEC1850A4FE41028587F0E8B6271D7E,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=80192CC86A1B49319FE8834B522A72C6,PinName="else",PinFriendlyName=NSLOCTEXT("K2Node", "false", "false"),Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_VariableSet_SaveEntry1 DD7C18CAA6254B608D4FFFDAA1703DD3,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_NameKiller" ExportPath="/Script/BlueprintGraph.K2Node_CallFunction'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_CallFunction_NameKiller'"
+
+   bDefaultsToPureFunc=True
+
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.PlayerState'",MemberName="GetPlayerName")
+
+   NodePosX=1040
+
+   NodePosY=544
+
+   NodeGuid=15EE86C442F32412DB79B7BE0970A52E
+
+   CustomProperties Pin (PinId=BAFADABE2B154B368F7EA889BF5FB821,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerState'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CustomEvent_BuildObserverEntry 2A2EFEC1A430441F8DC289305FF0C378,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=F791946ED1AA49E9BE54792FDC41E3D8,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CallFunction_TextKiller D9438F5B29E04CF1BB47631846C419C9,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_TextKiller" ExportPath="/Script/BlueprintGraph.K2Node_CallFunction'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_CallFunction_TextKiller'"
+
+   bDefaultsToPureFunc=True
+
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",MemberName="Conv_StringToText")
+
+   NodePosX=1248
+
+   NodePosY=544
+
+   NodeGuid=E9AF07D34AF636A59B62B185079A58A0
+
+   CustomProperties Pin (PinId=6E28646648F9495BB4386EE0D4C990C2,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultObject="/Script/Engine.Default__KismetTextLibrary",PersistentGuid=00000000000000000000000000000000,bHidden=True,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=D9438F5B29E04CF1BB47631846C419C9,PinName="InString",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CallFunction_NameKiller F791946ED1AA49E9BE54792FDC41E3D8,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=D5C24540C38842DDB3A4448337F2DCDC,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_MakeStruct_ObserverEntry0 FD623B5E979E499C9B34EEFE1105A7C6,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_NewEntryId0" ExportPath="/Script/BlueprintGraph.K2Node_CallFunction'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_CallFunction_NewEntryId0'"
+
+   bDefaultsToPureFunc=True
+
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetGuidLibrary'",MemberName="NewGuid")
+
+   NodePosX=1296
+
+   NodePosY=256
+
+   NodeGuid=0D0728494F08504283FD33B79CD4F8C0
+
+   CustomProperties Pin (PinId=8E3AB879460347A7B6F4EC515344A1BF,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetGuidLibrary'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultObject="/Script/Engine.Default__KismetGuidLibrary",PersistentGuid=00000000000000000000000000000000,bHidden=True,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=222C4454DD7B4B3B910D54224E674357,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Guid'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_MakeStruct_ObserverEntry0 5EF2B021BBC24C6EAE269748CFCF7B15,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_MakeStruct Name="K2Node_MakeStruct_ObserverEntry0" ExportPath="/Script/BlueprintGraph.K2Node_MakeStruct'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_MakeStruct_ObserverEntry0'"
+
+   bMadeAfterOverridePinRemoval=True
+
+   ShowPinForProperties(0)=(PropertyName="EntryId_2_4C2AA88F41E6B1A9513D87BA9C72BEA2",PropertyFriendlyName="EntryId",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(1)=(PropertyName="EventType_5_20D1EAC94B998D37D3E613A5FEBD6175",PropertyFriendlyName="EventType",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(2)=(PropertyName="KillerName_23_E16253E04E12F6EC81ED30911E5F5640",PropertyFriendlyName="KillerName",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(3)=(PropertyName="VictimName_22_0C3C0550464861F57B3A2A95E2CF16FD",PropertyFriendlyName="VictimName",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(4)=(PropertyName="KillerTeam_13_DD92AE204540A445EEBF53BF2F71820E",PropertyFriendlyName="KillerTeam",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(5)=(PropertyName="VictimTeam_15_31D795FB4D491CF081A383BA646DA495",PropertyFriendlyName="VictimTeam",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(6)=(PropertyName="HasKiller_18_E6D70B6A44D93391993E4B9A555A33B6",PropertyFriendlyName="HasKiller",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(7)=(PropertyName="WeaponName_21_017DFA5242AD125F39E603BB42DBC6D3",PropertyFriendlyName="WeaponName",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(8)=(PropertyName="WeaponClass_28_F5809F21438DADD569B9678DD4A1AB24",PropertyFriendlyName="WeaponClass",bShowPin=True,bCanToggleVisibility=True)
+
+   StructType="/Script/CoreUObject.UserDefinedStruct'/SwagaCup/Killfeed/ST_ObserverFeedEntry.ST_ObserverFeedEntry'"
+
+   NodePosX=1536
+
+   NodePosY=256
+
+   AdvancedPinDisplay=Hidden
+
+   NodeGuid=0D8F7D454F60FBFF9C9C0FA47CA6698C
+
+   CustomProperties Pin (PinId=0863314501CA4589A94A29F5DF0EE3F5,PinName="ST_ObserverFeedEntry",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.UserDefinedStruct'/SwagaCup/Killfeed/ST_ObserverFeedEntry.ST_ObserverFeedEntry'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_VariableSet_SaveEntry0 38667AC18C154AA9AB1293A364FE3338,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=5EF2B021BBC24C6EAE269748CFCF7B15,PinName="EntryId_2_4C2AA88F41E6B1A9513D87BA9C72BEA2",PinFriendlyName=INVTEXT("EntryId"),PinToolTip="Entry Id\nGuid Структура",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Guid'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="00000000000000000000000000000000",AutogeneratedDefaultValue="00000000000000000000000000000000",LinkedTo=(K2Node_CallFunction_NewEntryId0 222C4454DD7B4B3B910D54224E674357,),PersistentGuid=4C2AA88F41E6B1A9513D87BA9C72BEA2,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=115CE098DEC043A996C68D22530A84BE,PinName="EventType_5_20D1EAC94B998D37D3E613A5FEBD6175",PinFriendlyName=INVTEXT("EventType"),PinToolTip="Event Type\nБайт",PinType.PinCategory="byte",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="0",AutogeneratedDefaultValue="0",LinkedTo=(K2Node_CustomEvent_BuildObserverEntry 9626C025F3934089BF4ACDA8FE052FAF,),PersistentGuid=20D1EAC94B998D37D3E613A5FEBD6175,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=FD623B5E979E499C9B34EEFE1105A7C6,PinName="KillerName_23_E16253E04E12F6EC81ED30911E5F5640",PinFriendlyName=INVTEXT("KillerName"),PinToolTip="Killer Name\nТекст",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CallFunction_TextKiller D5C24540C38842DDB3A4448337F2DCDC,),PersistentGuid=E16253E04E12F6EC81ED30911E5F5640,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=DCACF942EF7C4179B42BA93887DE3F48,PinName="VictimName_22_0C3C0550464861F57B3A2A95E2CF16FD",PinFriendlyName=INVTEXT("VictimName"),PinToolTip="Victim Name\nТекст",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CallFunction_TextVictim 7F1B41CDD29343BC9B837AC1BA51B76F,),PersistentGuid=0C3C0550464861F57B3A2A95E2CF16FD,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=7A63BBB6896549C8BEEAA49D4AD0024E,PinName="KillerTeam_13_DD92AE204540A445EEBF53BF2F71820E",PinFriendlyName=INVTEXT("KillerTeam"),PinToolTip="Killer Team\nЦелое число",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="0",AutogeneratedDefaultValue="0",LinkedTo=(K2Node_CustomEvent_BuildObserverEntry 454DEAD9E64347EFA047C6A76F6808CF,),PersistentGuid=DD92AE204540A445EEBF53BF2F71820E,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=AEC7DA0F3DB84BDBA5CB4BC1032F5D93,PinName="VictimTeam_15_31D795FB4D491CF081A383BA646DA495",PinFriendlyName=INVTEXT("VictimTeam"),PinToolTip="Victim Team\nЦелое число",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="0",AutogeneratedDefaultValue="0",LinkedTo=(K2Node_CustomEvent_BuildObserverEntry 8A995C98AECD4E029529D37F0F760B9A,),PersistentGuid=31D795FB4D491CF081A383BA646DA495,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=D2C347D3695E47EE9477DF92D509A41A,PinName="HasKiller_18_E6D70B6A44D93391993E4B9A555A33B6",PinFriendlyName=INVTEXT("HasKiller"),PinToolTip="Has Killer\nБулево значение",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="true",AutogeneratedDefaultValue="False",PersistentGuid=E6D70B6A44D93391993E4B9A555A33B6,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=B1A72F231DFB44A2A7B15848DABF940C,PinName="WeaponName_21_017DFA5242AD125F39E603BB42DBC6D3",PinFriendlyName=INVTEXT("WeaponName"),PinToolTip="Weapon Name\nТекст",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CustomEvent_BuildObserverEntry 8C0A245C4A964CB29187C215A396D3A0,),PersistentGuid=017DFA5242AD125F39E603BB42DBC6D3,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=42794E768CDA40F59C59A17D9F5076C6,PinName="WeaponClass_28_F5809F21438DADD569B9678DD4A1AB24",PinFriendlyName=INVTEXT("WeaponClass"),PinToolTip="Weapon Class\nSQEquipable Item Мягкая ссылка на класс",PinType.PinCategory="softclass",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQEquipableItem'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CustomEvent_BuildObserverEntry CD6FAA9CC629436FA7FDB8DB4FF9F571,),PersistentGuid=F5809F21438DADD569B9678DD4A1AB24,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SaveEntry0" ExportPath="/Script/BlueprintGraph.K2Node_VariableSet'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_VariableSet_SaveEntry0'"
+
+   VariableReference=(MemberName="PendingObserverEntry",MemberGuid=A3D316D747EC0AE3832560B577EF71A0,bSelfContext=True)
+
+   NodePosX=1936
+
+   NodePosY=256
+
+   NodeGuid=E297C35C4640898FB346B39DD6A6BDDE
+
+   CustomProperties Pin (PinId=EFEC1850A4FE41028587F0E8B6271D7E,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_IfThenElse_CheckKiller 966E7F31009E4145B1881E6D35D108EF,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=764AA4FEA987452DB23966512FFDA719,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,LinkedTo=(K2Node_CallFunction_SWG_FindObserverControllers 12F98AA29FF24E828D712A282B8BB891,),)
+
+   CustomProperties Pin (PinId=38667AC18C154AA9AB1293A364FE3338,PinName="PendingObserverEntry",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.UserDefinedStruct'/SwagaCup/Killfeed/ST_ObserverFeedEntry.ST_ObserverFeedEntry'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_MakeStruct_ObserverEntry0 0863314501CA4589A94A29F5DF0EE3F5,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=FD1CFA57A7424B7F967F358CCE85E4E7,PinName="Output_Get",PinToolTip="Извлекает значение переменной, может использоваться вместо отдельного узла \"Получить\"",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.UserDefinedStruct'/SwagaCup/Killfeed/ST_ObserverFeedEntry.ST_ObserverFeedEntry'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=553F9BB0472F43C97E7555BB864D4DE5,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager_C'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=True,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_NewEntryId1" ExportPath="/Script/BlueprintGraph.K2Node_CallFunction'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_CallFunction_NewEntryId1'"
+
+   bDefaultsToPureFunc=True
+
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetGuidLibrary'",MemberName="NewGuid")
+
+   NodePosX=1296
+
+   NodePosY=736
+
+   NodeGuid=C9BBD130432F16A2D08A5D92A01A3B64
+
+   CustomProperties Pin (PinId=1AC4C322762143FEA8ADE87009BFCA8B,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetGuidLibrary'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultObject="/Script/Engine.Default__KismetGuidLibrary",PersistentGuid=00000000000000000000000000000000,bHidden=True,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=D82C891239A0461CA0F0E8D295160EB4,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Guid'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_MakeStruct_ObserverEntry1 4A8F406724C943EE8860FF372BBC1612,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_MakeStruct Name="K2Node_MakeStruct_ObserverEntry1" ExportPath="/Script/BlueprintGraph.K2Node_MakeStruct'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_MakeStruct_ObserverEntry1'"
+
+   bMadeAfterOverridePinRemoval=True
+
+   ShowPinForProperties(0)=(PropertyName="EntryId_2_4C2AA88F41E6B1A9513D87BA9C72BEA2",PropertyFriendlyName="EntryId",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(1)=(PropertyName="EventType_5_20D1EAC94B998D37D3E613A5FEBD6175",PropertyFriendlyName="EventType",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(2)=(PropertyName="KillerName_23_E16253E04E12F6EC81ED30911E5F5640",PropertyFriendlyName="KillerName",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(3)=(PropertyName="VictimName_22_0C3C0550464861F57B3A2A95E2CF16FD",PropertyFriendlyName="VictimName",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(4)=(PropertyName="KillerTeam_13_DD92AE204540A445EEBF53BF2F71820E",PropertyFriendlyName="KillerTeam",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(5)=(PropertyName="VictimTeam_15_31D795FB4D491CF081A383BA646DA495",PropertyFriendlyName="VictimTeam",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(6)=(PropertyName="HasKiller_18_E6D70B6A44D93391993E4B9A555A33B6",PropertyFriendlyName="HasKiller",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(7)=(PropertyName="WeaponName_21_017DFA5242AD125F39E603BB42DBC6D3",PropertyFriendlyName="WeaponName",bShowPin=True,bCanToggleVisibility=True)
+
+   ShowPinForProperties(8)=(PropertyName="WeaponClass_28_F5809F21438DADD569B9678DD4A1AB24",PropertyFriendlyName="WeaponClass",bShowPin=True,bCanToggleVisibility=True)
+
+   StructType="/Script/CoreUObject.UserDefinedStruct'/SwagaCup/Killfeed/ST_ObserverFeedEntry.ST_ObserverFeedEntry'"
+
+   NodePosX=1536
+
+   NodePosY=736
+
+   AdvancedPinDisplay=Hidden
+
+   NodeGuid=E3FEF4E5460D7ADBE88761ACB29851B5
+
+   CustomProperties Pin (PinId=E77428BA34254D0880CA89D2ADF09D2D,PinName="ST_ObserverFeedEntry",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.UserDefinedStruct'/SwagaCup/Killfeed/ST_ObserverFeedEntry.ST_ObserverFeedEntry'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_VariableSet_SaveEntry1 EEE0CF82E32A4378A15D60F82ECBDF4C,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=4A8F406724C943EE8860FF372BBC1612,PinName="EntryId_2_4C2AA88F41E6B1A9513D87BA9C72BEA2",PinFriendlyName=INVTEXT("EntryId"),PinToolTip="Entry Id\nGuid Структура",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Guid'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="00000000000000000000000000000000",AutogeneratedDefaultValue="00000000000000000000000000000000",LinkedTo=(K2Node_CallFunction_NewEntryId1 D82C891239A0461CA0F0E8D295160EB4,),PersistentGuid=4C2AA88F41E6B1A9513D87BA9C72BEA2,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=77BEFB37E5FC4EE78011E486BD2946BE,PinName="EventType_5_20D1EAC94B998D37D3E613A5FEBD6175",PinFriendlyName=INVTEXT("EventType"),PinToolTip="Event Type\nБайт",PinType.PinCategory="byte",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="0",AutogeneratedDefaultValue="0",LinkedTo=(K2Node_CustomEvent_BuildObserverEntry 9626C025F3934089BF4ACDA8FE052FAF,),PersistentGuid=20D1EAC94B998D37D3E613A5FEBD6175,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=897B25CD139541A4B252C8B56628C158,PinName="KillerName_23_E16253E04E12F6EC81ED30911E5F5640",PinFriendlyName=INVTEXT("KillerName"),PinToolTip="Killer Name\nТекст",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=E16253E04E12F6EC81ED30911E5F5640,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=9E3F541DF9B44825AB0BCC263225448C,PinName="VictimName_22_0C3C0550464861F57B3A2A95E2CF16FD",PinFriendlyName=INVTEXT("VictimName"),PinToolTip="Victim Name\nТекст",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CallFunction_TextVictim 7F1B41CDD29343BC9B837AC1BA51B76F,),PersistentGuid=0C3C0550464861F57B3A2A95E2CF16FD,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=2FD4F3EDC8E64DB7B9F432E29855F6CD,PinName="KillerTeam_13_DD92AE204540A445EEBF53BF2F71820E",PinFriendlyName=INVTEXT("KillerTeam"),PinToolTip="Killer Team\nЦелое число",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="0",AutogeneratedDefaultValue="0",PersistentGuid=DD92AE204540A445EEBF53BF2F71820E,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=24920290EBF04BEDBE943050F43AF82A,PinName="VictimTeam_15_31D795FB4D491CF081A383BA646DA495",PinFriendlyName=INVTEXT("VictimTeam"),PinToolTip="Victim Team\nЦелое число",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="0",AutogeneratedDefaultValue="0",LinkedTo=(K2Node_CustomEvent_BuildObserverEntry 8A995C98AECD4E029529D37F0F760B9A,),PersistentGuid=31D795FB4D491CF081A383BA646DA495,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=FBDF712DDC6A47838F6D8CA5FC8059B2,PinName="HasKiller_18_E6D70B6A44D93391993E4B9A555A33B6",PinFriendlyName=INVTEXT("HasKiller"),PinToolTip="Has Killer\nБулево значение",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="False",AutogeneratedDefaultValue="False",PersistentGuid=E6D70B6A44D93391993E4B9A555A33B6,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=AF7725C1F0B942A9B02E22ABF7D817D5,PinName="WeaponName_21_017DFA5242AD125F39E603BB42DBC6D3",PinFriendlyName=INVTEXT("WeaponName"),PinToolTip="Weapon Name\nТекст",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CustomEvent_BuildObserverEntry 8C0A245C4A964CB29187C215A396D3A0,),PersistentGuid=017DFA5242AD125F39E603BB42DBC6D3,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=738306E831EA4D91A252684D62CEE07F,PinName="WeaponClass_28_F5809F21438DADD569B9678DD4A1AB24",PinFriendlyName=INVTEXT("WeaponClass"),PinToolTip="Weapon Class\nSQEquipable Item Мягкая ссылка на класс",PinType.PinCategory="softclass",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQEquipableItem'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_CustomEvent_BuildObserverEntry CD6FAA9CC629436FA7FDB8DB4FF9F571,),PersistentGuid=F5809F21438DADD569B9678DD4A1AB24,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=True,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SaveEntry1" ExportPath="/Script/BlueprintGraph.K2Node_VariableSet'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager:EventGraph.K2Node_VariableSet_SaveEntry1'"
+
+   VariableReference=(MemberName="PendingObserverEntry",MemberGuid=A3D316D747EC0AE3832560B577EF71A0,bSelfContext=True)
+
+   NodePosX=1936
+
+   NodePosY=736
+
+   NodeGuid=B1472E4B47F86FB2FBA661B1C92031B2
+
+   CustomProperties Pin (PinId=DD7C18CAA6254B608D4FFFDAA1703DD3,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_IfThenElse_CheckKiller 80192CC86A1B49319FE8834B522A72C6,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=72B9B5D8ABCB4C6E96244B817E4EC798,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,LinkedTo=(K2Node_CallFunction_SWG_FindObserverControllers 12F98AA29FF24E828D712A282B8BB891,),)
+
+   CustomProperties Pin (PinId=EEE0CF82E32A4378A15D60F82ECBDF4C,PinName="PendingObserverEntry",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.UserDefinedStruct'/SwagaCup/Killfeed/ST_ObserverFeedEntry.ST_ObserverFeedEntry'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_MakeStruct_ObserverEntry1 E77428BA34254D0880CA89D2ADF09D2D,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=48E3EBE089BA42B4A381212D506F9B00,PinName="Output_Get",PinToolTip="Извлекает значение переменной, может использоваться вместо отдельного узла \"Получить\"",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.UserDefinedStruct'/SwagaCup/Killfeed/ST_ObserverFeedEntry.ST_ObserverFeedEntry'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+   CustomProperties Pin (PinId=504DF5F341E02A44D67062B21B4648FA,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverFeedManager.BP_ObserverFeedManager_C'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=True,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_FindObserverControllers"
+   NodePosX=1770
+   NodePosY=0
+   NodeGuid=8876DFEBD4184018B6D6F2607856A291
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.GameplayStatics'",MemberName="GetAllActorsOfClass")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=4FD568E02D91441094185097A81AF9B2,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.GameplayStatics'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=12F98AA29FF24E828D712A282B8BB891,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SaveEntry0 764AA4FEA987452DB23966512FFDA719,K2Node_VariableSet_SaveEntry1 72B9B5D8ABCB4C6E96244B817E4EC798,),)
+   CustomProperties Pin (PinId=E80A16420372492B83C5EFCD34B19923,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MacroInstance_SWG_SendToAllObservers 376C8BEF6D4540F6A579A4235B9EBFCE,),)
+   CustomProperties Pin (PinId=21A6A36DD0E7432D9043763CF0605FBC,PinName="WorldContextObject",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=4D0EA36D03B9419686E802D5F156AD5B,PinName="ActorClass",PinType.PinCategory="class",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultObject="/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C",)
+   CustomProperties Pin (PinId=2D3E4DFE95C2408F9B52B9CF668FFCEB,PinName="OutActors",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=Array,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MacroInstance_SWG_SendToAllObservers AFF49210EA174D7DAAFFABB8B0BE58E6,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_MacroInstance Name="K2Node_MacroInstance_SWG_SendToAllObservers"
+   NodePosX=2110
+   NodePosY=0
+   NodeGuid=E24EE40985854B4291D9E9EE916D7DFA
+   MacroGraphReference=(MacroGraph="/Script/Engine.EdGraph'/Engine/EditorBlueprintResources/StandardMacros.StandardMacros:ForEachLoop'",GraphBlueprint="/Script/Engine.Blueprint'/Engine/EditorBlueprintResources/StandardMacros.StandardMacros'",GraphGuid=99DBFD5540A796041F72A5A9DA655026)
+   CustomProperties Pin (PinId=376C8BEF6D4540F6A579A4235B9EBFCE,PinName="Exec",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_FindObserverControllers E80A16420372492B83C5EFCD34B19923,),)
+   CustomProperties Pin (PinId=AFF49210EA174D7DAAFFABB8B0BE58E6,PinName="Array",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=Array,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_FindObserverControllers 2D3E4DFE95C2408F9B52B9CF668FFCEB,),)
+   CustomProperties Pin (PinId=6C5711F6BE3B4310B5291D54B25BB9A3,PinName="LoopBody",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_GuardedDispatch D54BBCF5380540F2BC7BCEB37BF77E19,),)
+   CustomProperties Pin (PinId=ADAB722062624D9598A85875FDC2158E,PinName="Array Element",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_GuardedDispatch CB0FE35D82244123A2909606E0DE53D2,),)
+   CustomProperties Pin (PinId=9230E0DB160241D9B26CD62726C072EE,PinName="Array Index",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=75B10578ED374DD49DBA3359E90F0853,PinName="Completed",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_GuardedDispatch"
+   NodePosX=2480
+   NodePosY=0
+   NodeGuid=297F78D4C57743C3837D9F47C3CB8AB8
+   FunctionReference=(MemberParent="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",MemberName="Server_SendObserverEntry")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=CB0FE35D82244123A2909606E0DE53D2,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MacroInstance_SWG_SendToAllObservers ADAB722062624D9598A85875FDC2158E,),)
+   CustomProperties Pin (PinId=D54BBCF5380540F2BC7BCEB37BF77E19,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MacroInstance_SWG_SendToAllObservers 6C5711F6BE3B4310B5291D54B25BB9A3,),)
+   CustomProperties Pin (PinId=7C4EB35117DA4A57A39EFADFFC73633F,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=54EF6D456A714BFE92D505440F82EBF4,PinName="Entry",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.UserDefinedStruct'/SwagaCup/Killfeed/ST_ObserverFeedEntry.ST_ObserverFeedEntry'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadBuiltEntry CE23E9DB28D4446A8E5CFEF02BD3C6D4,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadBuiltEntry"
+   NodePosX=2110
+   NodePosY=245
+   NodeGuid=D2A47DE0D00D4D74A909A23993D59219
+   VariableReference=(bSelfContext=True,MemberName="PendingObserverEntry")
+   CustomProperties Pin (PinId=CE23E9DB28D4446A8E5CFEF02BD3C6D4,PinName="PendingObserverEntry",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.UserDefinedStruct'/SwagaCup/Killfeed/ST_ObserverFeedEntry.ST_ObserverFeedEntry'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_GuardedDispatch 54EF6D456A714BFE92D505440F82EBF4,),)
+End Object

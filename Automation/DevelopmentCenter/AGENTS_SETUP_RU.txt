@@ -1,0 +1,59 @@
+ПОДКЛЮЧЕНИЕ АГЕНТОВ (Windows, 5 декабря 2026)
+Устанавливай и авторизуй вручную; менеджер не хранит ключи. Закрой старые интерактивные агенты перед запуском команды разработки. Устанавливай только с официальных страниц. Для npm нужен Node.js (https://nodejs.org/). Если команда не найдена, открой новый PowerShell. Установка сама по себе не гарантирует бесплатный доступ.
+
+1. KIRO (уже установлен): https://kiro.dev/cli/
+kiro-cli login; kiro-cli chat. Выбери Sonnet 4.5 на Free. /usage. Отключи платный перерасход, если есть. Закрой CLI.
+
+2. ANTIGRAVITY: https://antigravity.google/download
+Официальная инструкция https://antigravity.google/docs/cli/getting-started
+PowerShell: irm https://antigravity.google/cli/install.ps1 | iex
+agy --version; agy. Войди личным Google аккаунтом, выбери бесплатную доступную модель, /usage. useG1Credits=false, не покупай кредиты.
+
+3. OPENCode: https://opencode.ai/docs/
+У тебя уже был установлен. opencode models; opencode. /connect, /models. Выбери модель с нулевой ценой входа/выхода. В менеджере введи точный ID, например opencode/deepseek-v4.1-flash-free, только если ещё доступен бесплатно. Платный fallback не используется менеджером. Новая версия должна поддерживать run --auto --format json --model. Если флагов нет, обнови по официальной инструкции; менеджер пропустит несовместимую версию. https://opencode.ai/docs/console/models
+
+4. KILO: https://kilo.ai/docs/code-with-ai/platforms/cli
+npm install -g @kilocode/cli
+kilo; /connect; /models → Auto Free. kilo models — найди полный идентификатор Auto Free и введи его в Center (предложен kilo/kilo-auto/free; проверь точное имя). Убедись, что small_model тоже бесплатна, см. https://kilo.ai/docs/getting-started/using-kilo-for-free . Не выбирай платные модели. Auto Free может направлять код провайдерам, которые логируют промпты и используют их для улучшения сервисов.
+
+5. GITHUB COPILOT: https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli
+npm install -g @github/copilot
+copilot; /login. Выбери Free. Доступность CLI и месячная квота зависят от аккаунта. Не включай платные перерасходы. https://docs.github.com/en/copilot/get-started/plans
+
+6. MISTRAL VIBE: https://docs.mistral.ai/vibe/code/cli/install-setup
+Если уже установлен uv: uv tool install mistral-vibe --python 3.12
+vibe; авторизуйся в Mistral Free, проверь доступ к Vibe Code, отключи pay-as-you-go. Для автоматизации может потребоваться API-ключ из Vibe Code; создавай/храни его только штатным способом. Менеджер не проверяет стоимость модели. https://mistral.ai/pricing/
+
+7. CLINE: https://github.com/cline/cline
+npm install -g cline
+cline auth; cline. Выбери модель с меткой FREE или свой бесплатный API/локальный сервер. Не оставляй платную модель по умолчанию. https://docs.cline.bot/core-workflows/task-management
+
+8. GEMINI CLI: https://github.com/google-gemini/gemini-cli
+npm install -g @google/gemini-cli
+gemini. Выбери доступную бесплатную авторизацию по документации; при необходимости бесплатный API key AI Studio без биллинга. Не активируй pay-as-you-go. https://geminicli.com/docs/resources/quota-and-pricing/ . Квоты Antigravity/Gemini могут быть связаны — не считать их гарантированно независимыми.
+
+9. FCC (уже установлен): https://github.com/Alishahryar1/free-claude-code
+Запусти fcc-server. Выбери бесплатные модели и убедись, что fallback тоже бесплатен; сервер должен слушать локальный интерфейс. fcc-codex --version. У FCC и других клиентов одного NVIDIA ключа общий лимит.
+
+10. CLAUDE-COMPATIBLE (fcc-claude): тот же FCC, не официальный платный Claude. Установи оригинальную программу Claude Code согласно https://code.claude.com/docs/en/setup, но подключай только через уже настроенный fcc-claude. fcc-claude --help. Не вводи платный Anthropic API key, если нужен только бесплатный режим. Не считать FCC и fcc-claude двумя независимыми моделями.
+
+11. QWEN CODE: https://github.com/QwenLM/qwen-code
+npm install -g @qwen-code/qwen-code
+qwen; /auth. Старая бесплатная Qwen OAuth квота прекращена 15.04.2026. Поэтому подключать только при наличии своего бесплатного API, предоплаченных токенов или локального провайдера; иначе оставить выключенным. https://github.com/QwenLM/qwen-code/blob/main/docs/users/configuration/auth.md
+
+12. CODEX (уже установлен, подписочная квота): codex login; codex. /status и https://chatgpt.com/settings/usage. Не покупай кредиты автоматически. Возвращай в команду после восстановления недельного лимита. https://developers.openai.com/codex/cli/
+
+ПОСЛЕ УСТАНОВКИ
+Закрой все интерактивные CLI. Перезапусти Center. Отметь настроенные бесплатные/квотные клиенты. Не включай те, где активирован платный биллинг, который не хочешь расходовать. Сначала 2–4 вызова с двумя разными агентами (разработчик + проверяющий), затем все агенты и 0 циклов по желанию. При несовместимой версии CLI будет пропущен, подробности в журнале. Реальная авторизация/модель проверяется первым запуском, а не только --help.
+
+V3: проверка флагов без задания: Check_Agents.cmd. Kiro запускается позиционным коротким промптом со ссылкой на UTF-8 файл задания. Официальные документы по headless:
+https://kiro.dev/docs/cli/headless/
+https://opencode.ai/docs/cli/commands/
+https://antigravity.google/docs/cli/headless/
+https://docs.github.com/en/copilot/how-tos/copilot-cli/automate-copilot-cli/run-cli-programmatically
+https://docs.mistral.ai/vibe/code/cli/work-with-cli
+https://geminicli.com/docs/cli/headless/
+https://qwenlm.github.io/qwen-code-docs/en/users/features/headless/
+https://kilo.ai/docs/code-with-ai/platforms/cli-reference
+https://github.com/cline/cline/blob/main/apps/cli/README.md
+Проверены описания отдельных headless флагов, не фактическая установка/доступ каждого аккаунта. Команды установки выше зависят от актуальной версии. Используй официальную инструкцию, если CLI изменился. Не переустанавливай существующие рабочие клиенты без причины.

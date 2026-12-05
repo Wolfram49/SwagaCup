@@ -1,0 +1,63 @@
+{
+  "turn": "8b254a19e2df4b738f3c516fa4023c3f",
+  "pie_session": "3-client Dedicated Server PIE on /SwagaCup/Maps/6x6/Gameplay_Layers/Depot/SWG_Depot_6x6",
+  "pie_startup": {
+    "task": "task-70",
+    "srv": 3,
+    "cli": 3,
+    "controller_class": "BP_ObserverController_C"
+  },
+  "capture_team1_progress": {
+    "task": "task-89",
+    "zone": {"pct": 0.6066665649414062, "own": 0, "cap": 1, "dir": 1},
+    "s_snap": "{x: 0.606667, y: 0.000000, z: 1.000000, w: 2.000000}",
+    "c_snap": "{x: 0.606667, y: 0.000000, z: 1.000000, w: 2.000000}",
+    "cap_text": "60%",
+    "cap_fill_w": 306.9732666015625,
+    "cap_team": 1,
+    "flag_tex": "T_caf_flag_medium"
+  },
+  "capture_team1_100_and_team2_neutralize": {
+    "task": "task-93",
+    "samples": [
+      {"label": "AT_100", "zone": {"pct": 1.0, "own": 1, "cap": 0, "dir": 1}, "c_snap": "{x: 1.000000, y: 1.000000, z: 0.000000, w: 2.000000}", "cap_text": "100%", "cap_team": 1, "flag_tex": "T_caf_flag_medium"},
+      {"label": "T+0", "zone": {"pct": 0.8, "own": 1, "cap": 2, "dir": 1}, "c_snap": "{x: 0.833333, y: 1.000000, z: 2.000000, w: 2.000000}", "cap_text": "83%", "cap_team": 1, "flag_tex": "T_caf_flag_medium"},
+      {"label": "T+1", "zone": {"pct": 0.633, "own": 1, "cap": 2, "dir": 1}, "c_snap": "{x: 0.633334, y: 1.000000, z: 2.000000, w: 2.000000}", "cap_text": "63%", "cap_team": 1, "flag_tex": "T_caf_flag_medium"},
+      {"label": "T+2", "zone": {"pct": 0.433, "own": 1, "cap": 2, "dir": 1}, "c_snap": "{x: 0.433334, y: 1.000000, z: 2.000000, w: 2.000000}", "cap_text": "43%", "cap_team": 1, "flag_tex": "T_caf_flag_medium"},
+      {"label": "T+3", "zone": {"pct": 0.233, "own": 1, "cap": 2, "dir": 1}, "c_snap": "{x: 0.266667, y: 1.000000, z: 2.000000, w: 2.000000}", "cap_text": "26%", "cap_team": 1, "flag_tex": "T_caf_flag_medium"}
+    ]
+  },
+  "capture_team2_progress_and_isolation": {
+    "task": "task-97",
+    "samples": [
+      {"label": "T2_0", "zone": {"pct": 0.167, "own": 0, "cap": 2, "dir": 2}, "c_snap": "{x: 0.166667, y: 0.000000, z: 2.000000, w: 3.000000}", "cap_text": "16%", "cap_fill_w": 84.3, "cap_team": 2, "flag_tex": "T_usa_flag_medium", "others_snaps": ["{x: 0, y: 0, z: 0, w: 0}", "{x: 0, y: 0, z: 0, w: 0}"], "others_sb": [false, false]},
+      {"label": "T2_1", "zone": {"pct": 0.367, "own": 0, "cap": 2, "dir": 2}, "c_snap": "{x: 0.366667, y: 0.000000, z: 2.000000, w: 3.000000}", "cap_text": "36%", "cap_fill_w": 185.5, "cap_team": 2, "flag_tex": "T_usa_flag_medium", "others_snaps": ["{x: 0, y: 0, z: 0, w: 0}", "{x: 0, y: 0, z: 0, w: 0}"], "others_sb": [false, false]},
+      {"label": "T2_2", "zone": {"pct": 0.567, "own": 0, "cap": 2, "dir": 2}, "c_snap": "{x: 0.533333, y: 0.000000, z: 2.000000, w: 3.000000}", "cap_text": "53%", "cap_fill_w": 269.9, "cap_team": 2, "flag_tex": "T_usa_flag_medium", "others_snaps": ["{x: 0, y: 0, z: 0, w: 0}", "{x: 0, y: 0, z: 0, w: 0}"], "others_sb": [false, false]},
+      {"label": "T2_3", "zone": {"pct": 0.733, "own": 0, "cap": 2, "dir": 2}, "c_snap": "{x: 0.733333, y: 0.000000, z: 2.000000, w: 3.000000}", "cap_text": "73%", "cap_fill_w": 371.1, "cap_team": 2, "flag_tex": "T_usa_flag_medium", "others_snaps": ["{x: 0, y: 0, z: 0, w: 0}", "{x: 0, y: 0, z: 0, w: 0}"], "others_sb": [false, false]}
+    ]
+  },
+  "camera_exit_and_authorized_remount": {
+    "task": "task-105",
+    "before_exit": {"s_cam": true, "c_cam": true, "s_snap": "{x: 1.0, y: 2.0, z: 0.0, w: 3.0}", "c_snap": "{x: 1.0, y: 2.0, z: 0.0, w: 3.0}", "has_sb": true, "sb_vp": true, "cap_text": "100%", "cap_team": 2, "flag_tex": "T_usa_flag_medium", "cap_pos": "{x: 0.0, y: 114.018723}"},
+    "after_exit": {"s_cam": false, "c_cam": false, "s_snap": "{x: 0.0, y: 0.0, z: 0.0, w: 0.0}", "c_snap": "{x: 0.0, y: 0.0, z: 0.0, w: 0.0}", "has_sb": false, "sb_vp": false},
+    "after_reentry": {"s_cam": true, "c_cam": true, "s_snap": "{x: 1.0, y: 2.0, z: 0.0, w: 3.0}", "c_snap": "{x: 1.0, y: 2.0, z: 0.0, w: 3.0}", "has_sb": true, "sb_vp": true, "cap_text": "100%", "cap_team": 2, "flag_tex": "T_usa_flag_medium", "cap_pos": "{x: 0.0, y: 114.018723}"}
+  },
+  "staging_and_revoke_checks": {
+    "task_118": {
+      "UMG_StagingTimerText": {"st_vis": "HIDDEN", "st_slot": "CanvasPanelSlot", "st_pos": "{x: 0.0, y: 104.0}", "st_anchors": "minimum (0.5, 0.0), maximum (0.5, 0.0)", "st_align": "{x: 0.5, y: 0.0}"},
+      "set_is_admin_false": {"s_admin": true, "c_admin": true, "note": "SQPlayerState.set_is_admin(False) did not revoke PIE admin status"}
+    },
+    "task_142_fresh_pie_staging": {
+      "srv_prep": true,
+      "cli_prep": true,
+      "has_started": true,
+      "has_lc": true,
+      "has_sb": true,
+      "cap_pos": "{x: 0.0, y: 114.018723}",
+      "finding": "CaptureModule remains at Y=114.018723 while team_preps_active=True (native UMG_StagingTimerText slot is at Y=104.0)"
+    },
+    "task_148_editor_disconnect": {
+      "error": "ConnectionResetError: WinError 10054 during deploy() while Admin Camera was active in staging; Unreal Editor process exited"
+    }
+  }
+}

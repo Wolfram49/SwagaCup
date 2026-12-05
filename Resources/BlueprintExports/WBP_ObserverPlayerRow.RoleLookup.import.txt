@@ -1,0 +1,102 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_CustomEvent Name="K2Node_CustomEvent_SWG_SetRosterRoleIcon"
+   NodePosX=-440
+   NodePosY=1020
+   NodeGuid=5A3C79E40C1A4F4EA030A00F6DD90868
+   CustomFunctionName="SetRosterRoleIcon"
+   CustomProperties UserDefinedPin (PinName="RoleKey",PinType=(PinCategory="name"),DesiredPinDirection=EGPD_Output)
+   CustomProperties Pin (PinId=55223936D6434A2F9B0A901C6C6BE95A,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=44D7EA54AF96434C8D6ED3E2026E8E35,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_GetDataTableRow_SWG_RosterRoleLookup C8F7852FB62B49E6A371BD61F2AE4AF5,),)
+   CustomProperties Pin (PinId=7F42CFF21FA64AE4A2C28F4B08115147,PinName="RoleKey",Direction="EGPD_Output",PinType.PinCategory="name",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_GetDataTableRow_SWG_RosterRoleLookup A2FF3B78022A422399FAD7495A1EBC87,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_GetDataTableRow Name="K2Node_GetDataTableRow_SWG_RosterRoleLookup"
+   NodePosX=-160
+   NodePosY=1020
+   NodeGuid=DBA7097D0F70449B997A03F89170484E
+   CustomProperties Pin (PinId=C8F7852FB62B49E6A371BD61F2AE4AF5,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CustomEvent_SWG_SetRosterRoleIcon 44D7EA54AF96434C8D6ED3E2026E8E35,),)
+   CustomProperties Pin (PinId=F64BD244A39041449636CE593C2D3F52,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_ValidTableRoleIcon D9FBEE9B01554069ACEA4568D4FD118C,),)
+   CustomProperties Pin (PinId=2A39284B9E054382B090B0C09B793F5D,PinName="RowNotFound",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_HideMissingTableRole 7C8A4718CE9746D4BFC495C7C3F8482E,),)
+   CustomProperties Pin (PinId=BF04D7ABC30F481C95DEC46043A8688E,PinName="DataTable",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.DataTable'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultObject="/SwagaCup/ObserverHUD/Data/DT_ObserverRoleIcons.DT_ObserverRoleIcons",)
+   CustomProperties Pin (PinId=A2FF3B78022A422399FAD7495A1EBC87,PinName="RowName",PinType.PinCategory="name",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CustomEvent_SWG_SetRosterRoleIcon 7F42CFF21FA64AE4A2C28F4B08115147,),)
+   CustomProperties Pin (PinId=4F294571CC6E4DA7A1C0A748AAC49A0C,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.UserDefinedStruct'/SwagaCup/Killfeed/ST_ObserverWeaponIconRow.ST_ObserverWeaponIconRow'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_BreakStruct_SWG_RosterIconFields 319CEC3781E740A99CFEA5D7F156A62D,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_BreakStruct Name="K2Node_BreakStruct_SWG_RosterIconFields"
+   NodePosX=100
+   NodePosY=1290
+   NodeGuid=BBF370FDA1F0410FAABAE016DA9B86E2
+   StructType="/Script/CoreUObject.UserDefinedStruct'/SwagaCup/Killfeed/ST_ObserverWeaponIconRow.ST_ObserverWeaponIconRow'"
+   bMadeAfterOverridePinRemoval=True
+   ShowPinForProperties(0)=(PropertyName="Texture_2_3F999CD9417CB785C67A6991CAB39E56",PropertyFriendlyName="Texture",bShowPin=True,bCanToggleVisibility=True)
+   CustomProperties Pin (PinId=319CEC3781E740A99CFEA5D7F156A62D,PinName="ST_ObserverWeaponIconRow",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.UserDefinedStruct'/SwagaCup/Killfeed/ST_ObserverWeaponIconRow.ST_ObserverWeaponIconRow'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_GetDataTableRow_SWG_RosterRoleLookup 4F294571CC6E4DA7A1C0A748AAC49A0C,),)
+   CustomProperties Pin (PinId=860E46246F404C09A8A730D51F1AD98C,PinName="Texture_2_3F999CD9417CB785C67A6991CAB39E56",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Texture2D'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_HasTableRoleTexture 3B3D50AB2C88434FA95C9C9300147547,K2Node_CallFunction_SWG_ApplyTableRoleIcon 3437726E43804126BC201C7749FCFDFA,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_RoleIconForTable"
+   NodePosX=380
+   NodePosY=1290
+   NodeGuid=2642DBC331544A86BCB7EFB09F116E9A
+   VariableReference=(bSelfContext=True,MemberName="RoleIcon")
+   CustomProperties Pin (PinId=08D0C64E36F24B1B895265A946A07227,PinName="RoleIcon",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.Image'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_ApplyTableRoleIcon 0D92A62AD81B4B8F931FD31915F22A8D,K2Node_CallFunction_SWG_ShowTableRoleIcon E946206F6A394EF484B35CA3EE5F68F6,K2Node_CallFunction_SWG_HideMissingTableRole E3717056C53F4C09BA5AAB8B4FFB563B,K2Node_CallFunction_SWG_HideEmptyTableRole D583C2F3282C425D9A3A950BC80847D0,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_HasTableRoleTexture"
+   NodePosX=355
+   NodePosY=1470
+   NodeGuid=2FDE36DFD15F4ED4B146067DD5F96EE9
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",MemberName="IsValid")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=14C71438BF7545599DC8AEDEFB9FE8B4,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=3B3D50AB2C88434FA95C9C9300147547,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_BreakStruct_SWG_RosterIconFields 860E46246F404C09A8A730D51F1AD98C,),)
+   CustomProperties Pin (PinId=1251E171BFF74A208B125B6D74965E6A,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_ValidTableRoleIcon 13D0AD55E1AA4285AF2899B1F05562A0,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_ValidTableRoleIcon"
+   NodePosX=450
+   NodePosY=1020
+   NodeGuid=76F3B90BE10D4669802E15C65EAC8900
+   CustomProperties Pin (PinId=D9FBEE9B01554069ACEA4568D4FD118C,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_GetDataTableRow_SWG_RosterRoleLookup F64BD244A39041449636CE593C2D3F52,),)
+   CustomProperties Pin (PinId=0AE12A7408F44DB6964EAAB5892547F6,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_ApplyTableRoleIcon 0F70E42E977440CCB5C9E2AAD28D2D6F,),)
+   CustomProperties Pin (PinId=13D0AD55E1AA4285AF2899B1F05562A0,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_HasTableRoleTexture 1251E171BFF74A208B125B6D74965E6A,),)
+   CustomProperties Pin (PinId=99DA78FE1E8B485684173AD421A1885F,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_HideEmptyTableRole 476A80D7BDF44500984F7B698DA18D09,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_ApplyTableRoleIcon"
+   NodePosX=740
+   NodePosY=1020
+   NodeGuid=5308B589A23D4D0FA222634EFD3CE7C7
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.Image'",MemberName="SetBrushFromTexture")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=0D92A62AD81B4B8F931FD31915F22A8D,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.Image'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_RoleIconForTable 08D0C64E36F24B1B895265A946A07227,),)
+   CustomProperties Pin (PinId=0F70E42E977440CCB5C9E2AAD28D2D6F,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_ValidTableRoleIcon 0AE12A7408F44DB6964EAAB5892547F6,),)
+   CustomProperties Pin (PinId=E77FEF49D3CB4474B7848E73FC439297,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_ShowTableRoleIcon 05F2136861C24A2180E1DE5CCEF70BCE,),)
+   CustomProperties Pin (PinId=3437726E43804126BC201C7749FCFDFA,PinName="Texture",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Texture2D'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_BreakStruct_SWG_RosterIconFields 860E46246F404C09A8A730D51F1AD98C,),)
+   CustomProperties Pin (PinId=F51AF5D9684C41EA85CE84BB23973035,PinName="bMatchSize",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="false",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_ShowTableRoleIcon"
+   NodePosX=2270
+   NodePosY=1020
+   NodeGuid=3345B16076EF4FC5AD7B65C3AD6FBCE1
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.Widget'",MemberName="SetVisibility")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=E946206F6A394EF484B35CA3EE5F68F6,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.Widget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_RoleIconForTable 08D0C64E36F24B1B895265A946A07227,),)
+   CustomProperties Pin (PinId=05F2136861C24A2180E1DE5CCEF70BCE,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_ApplyTableRoleIcon E77FEF49D3CB4474B7848E73FC439297,),)
+   CustomProperties Pin (PinId=53D336F0CB76462895FC6BAEB3A879ED,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=0ABFC3B4C2694D57A81C6724234AAADA,PinName="InVisibility",PinType.PinCategory="byte",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Enum'/Script/UMG.ESlateVisibility'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="HitTestInvisible",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_HideMissingTableRole"
+   NodePosX=2270
+   NodePosY=1190
+   NodeGuid=33C149568B704EAD9CA0312871920208
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.Widget'",MemberName="SetVisibility")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=E3717056C53F4C09BA5AAB8B4FFB563B,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.Widget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_RoleIconForTable 08D0C64E36F24B1B895265A946A07227,),)
+   CustomProperties Pin (PinId=7C8A4718CE9746D4BFC495C7C3F8482E,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_GetDataTableRow_SWG_RosterRoleLookup 2A39284B9E054382B090B0C09B793F5D,),)
+   CustomProperties Pin (PinId=98E808CDC580486484E94781D14CDD7D,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=7519B46026FE40ED8C24CA7FEF68B4F2,PinName="InVisibility",PinType.PinCategory="byte",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Enum'/Script/UMG.ESlateVisibility'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="Collapsed",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_HideEmptyTableRole"
+   NodePosX=2270
+   NodePosY=1360
+   NodeGuid=3A7ACA2C94C4460CA1C929BC3ADAEDB7
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.Widget'",MemberName="SetVisibility")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=D583C2F3282C425D9A3A950BC80847D0,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.Widget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_RoleIconForTable 08D0C64E36F24B1B895265A946A07227,),)
+   CustomProperties Pin (PinId=476A80D7BDF44500984F7B698DA18D09,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_ValidTableRoleIcon 99DA78FE1E8B485684173AD421A1885F,),)
+   CustomProperties Pin (PinId=41507759C0654068933B866EFC21E7ED,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=282BCC6A56AA42BCAF5B2DAB68479B0C,PinName="InVisibility",PinType.PinCategory="byte",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Enum'/Script/UMG.ESlateVisibility'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="Collapsed",)
+End Object

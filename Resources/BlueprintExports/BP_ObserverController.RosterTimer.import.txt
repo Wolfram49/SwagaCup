@@ -1,0 +1,41 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_StartLiveRosterClockAuthority"
+   NodePosX=0
+   NodePosY=105
+   NodeGuid=DFBC4D0F8AA549B18C9DC500ED3200E5
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="HasAuthority")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=C3C0C63F19154FE09EB646C1C0EC2EFA,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=F80FD2662826400BA38CDF0E98BEAB01,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_StartLiveRosterClockServerOnly 959A019D367B49EBB1FD891B16EFBB31,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_StartLiveRosterClockServerOnly"
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=D755462E6B084E8782C7722AB825B78B
+   CustomProperties Pin (PinId=31B097348B3545748B57F89D32D389B8,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=9053A8ABD732459F825B9AC1290E0CA7,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_ScheduleLiveRosterCollection CC642999B5C14BCEA9E0DCBBBC701F22,),)
+   CustomProperties Pin (PinId=959A019D367B49EBB1FD891B16EFBB31,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_StartLiveRosterClockAuthority F80FD2662826400BA38CDF0E98BEAB01,),)
+   CustomProperties Pin (PinId=0E68F8113692451792092A07D368059E,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_ScheduleLiveRosterCollection"
+   NodePosX=295
+   NodePosY=0
+   NodeGuid=BDE432E55ABA4F979E86E5029F7F864D
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",MemberName="K2_SetTimer")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=7680DBD2611543AA8E7F1D7D50014DAD,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=CC642999B5C14BCEA9E0DCBBBC701F22,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_StartLiveRosterClockServerOnly 9053A8ABD732459F825B9AC1290E0CA7,),)
+   CustomProperties Pin (PinId=C676475C7CCB4B15B420807A9720CFC5,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=C53DF8C39BEB4EFBB72D17DBF187A50E,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_Self_SWG_LiveRosterTimerContext ED50730A5F8C43A5BD5E31869EAD3E34,),)
+   CustomProperties Pin (PinId=E3838B773D7B404081CD07868BEC3299,PinName="FunctionName",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="CollectObserverRosterSnapshot",)
+   CustomProperties Pin (PinId=2FEC9A29E4EA482E98E1570E9A5B119A,PinName="Time",PinType.PinCategory="real",PinType.PinSubCategory="float",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="1.0",)
+   CustomProperties Pin (PinId=74F143C613A24182BA56A521B7083963,PinName="bLooping",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",)
+   CustomProperties Pin (PinId=1E45537E79284F5D82716013606D3A9E,PinName="bMaxOncePerFrame",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",)
+   CustomProperties Pin (PinId=16A9BFDAAED9445B8D9C75CD7B3BC2C6,PinName="InitialStartDelay",PinType.PinCategory="real",PinType.PinSubCategory="float",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="0.0",)
+   CustomProperties Pin (PinId=E61569188AA243179104C3B2C2A33738,PinName="InitialStartDelayVariance",PinType.PinCategory="real",PinType.PinSubCategory="float",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="0.0",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_Self Name="K2Node_Self_SWG_LiveRosterTimerContext"
+   NodePosX=85
+   NodePosY=235
+   NodeGuid=226457E9DA384A0E883D854CAAC9A043
+   CustomProperties Pin (PinId=ED50730A5F8C43A5BD5E31869EAD3E34,PinName="self",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQPlayerController'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_ScheduleLiveRosterCollection C53DF8C39BEB4EFBB72D17DBF187A50E,),)
+End Object

@@ -1,0 +1,150 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_CustomEvent Name="K2Node_CustomEvent_SWG_PlaceRosterBottomLeft"
+   NodePosX=-510
+   NodePosY=2650
+   NodeGuid=18A6F54CB97249D3BED5ED76602810AF
+   CustomFunctionName="PlaceRosterBottomLeft"
+   CustomProperties Pin (PinId=B6F8D5C9A4484150BC435B52D58E0628,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=730FEF8E6CCD46B491A7789819551F84,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomLeftRosterPosition 724A99F96C1746DCAA390DEC3C6B8990,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_BottomLeftRosterAnchors"
+   NodePosX=-250
+   NodePosY=2650
+   NodeGuid=4798B1A757F446AC8250F6E4BACA7DF4
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",MemberName="SetAnchorsInViewport")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=6F1844B710CE4092A25A722EC1E6972A,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=B21443E50FEA4F249548D5CB509D8362,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomLeftRosterDesiredSize 7ED33A9104FB484389BF3308B9A19406,),)
+   CustomProperties Pin (PinId=C3FD9218023D49EBA859BA4ED85111EC,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=4D503A24302743FB971E32F298C67456,PinName="Anchors",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/Slate.Anchors'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MakeStruct_SWG_BottomLeftMakeRosterAnchors 20C91D33283A4444BB3C77546EA92A68,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_MakeStruct Name="K2Node_MakeStruct_SWG_BottomLeftMakeRosterAnchors"
+   NodePosX=-290
+   NodePosY=2795
+   NodeGuid=30E79AD440B844BBBF4EDF225AF9CC0B
+   StructType="/Script/CoreUObject.ScriptStruct'/Script/Slate.Anchors'"
+   bMadeAfterOverridePinRemoval=True
+   ShowPinForProperties(0)=(PropertyName="Minimum",PropertyFriendlyName="Minimum",bShowPin=True,bCanToggleVisibility=True)
+   ShowPinForProperties(1)=(PropertyName="Maximum",PropertyFriendlyName="Maximum",bShowPin=True,bCanToggleVisibility=True)
+   CustomProperties Pin (PinId=66796B40C0AF491F9692FE9FDB5717E0,PinName="Minimum",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="(X=0.000000,Y=1.000000)",)
+   CustomProperties Pin (PinId=0A53AE8A77044AE4BC1217E91ADC258B,PinName="Maximum",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="(X=0.000000,Y=1.000000)",)
+   CustomProperties Pin (PinId=20C91D33283A4444BB3C77546EA92A68,PinName="Anchors",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/Slate.Anchors'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomLeftRosterAnchors 4D503A24302743FB971E32F298C67456,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_BottomLeftRosterAlignment"
+   NodePosX=0
+   NodePosY=2650
+   NodeGuid=6D8DF06C7BF146178B07A27E3C390C0C
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",MemberName="SetAlignmentInViewport")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=65FEDDBFD119443EAADB63690AAF7B83,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=0674E9C0AF0947A3B95035DF37F55294,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomLeftRosterPosition B6301022F3D94C93936C20A9DF7B83A8,),)
+   CustomProperties Pin (PinId=4E4747B7F1CF4EB999CFE6C295C0A41C,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomLeftRosterDesiredSize F7D3482EBD6149B88E58BAF959B452ED,),)
+   CustomProperties Pin (PinId=F9D1C6F1E18242F6BEEDD33C20128FE8,PinName="Alignment",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="(X=0.000000,Y=1.000000)",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_BottomLeftRosterPosition"
+   NodePosX=250
+   NodePosY=2650
+   NodeGuid=9261DB490C0346F58DFCE434D572507E
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",MemberName="SetPositionInViewport")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=E3B62BCCB5C0471F83DDD60AC836D3DE,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=724A99F96C1746DCAA390DEC3C6B8990,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CustomEvent_SWG_PlaceRosterBottomLeft 730FEF8E6CCD46B491A7789819551F84,),)
+   CustomProperties Pin (PinId=B6301022F3D94C93936C20A9DF7B83A8,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomLeftRosterAlignment 0674E9C0AF0947A3B95035DF37F55294,),)
+   CustomProperties Pin (PinId=A73537F3F7A7470FB0BD1F162417264B,PinName="Position",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="(X=24.000000,Y=-24.000000)",)
+   CustomProperties Pin (PinId=C484D4C4C8CF46C6804F435CC442A74D,PinName="bRemoveDPIScale",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomLeftUseLogicalOffset 0E10453E891D4E6AB117ED491B2EFB85,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_BottomLeftUseLogicalOffset"
+   NodePosX=100
+   NodePosY=2810
+   NodeGuid=B9E8E52964264057854DF63B37C36F32
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",MemberName="MakeLiteralBool")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=DC8E0D1C13BF4329A756375FF8D28148,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=682735CE12384DEA940E9F4A56A3B032,PinName="Value",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="false",)
+   CustomProperties Pin (PinId=0E10453E891D4E6AB117ED491B2EFB85,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomLeftRosterPosition C484D4C4C8CF46C6804F435CC442A74D,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_BottomLeftRosterDesiredSize"
+   NodePosX=500
+   NodePosY=2650
+   NodeGuid=FD8F25D7171544FA9CCB7A2711E20A18
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",MemberName="SetDesiredSizeInViewport")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=BD26D79BC3614957AD5C3616DA7B2711,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=F7D3482EBD6149B88E58BAF959B452ED,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomLeftRosterAlignment 4E4747B7F1CF4EB999CFE6C295C0A41C,),)
+   CustomProperties Pin (PinId=7ED33A9104FB484389BF3308B9A19406,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomLeftRosterAnchors B21443E50FEA4F249548D5CB509D8362,),)
+   CustomProperties Pin (PinId=85246F571BED45A1BC0D3639E4129B2B,PinName="Size",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="(X=494.000000,Y=270.000000)",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CustomEvent Name="K2Node_CustomEvent_SWG_PlaceRosterBottomRight"
+   NodePosX=-510
+   NodePosY=2960
+   NodeGuid=46E4CF7410304F1D92AA3EA8750984B9
+   CustomFunctionName="PlaceRosterBottomRight"
+   CustomProperties Pin (PinId=E5477C61DF574D9EA4DDB99EB1E30211,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=7FD13529B6FE4D3C9CC235A4302D6E9B,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomRightRosterPosition F465C7EAF9A4489399CF0DFD0402CC16,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_BottomRightRosterAnchors"
+   NodePosX=-250
+   NodePosY=2960
+   NodeGuid=F40B002494714699A8F158075E772606
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",MemberName="SetAnchorsInViewport")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=B2A6D548ACAF47588D53F40352ABA796,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=BD51A6472B764B8792E51EA7EBD8085F,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomRightRosterDesiredSize 79961AC6928F4678A60F1A532F428384,),)
+   CustomProperties Pin (PinId=A175A168AD614E64A01EBE0A9695AFB0,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=A6A18C1871A84E0FB266EE95FB9B82F6,PinName="Anchors",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/Slate.Anchors'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MakeStruct_SWG_BottomRightMakeRosterAnchors 691CF67F484846B1BC276EADFA63D89A,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_MakeStruct Name="K2Node_MakeStruct_SWG_BottomRightMakeRosterAnchors"
+   NodePosX=-290
+   NodePosY=3105
+   NodeGuid=1A9A246559E945DC826818E6D53E38B1
+   StructType="/Script/CoreUObject.ScriptStruct'/Script/Slate.Anchors'"
+   bMadeAfterOverridePinRemoval=True
+   ShowPinForProperties(0)=(PropertyName="Minimum",PropertyFriendlyName="Minimum",bShowPin=True,bCanToggleVisibility=True)
+   ShowPinForProperties(1)=(PropertyName="Maximum",PropertyFriendlyName="Maximum",bShowPin=True,bCanToggleVisibility=True)
+   CustomProperties Pin (PinId=35117EB606E14BF28044CB4D9E51A6A5,PinName="Minimum",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="(X=1.000000,Y=1.000000)",)
+   CustomProperties Pin (PinId=E2A62AB4733D4CFCB3BEEF8BEFAE293B,PinName="Maximum",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="(X=1.000000,Y=1.000000)",)
+   CustomProperties Pin (PinId=691CF67F484846B1BC276EADFA63D89A,PinName="Anchors",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/Slate.Anchors'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomRightRosterAnchors A6A18C1871A84E0FB266EE95FB9B82F6,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_BottomRightRosterAlignment"
+   NodePosX=0
+   NodePosY=2960
+   NodeGuid=CF5EC2088B6D4C6F82DBB795D65BF752
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",MemberName="SetAlignmentInViewport")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=30E87916A6374A9F8B194AD08400842B,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=26259825DCF24F199260675DF25EB21D,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomRightRosterPosition 19F66D2ED16D4253B56DA47B44241A30,),)
+   CustomProperties Pin (PinId=F841F29446E640189805250E1EF8F19E,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomRightRosterDesiredSize 09E27D91CC6F48B0ACFC8AFFF9F26876,),)
+   CustomProperties Pin (PinId=C4E946540B8D4A278023628E9B175DE9,PinName="Alignment",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="(X=1.000000,Y=1.000000)",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_BottomRightRosterPosition"
+   NodePosX=250
+   NodePosY=2960
+   NodeGuid=5DF7648574204C02A9487DE2926A59C6
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",MemberName="SetPositionInViewport")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=6E8D680135524DD798813CE3A52EBC09,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=F465C7EAF9A4489399CF0DFD0402CC16,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CustomEvent_SWG_PlaceRosterBottomRight 7FD13529B6FE4D3C9CC235A4302D6E9B,),)
+   CustomProperties Pin (PinId=19F66D2ED16D4253B56DA47B44241A30,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomRightRosterAlignment 26259825DCF24F199260675DF25EB21D,),)
+   CustomProperties Pin (PinId=38661B45E8124ED898B91D3AD28C1401,PinName="Position",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="(X=-24.000000,Y=-24.000000)",)
+   CustomProperties Pin (PinId=FA143F0BDA92450F9EDE0A47FEBFECCB,PinName="bRemoveDPIScale",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomRightUseLogicalOffset B88A64E64FEC45B8806DB90CC4FF6421,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_BottomRightUseLogicalOffset"
+   NodePosX=100
+   NodePosY=3120
+   NodeGuid=DD194126EED84DA6A293FF293E0F7EC6
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",MemberName="MakeLiteralBool")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=560B0716D8114F90B929168E5E5325FA,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=993B895F21584CEB9DA60E8FB19F7088,PinName="Value",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="false",)
+   CustomProperties Pin (PinId=B88A64E64FEC45B8806DB90CC4FF6421,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomRightRosterPosition FA143F0BDA92450F9EDE0A47FEBFECCB,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_BottomRightRosterDesiredSize"
+   NodePosX=500
+   NodePosY=2960
+   NodeGuid=9542AF8F4B174EDE92E967EE3339D100
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",MemberName="SetDesiredSizeInViewport")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=9F8D7944F5024875AD94D4BDC4362571,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=09E27D91CC6F48B0ACFC8AFFF9F26876,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomRightRosterAlignment F841F29446E640189805250E1EF8F19E,),)
+   CustomProperties Pin (PinId=79961AC6928F4678A60F1A532F428384,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_BottomRightRosterAnchors BD51A6472B764B8792E51EA7EBD8085F,),)
+   CustomProperties Pin (PinId=C5B7BAC0E64248F38D2F14DF4099C5C1,PinName="Size",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="(X=494.000000,Y=270.000000)",)
+End Object

@@ -1,0 +1,127 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_SettingsPageSwitcher"
+   NodePosX=300
+   NodePosY=640
+   NodeGuid=2F876A94F11D4757A37CCEB7D606BD3A
+   VariableReference=(bSelfContext=True,MemberName="ControlPages")
+   CustomProperties Pin (PinId=5C517203904F4FA69344C6084BA26563,PinName="ControlPages",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.WidgetSwitcher'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_GeneralSettingsPage 6006F2BC228B47BE907B9C65F4409214,K2Node_CallFunction_SWG_KillfeedSettingsPage 08A7DC4E4CE747A8B8A6BDC5970D3952,K2Node_CallFunction_SWG_AppearanceSettingsPage EFE0BFF8D1894DA5A09A239D0FE53A74,K2Node_CallFunction_SWG_TeamsSettingsPage 3EB0E1A3A5C04F468300B1A5D56B6B13,K2Node_CallFunction_SWG_LayoutSettingsPage 61C3EF5486414DDFBD6469C37488CD45,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_ComponentBoundEvent Name="K2Node_ComponentBoundEvent_SWG_GeneralSettingsTab"
+   NodePosX=0
+   NodePosY=160
+   NodeGuid=DA170F3FE82148DAA751C4A1C0D00E1C
+   DelegatePropertyName="OnClicked"
+   DelegateOwnerClass="/Script/CoreUObject.Class'/Script/UMG.Button'"
+   ComponentPropertyName="GeneralTabButton"
+   EventReference=(MemberParent="/Script/CoreUObject.Package'/Script/UMG'",MemberName="OnButtonClickedEvent__DelegateSignature")
+   bInternalEvent=True
+   CustomFunctionName="BndEvt__WBP_ObserverControlPanel_GeneralTabButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature"
+   CustomProperties Pin (PinId=5533E8FC9FE34EC4858C7F3E1DFFFA30,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=8274C988F4A9410799309B0F0195EE94,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_GeneralSettingsPage A42F92DCAD6246D09141A92D190A7C65,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_GeneralSettingsPage"
+   NodePosX=385
+   NodePosY=160
+   NodeGuid=94A5098FC27F498E897C021AA4984929
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.WidgetSwitcher'",MemberName="SetActiveWidgetIndex")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=6006F2BC228B47BE907B9C65F4409214,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.WidgetSwitcher'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_SettingsPageSwitcher 5C517203904F4FA69344C6084BA26563,),)
+   CustomProperties Pin (PinId=A42F92DCAD6246D09141A92D190A7C65,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_ComponentBoundEvent_SWG_GeneralSettingsTab 8274C988F4A9410799309B0F0195EE94,),)
+   CustomProperties Pin (PinId=1F5C041714FB42FB90CCDEFF1C991CD6,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=2B6EF3EA886048C59910D5EC7914A444,PinName="Index",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="0",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_ComponentBoundEvent Name="K2Node_ComponentBoundEvent_SWG_KillfeedSettingsTab"
+   NodePosX=0
+   NodePosY=305
+   NodeGuid=BE1BB81EA0534D4C9D43E8867FF88AE4
+   DelegatePropertyName="OnClicked"
+   DelegateOwnerClass="/Script/CoreUObject.Class'/Script/UMG.Button'"
+   ComponentPropertyName="KillfeedTabButton"
+   EventReference=(MemberParent="/Script/CoreUObject.Package'/Script/UMG'",MemberName="OnButtonClickedEvent__DelegateSignature")
+   bInternalEvent=True
+   CustomFunctionName="BndEvt__WBP_ObserverControlPanel_KillfeedTabButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature"
+   CustomProperties Pin (PinId=D0D7E90F06D54C548772D9E5CE3B3E39,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=E2DDCCCCF0984040AE7967047A3090DC,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_KillfeedSettingsPage 17DE547C67E94A08959CF56EF4C46A61,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_KillfeedSettingsPage"
+   NodePosX=385
+   NodePosY=305
+   NodeGuid=FB127D1987A247AA99D83783F6F71E9F
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.WidgetSwitcher'",MemberName="SetActiveWidgetIndex")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=08A7DC4E4CE747A8B8A6BDC5970D3952,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.WidgetSwitcher'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_SettingsPageSwitcher 5C517203904F4FA69344C6084BA26563,),)
+   CustomProperties Pin (PinId=17DE547C67E94A08959CF56EF4C46A61,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_ComponentBoundEvent_SWG_KillfeedSettingsTab E2DDCCCCF0984040AE7967047A3090DC,),)
+   CustomProperties Pin (PinId=F99854345BD74BEA8333EFDFA9E5EA7A,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=A50F5874EC4D4335867697375044B0F9,PinName="Index",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="1",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_ComponentBoundEvent Name="K2Node_ComponentBoundEvent_SWG_AppearanceSettingsTab"
+   NodePosX=0
+   NodePosY=450
+   NodeGuid=F7EFB3EED37849299AED27598D93BC82
+   DelegatePropertyName="OnClicked"
+   DelegateOwnerClass="/Script/CoreUObject.Class'/Script/UMG.Button'"
+   ComponentPropertyName="AppearanceTabButton"
+   EventReference=(MemberParent="/Script/CoreUObject.Package'/Script/UMG'",MemberName="OnButtonClickedEvent__DelegateSignature")
+   bInternalEvent=True
+   CustomFunctionName="BndEvt__WBP_ObserverControlPanel_AppearanceTabButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature"
+   CustomProperties Pin (PinId=82C78CA567CB446DB2BCADF476E2B970,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=103CDEAB486847C6A53A6260BE9FD7F6,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_AppearanceSettingsPage AA6166FE6314468B9444690A38840259,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_AppearanceSettingsPage"
+   NodePosX=385
+   NodePosY=450
+   NodeGuid=0C2DFDBF157C48DC889666D4F2E604DF
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.WidgetSwitcher'",MemberName="SetActiveWidgetIndex")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=EFE0BFF8D1894DA5A09A239D0FE53A74,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.WidgetSwitcher'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_SettingsPageSwitcher 5C517203904F4FA69344C6084BA26563,),)
+   CustomProperties Pin (PinId=AA6166FE6314468B9444690A38840259,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_ComponentBoundEvent_SWG_AppearanceSettingsTab 103CDEAB486847C6A53A6260BE9FD7F6,),)
+   CustomProperties Pin (PinId=A6CC7AFD87564EEABC8BB1F9D15CB7D6,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=8618040514244C58AB18301C54A7C84D,PinName="Index",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="2",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_ComponentBoundEvent Name="K2Node_ComponentBoundEvent_SWG_TeamsSettingsTab"
+   NodePosX=0
+   NodePosY=595
+   NodeGuid=1F34E4723F864091B6CBA18926DE04EC
+   DelegatePropertyName="OnClicked"
+   DelegateOwnerClass="/Script/CoreUObject.Class'/Script/UMG.Button'"
+   ComponentPropertyName="TeamsTabButton"
+   EventReference=(MemberParent="/Script/CoreUObject.Package'/Script/UMG'",MemberName="OnButtonClickedEvent__DelegateSignature")
+   bInternalEvent=True
+   CustomFunctionName="BndEvt__WBP_ObserverControlPanel_TeamsTabButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature"
+   CustomProperties Pin (PinId=37D7A26336DE450BB468598981B1633D,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=08C2CF7F4FDE43A4BC804A1DD7082E26,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_TeamsSettingsPage 214F530961494E1CB3A3454489DF0396,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_TeamsSettingsPage"
+   NodePosX=385
+   NodePosY=595
+   NodeGuid=93F5A756853B409689E86CF966197029
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.WidgetSwitcher'",MemberName="SetActiveWidgetIndex")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=3EB0E1A3A5C04F468300B1A5D56B6B13,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.WidgetSwitcher'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_SettingsPageSwitcher 5C517203904F4FA69344C6084BA26563,),)
+   CustomProperties Pin (PinId=214F530961494E1CB3A3454489DF0396,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_ComponentBoundEvent_SWG_TeamsSettingsTab 08C2CF7F4FDE43A4BC804A1DD7082E26,),)
+   CustomProperties Pin (PinId=D71E59E78C9446599A2CCFAAF7A212D7,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=790016D30DC14AA5A01612598898829A,PinName="Index",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="3",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_ComponentBoundEvent Name="K2Node_ComponentBoundEvent_SWG_LayoutSettingsTab"
+   NodePosX=0
+   NodePosY=740
+   NodeGuid=AA281DD7C15C409EA1C2F1FCA0F980F9
+   DelegatePropertyName="OnClicked"
+   DelegateOwnerClass="/Script/CoreUObject.Class'/Script/UMG.Button'"
+   ComponentPropertyName="LayoutTabButton"
+   EventReference=(MemberParent="/Script/CoreUObject.Package'/Script/UMG'",MemberName="OnButtonClickedEvent__DelegateSignature")
+   bInternalEvent=True
+   CustomFunctionName="BndEvt__WBP_ObserverControlPanel_LayoutTabButton_K2Node_ComponentBoundEvent_4_OnButtonClickedEvent__DelegateSignature"
+   CustomProperties Pin (PinId=9D9697B40A90494290EEFBBC6CDE83F3,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=38954A3A9E5D4C30A2AB31207F817AAF,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_LayoutSettingsPage AD3799141C5D4AE5A0328A555D008F5F,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_LayoutSettingsPage"
+   NodePosX=385
+   NodePosY=740
+   NodeGuid=D1AB4142ADA84F4A96393E1A0746874E
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.WidgetSwitcher'",MemberName="SetActiveWidgetIndex")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=61C3EF5486414DDFBD6469C37488CD45,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.WidgetSwitcher'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_SettingsPageSwitcher 5C517203904F4FA69344C6084BA26563,),)
+   CustomProperties Pin (PinId=AD3799141C5D4AE5A0328A555D008F5F,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_ComponentBoundEvent_SWG_LayoutSettingsTab 38954A3A9E5D4C30A2AB31207F817AAF,),)
+   CustomProperties Pin (PinId=503E1B2255AB4407A1EC9825C396A234,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=E4B1AECC9FD74235A344691F605B9882,PinName="Index",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="4",)
+End Object

@@ -1,0 +1,20 @@
+{
+  "providers": [
+    "Kiro",
+    "Antigravity",
+    "OpenCode",
+    "Kilo",
+    "Copilot",
+    "Gemini",
+    "Codex",
+    "FCC",
+    "Vibe",
+    "Cline",
+    "Qwen",
+    "Claude-compatible"
+  ],
+  "models": {
+    "OpenCode": "opencode/deepseek-v4.1-flash-free",
+    "Kilo": "kilo/kilo-auto/free"
+  }
+}

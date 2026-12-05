@@ -1,0 +1,89 @@
+
+Begin Object Class=/Script/BlueprintGraph.K2Node_CustomEvent Name="K2Node_CustomEvent_SWG_SetRosterHeader"
+   NodePosX=-440
+   NodePosY=0
+   NodeGuid=812A1707F17A42ADA68C01DFBDEB5896
+   CustomFunctionName="SetRosterHeader"
+   CustomProperties UserDefinedPin (PinName="TeamLabel",PinType=(PinCategory="text"),DesiredPinDirection=EGPD_Output)
+   CustomProperties UserDefinedPin (PinName="HeaderCounts",PinType=(PinCategory="text"),DesiredPinDirection=EGPD_Output)
+   CustomProperties UserDefinedPin (PinName="RosterTotals",PinType=(PinCategory="text"),DesiredPinDirection=EGPD_Output)
+   CustomProperties UserDefinedPin (PinName="Accent",PinType=(PinCategory="struct",PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.LinearColor'"),DesiredPinDirection=EGPD_Output)
+   CustomProperties Pin (PinId=16E53F96D0104A1FAA4066B93AC280ED,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=88512706EA924D14953F701D11C8F16A,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetTeamLabel 713AB4511E4146898BF7547FD1773F28,),)
+   CustomProperties Pin (PinId=618D1DC445A248C18C7D1861ED3F0B25,PinName="TeamLabel",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetTeamLabel E0016F4CFB3743D695D28115A6FF90C8,),)
+   CustomProperties Pin (PinId=128B08E88469497597DDC892C1D4A7C1,PinName="HeaderCounts",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetHeaderCounts FB91465025E14CA7B1A025E615102C4C,),)
+   CustomProperties Pin (PinId=96DD4DB6C6E746DEBE36D088DD3068A1,PinName="RosterTotals",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetRosterTotals D3C7354073D942E787BAE0E9062CCC06,),)
+   CustomProperties Pin (PinId=CA4AAB574C9D4B6E9133BF0394FD55BA,PinName="Accent",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.LinearColor'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetTeamAccent BE4E81A3BB7546A1989C6EC3678E85CE,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadTeamLabel"
+   NodePosX=0
+   NodePosY=300
+   NodeGuid=62FDCB1163AE4C4292F4026F2014BADB
+   VariableReference=(bSelfContext=True,MemberName="TeamLabel")
+   CustomProperties Pin (PinId=1466F75296374A8CAEDD4F06FF3902F7,PinName="TeamLabel",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetTeamLabel 7DCB51905B6340C7A73F337C5291D174,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_SetTeamLabel"
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=C21BCEBF8801430DAA6EC746402E2159
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",MemberName="SetText")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=7DCB51905B6340C7A73F337C5291D174,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadTeamLabel 1466F75296374A8CAEDD4F06FF3902F7,),)
+   CustomProperties Pin (PinId=713AB4511E4146898BF7547FD1773F28,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CustomEvent_SWG_SetRosterHeader 88512706EA924D14953F701D11C8F16A,),)
+   CustomProperties Pin (PinId=FB9E21AA956542CDA207A99C1F214CF4,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetHeaderCounts 4C61A910105F492B8AED50B642E85DFF,),)
+   CustomProperties Pin (PinId=E0016F4CFB3743D695D28115A6FF90C8,PinName="InText",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CustomEvent_SWG_SetRosterHeader 618D1DC445A248C18C7D1861ED3F0B25,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadHeaderCounts"
+   NodePosX=240
+   NodePosY=300
+   NodeGuid=726A0A9D52E84EACA7A744C0563F84C3
+   VariableReference=(bSelfContext=True,MemberName="HeaderCounts")
+   CustomProperties Pin (PinId=61F1E05940CF466B9A2E8251D6129ABE,PinName="HeaderCounts",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetHeaderCounts 7C6D4A4413BF45CFA8F1220E832172C7,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_SetHeaderCounts"
+   NodePosX=240
+   NodePosY=0
+   NodeGuid=1186AC5D042D4676A227551134E38626
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",MemberName="SetText")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=7C6D4A4413BF45CFA8F1220E832172C7,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadHeaderCounts 61F1E05940CF466B9A2E8251D6129ABE,),)
+   CustomProperties Pin (PinId=4C61A910105F492B8AED50B642E85DFF,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetTeamLabel FB9E21AA956542CDA207A99C1F214CF4,),)
+   CustomProperties Pin (PinId=0F5436945E7E459A855CF6C442C6394A,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetRosterTotals AEDF10DBF706471DB584A07A3CA7BDF2,),)
+   CustomProperties Pin (PinId=FB91465025E14CA7B1A025E615102C4C,PinName="InText",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CustomEvent_SWG_SetRosterHeader 128B08E88469497597DDC892C1D4A7C1,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadRosterTotals"
+   NodePosX=480
+   NodePosY=300
+   NodeGuid=773991E0F1174054A0E5267E6FEA11F7
+   VariableReference=(bSelfContext=True,MemberName="RosterTotals")
+   CustomProperties Pin (PinId=A7A9EBEB6CE849D0A933179A1808FB15,PinName="RosterTotals",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetRosterTotals 14A0D2F3A10C4B15A9B56A198E497EE8,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_SetRosterTotals"
+   NodePosX=480
+   NodePosY=0
+   NodeGuid=F37242CC68E545E2B9994BFFE1448837
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",MemberName="SetText")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=14A0D2F3A10C4B15A9B56A198E497EE8,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadRosterTotals A7A9EBEB6CE849D0A933179A1808FB15,),)
+   CustomProperties Pin (PinId=AEDF10DBF706471DB584A07A3CA7BDF2,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetHeaderCounts 0F5436945E7E459A855CF6C442C6394A,),)
+   CustomProperties Pin (PinId=2635893D529C411CB2B71F7F3269A7AE,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetTeamAccent 837F8F25026E4A62BB09679C25DDDD83,),)
+   CustomProperties Pin (PinId=D3C7354073D942E787BAE0E9062CCC06,PinName="InText",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CustomEvent_SWG_SetRosterHeader 96DD4DB6C6E746DEBE36D088DD3068A1,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_SetTeamAccent"
+   NodePosX=780
+   NodePosY=0
+   NodeGuid=4E2EDA68FA394E319D2183A416C501ED
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.Border'",MemberName="SetBrushColor")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=26976FA19A044ACBB1214B8A6FCAB5C0,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.Border'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadTeamAccent CA572D9976194ACDB60C5FB5DEB73A23,),)
+   CustomProperties Pin (PinId=837F8F25026E4A62BB09679C25DDDD83,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetRosterTotals 2635893D529C411CB2B71F7F3269A7AE,),)
+   CustomProperties Pin (PinId=2087CAC5441A4D4C98E14FB3C4884A00,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=BE4E81A3BB7546A1989C6EC3678E85CE,PinName="InBrushColor",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.LinearColor'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CustomEvent_SWG_SetRosterHeader CA4AAB574C9D4B6E9133BF0394FD55BA,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadTeamAccent"
+   NodePosX=780
+   NodePosY=300
+   NodeGuid=EC0A6CF3268343E4BF71D73651A4EF91
+   VariableReference=(bSelfContext=True,MemberName="TeamAccent")
+   CustomProperties Pin (PinId=CA572D9976194ACDB60C5FB5DEB73A23,PinName="TeamAccent",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.Border'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetTeamAccent 26976FA19A044ACBB1214B8A6FCAB5C0,),)
+End Object

@@ -1,0 +1,28 @@
+{
+  "tasks": {
+    "antenna": {
+      "status": "partial",
+      "reason": "Interrupted turn; inspect actual saved assets and prior run before repair",
+      "attempts": 0,
+      "run": "A:\\SquadEditor\\SquadEditor\\Squad\\Plugins\\Mods\\SwagaCup\\Automation\\DevelopmentCenter\\Runs\\20261205_155710_8b254a19",
+      "agent": "Antigravity",
+      "previous_status": "blocked"
+    }
+  },
+  "cooldowns": {},
+  "rotation": 3,
+  "memory": [],
+  "history": [],
+  "stats": {},
+  "provider_errors": {},
+  "version": 3,
+  "revision": "4861b07197d72e58985d24fc44bbb5b6ecc51792110539e9123630b59ed02c55",
+  "last_assets": "8f8ebd9fcec1c036076b8a6ef34038d37bdfa91bd0cd2798caa0359cdaaa328e",
+  "inflight": {
+    "task": "antenna",
+    "role": "develop",
+    "agent": "OpenCode",
+    "turn": "878c306a712941e9a3b5ef756881a84f",
+    "run": "A:\\SquadEditor\\SquadEditor\\Squad\\Plugins\\Mods\\SwagaCup\\Automation\\DevelopmentCenter\\Runs\\20261205_164030_878c306a"
+  }
+}

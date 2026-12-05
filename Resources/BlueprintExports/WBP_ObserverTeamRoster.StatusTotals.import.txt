@@ -1,0 +1,464 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_CustomEvent Name="K2Node_CustomEvent_SWG_UpdateRosterStatusTotals"
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=B40DAF27F8C1473DB36FBF0D3E775831
+   CustomFunctionName="UpdateRosterStatusTotals"
+   CustomProperties Pin (PinId=2446295CCC954468AA7868BC2A42957A,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=FC1AFC7C3F72428796984B49B6ED606D,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_ResetRosterAliveTotal A16B28B5A1944E51BA7B3220801284BC,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SWG_ResetRosterAliveTotal"
+   NodePosX=290
+   NodePosY=0
+   NodeGuid=CB13E274EC014B40A2B2841A6FD68D12
+   VariableReference=(MemberName="RosterAliveTotal",bSelfContext=True)
+   CustomProperties Pin (PinId=A16B28B5A1944E51BA7B3220801284BC,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CustomEvent_SWG_UpdateRosterStatusTotals FC1AFC7C3F72428796984B49B6ED606D,),)
+   CustomProperties Pin (PinId=A077831F1A3547BDA52764C1883AE90B,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_ResetRosterWoundedTotal 317ADEBB99BE4029959D65F27E33319F,),)
+   CustomProperties Pin (PinId=74DC9CA75A6847D5AF87FF2FDE27F82D,PinName="RosterAliveTotal",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="0",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadRosterAliveTotal"
+   NodePosX=580
+   NodePosY=0
+   NodeGuid=F6CFC167F9E14D92B59A57337DC6D438
+   VariableReference=(bSelfContext=True,MemberName="RosterAliveTotal")
+   CustomProperties Pin (PinId=BA20160CBA6644239435F94F43F7D486,PinName="RosterAliveTotal",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CountRosterAliveTotal 01D50F91E2AD483997CC7F0BF788FD0B,K2Node_CallFunction_SWG_ALIVERosterDigits 12DBD8E33C3F49769FE62C7062C959A3,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SWG_ResetRosterWoundedTotal"
+   NodePosX=870
+   NodePosY=0
+   NodeGuid=C2D8EA2532464EE9B8CAF23F506AFA2A
+   VariableReference=(MemberName="RosterWoundedTotal",bSelfContext=True)
+   CustomProperties Pin (PinId=317ADEBB99BE4029959D65F27E33319F,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_ResetRosterAliveTotal A077831F1A3547BDA52764C1883AE90B,),)
+   CustomProperties Pin (PinId=7ED39A519EBA4FBC8C4B911DA0AC8379,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_ResetRosterDeadTotal 7A4827B1F6264D45A5FED255C699D3CE,),)
+   CustomProperties Pin (PinId=D3B6329AE2624188A23F205E633EE084,PinName="RosterWoundedTotal",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="0",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadRosterWoundedTotal"
+   NodePosX=1160
+   NodePosY=0
+   NodeGuid=9F2DE1050B6E4501B3C1AA37CBCFF595
+   VariableReference=(bSelfContext=True,MemberName="RosterWoundedTotal")
+   CustomProperties Pin (PinId=AAC343AC0C844751AB3925335A96E4C5,PinName="RosterWoundedTotal",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CountRosterWoundedTotal 7A0CD7CB0FA1441E850C0C8899662AB2,K2Node_CallFunction_SWG_WOUNDEDRosterDigits 4BE8224830D34F33A8E8CE165DBCF194,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SWG_ResetRosterDeadTotal"
+   NodePosX=1450
+   NodePosY=0
+   NodeGuid=18A19CA5301F43CD8FA21DE88D615034
+   VariableReference=(MemberName="RosterDeadTotal",bSelfContext=True)
+   CustomProperties Pin (PinId=7A4827B1F6264D45A5FED255C699D3CE,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_ResetRosterWoundedTotal 7ED39A519EBA4FBC8C4B911DA0AC8379,),)
+   CustomProperties Pin (PinId=C59E594E5DF24BA9AAC019C06EA683ED,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MacroInstance_SWG_CountRenderedRosterRows E9B9BEA4292E4C8191ECEEB61112F4D3,),)
+   CustomProperties Pin (PinId=780056DC701A4BD992FF6CB88A083536,PinName="RosterDeadTotal",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="0",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadRosterDeadTotal"
+   NodePosX=1740
+   NodePosY=0
+   NodeGuid=460DCE76D2364C018F766AB3BC30BD02
+   VariableReference=(bSelfContext=True,MemberName="RosterDeadTotal")
+   CustomProperties Pin (PinId=09D51CCF41B04875B3A87092F53BDFC8,PinName="RosterDeadTotal",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CountRosterDeadTotal 12AB09B442AB4A889A19D7253257C5F9,K2Node_CallFunction_SWG_DEADRosterDigits A9CE5E617B09446CAD8F034D734ACF47,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_CountedRosterRows"
+   NodePosX=2030
+   NodePosY=0
+   NodeGuid=45240C65D939475BABBDC4E5EBC77988
+   VariableReference=(bSelfContext=True,MemberName="RosterRows")
+   CustomProperties Pin (PinId=64824CCA99BA4153BA22E3A524F80FE9,PinName="RosterRows",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.VerticalBox'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RenderedRosterRows F43E01A5AA914E7884A7D78A970728AC,K2Node_CallFunction_SWG_RenderedRosterSize 902502A00C6F4E8DAF83501B5C502EE9,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_RenderedRosterRows"
+   NodePosX=2320
+   NodePosY=0
+   NodeGuid=4E2FE175ACCD49A29DBF3CB8B6572400
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.PanelWidget'",MemberName="GetAllChildren")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=F43E01A5AA914E7884A7D78A970728AC,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.PanelWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_CountedRosterRows 64824CCA99BA4153BA22E3A524F80FE9,),)
+   CustomProperties Pin (PinId=B729D79A82644B4FA9715775185D92F1,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.Widget'",PinType.ContainerType=Array,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MacroInstance_SWG_CountRenderedRosterRows 3BC3825AE7CF4D5CAB916FC2AEAD2FE7,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_MacroInstance Name="K2Node_MacroInstance_SWG_CountRenderedRosterRows"
+   NodePosX=0
+   NodePosY=240
+   NodeGuid=4EED1EE127C94819991453CDF2EA4E6F
+   MacroGraphReference=(MacroGraph="/Script/Engine.EdGraph'/Engine/EditorBlueprintResources/StandardMacros.StandardMacros:ForEachLoop'",GraphBlueprint="/Script/Engine.Blueprint'/Engine/EditorBlueprintResources/StandardMacros.StandardMacros'",GraphGuid=99DBFD5540A796041F72A5A9DA655026)
+   CustomProperties Pin (PinId=E9B9BEA4292E4C8191ECEEB61112F4D3,PinName="Exec",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_ResetRosterDeadTotal C59E594E5DF24BA9AAC019C06EA683ED,),)
+   CustomProperties Pin (PinId=3BC3825AE7CF4D5CAB916FC2AEAD2FE7,PinName="Array",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.Widget'",PinType.ContainerType=Array,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RenderedRosterRows B729D79A82644B4FA9715775185D92F1,),)
+   CustomProperties Pin (PinId=D86FD88CEAC3452AB422A3A4B8699C6D,PinName="LoopBody",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_ReadRosterRowForCount D661B9DF9C0648DDBD18604F7F54EC0B,),)
+   CustomProperties Pin (PinId=24045A8247B149078631F9E15D7E4386,PinName="Array Element",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.Widget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_ReadRosterRowForCount 2605B9E4A01846F8BB226DC878198643,),)
+   CustomProperties Pin (PinId=C8EF8A43345C4B8EA705B96C1F0FB69E,PinName="Array Index",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=5E9BDE5E1BFB4038A0E9ED3303B75884,PinName="Completed",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetHeaderCounts 68502412B5DA40BF9297286873075E1D,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_DynamicCast Name="K2Node_DynamicCast_SWG_ReadRosterRowForCount"
+   NodePosX=290
+   NodePosY=240
+   NodeGuid=169D5FE56E5540BD9B2026F231A29F13
+   TargetType="/Script/UMG.WidgetBlueprintGeneratedClass'/SwagaCup/ObserverHUD/Widgets/WBP_ObserverPlayerRow.WBP_ObserverPlayerRow_C'"
+   CustomProperties Pin (PinId=D661B9DF9C0648DDBD18604F7F54EC0B,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MacroInstance_SWG_CountRenderedRosterRows D86FD88CEAC3452AB422A3A4B8699C6D,),)
+   CustomProperties Pin (PinId=9D658952BF264480A99E4E8182B9D325,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_SaveRosterAliveTotal FB2E9062DE2740DDBD724DF71EC858D8,),)
+   CustomProperties Pin (PinId=DE14B10A65864E72B07D5D54E2D67551,PinName="CastFailed",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=2605B9E4A01846F8BB226DC878198643,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MacroInstance_SWG_CountRenderedRosterRows 24045A8247B149078631F9E15D7E4386,),)
+   CustomProperties Pin (PinId=EEB8D6B0DC0B442B91A3B996F14FAE85,PinName="AsWBPObserverPlayerRow",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/UMG.WidgetBlueprintGeneratedClass'/SwagaCup/ObserverHUD/Widgets/WBP_ObserverPlayerRow.WBP_ObserverPlayerRow_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_RosterCountStatusLabel D33059D314024C5ABDA3DF99E1FE2740,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_RosterCountStatusLabel"
+   NodePosX=580
+   NodePosY=240
+   NodeGuid=1F7034A1619E45B2872040AF91D3335C
+   VariableReference=(MemberParent="/Script/UMG.WidgetBlueprintGeneratedClass'/SwagaCup/ObserverHUD/Widgets/WBP_ObserverPlayerRow.WBP_ObserverPlayerRow_C'",MemberName="StatusLabel")
+   CustomProperties Pin (PinId=D33059D314024C5ABDA3DF99E1FE2740,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/UMG.WidgetBlueprintGeneratedClass'/SwagaCup/ObserverHUD/Widgets/WBP_ObserverPlayerRow.WBP_ObserverPlayerRow_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_ReadRosterRowForCount EEB8D6B0DC0B442B91A3B996F14FAE85,),)
+   CustomProperties Pin (PinId=8C90B50E20AE4B449188BCF1D590891D,PinName="StatusLabel",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RosterCountStatusText 26BC0A44519045AA8D4C0E9B55555495,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_RosterCountStatusText"
+   NodePosX=870
+   NodePosY=240
+   NodeGuid=F505952970D3409098DA192FF68CBAC3
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",MemberName="GetText")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=26BC0A44519045AA8D4C0E9B55555495,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_RosterCountStatusLabel 8C90B50E20AE4B449188BCF1D590891D,),)
+   CustomProperties Pin (PinId=B5A3091CC9BB44178272C41F8B83D3BB,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_IsRosterAliveTotal E1B993D715714A45973CD4FCF4851B66,K2Node_CallFunction_SWG_IsRosterWoundedTotal 0F6293AC9620437892C52469A07116EE,K2Node_CallFunction_SWG_IsRosterDeadTotal 126E46CDCE1A4AB9B35D316E57903990,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_IsRosterAliveTotal"
+   NodePosX=1160
+   NodePosY=240
+   NodeGuid=15A378D574C6422FA35FAFEBBCE08BAD
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",MemberName="EqualEqual_TextText")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=CEAB766018B749B58522CE0F12E0365E,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=E1B993D715714A45973CD4FCF4851B66,PinName="A",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RosterCountStatusText B5A3091CC9BB44178272C41F8B83D3BB,),)
+   CustomProperties Pin (PinId=5EBE46B2F2684114A8175BAAB8B27411,PinName="B",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_MatchRosterAliveTotal AD200CA5EC474B18BEAC84AF0E039F41,),)
+   CustomProperties Pin (PinId=71DE3101AF3D42CE93C4CE1DF80ACC61,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DeltaRosterAliveTotal 349B832EB3774EE4AC2DC41BE1B53D8C,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_MatchRosterAliveTotal"
+   NodePosX=1450
+   NodePosY=240
+   NodeGuid=407C4EDD365840B5BE3016D2430DACDA
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",MemberName="Conv_StringToText")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=27AD6543589F4F95B88F06DC876D033C,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=E37A2B26C7F842E9997F88778A9CCD74,PinName="InString",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="ALIVE",)
+   CustomProperties Pin (PinId=AD200CA5EC474B18BEAC84AF0E039F41,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_IsRosterAliveTotal 5EBE46B2F2684114A8175BAAB8B27411,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_DeltaRosterAliveTotal"
+   NodePosX=1740
+   NodePosY=240
+   NodeGuid=21E42B71AE734832B19463EACAA0E91A
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="SelectInt")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=6CAC183754844539A96BB1138E7E79BB,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=349B832EB3774EE4AC2DC41BE1B53D8C,PinName="bPickA",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_IsRosterAliveTotal 71DE3101AF3D42CE93C4CE1DF80ACC61,),)
+   CustomProperties Pin (PinId=1E8F646B961548D5AC6356C053C1978E,PinName="A",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="1",)
+   CustomProperties Pin (PinId=1FA08780E63E4A69BA155FE12816C010,PinName="B",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="0",)
+   CustomProperties Pin (PinId=AD3B22119F5D4862AB6396618B5E9C38,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CountRosterAliveTotal 47C83C2A17BC4C8284054379D61A7F2C,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CountRosterAliveTotal"
+   NodePosX=2030
+   NodePosY=240
+   NodeGuid=12B613DE777542879A63A5726B57102C
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="Add_IntInt")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=0744C3F9E6C1436ABD4204A1F0C58FAC,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=01D50F91E2AD483997CC7F0BF788FD0B,PinName="A",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadRosterAliveTotal BA20160CBA6644239435F94F43F7D486,),)
+   CustomProperties Pin (PinId=47C83C2A17BC4C8284054379D61A7F2C,PinName="B",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DeltaRosterAliveTotal AD3B22119F5D4862AB6396618B5E9C38,),)
+   CustomProperties Pin (PinId=E91ACD3AA94B4695A0E8EED0FF403C6B,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_SaveRosterAliveTotal 0A4CD7145FB442A998EFD0279C1E6FD6,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SWG_SaveRosterAliveTotal"
+   NodePosX=2320
+   NodePosY=240
+   NodeGuid=A2BAFCE63CFD40859F76A0F481F5B694
+   VariableReference=(MemberName="RosterAliveTotal",bSelfContext=True)
+   CustomProperties Pin (PinId=FB2E9062DE2740DDBD724DF71EC858D8,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_ReadRosterRowForCount 9D658952BF264480A99E4E8182B9D325,),)
+   CustomProperties Pin (PinId=57A326CFD38D46098515512BE0B0CD15,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_SaveRosterWoundedTotal 6C1C5200EE9E4EDEB7EA1F37C45F0F52,),)
+   CustomProperties Pin (PinId=0A4CD7145FB442A998EFD0279C1E6FD6,PinName="RosterAliveTotal",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CountRosterAliveTotal E91ACD3AA94B4695A0E8EED0FF403C6B,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_IsRosterWoundedTotal"
+   NodePosX=0
+   NodePosY=480
+   NodeGuid=1FD214723597493884C2A7A3B47F96C3
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",MemberName="EqualEqual_TextText")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=14859BDF52324FAA99CEE97F3F5D5689,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=0F6293AC9620437892C52469A07116EE,PinName="A",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RosterCountStatusText B5A3091CC9BB44178272C41F8B83D3BB,),)
+   CustomProperties Pin (PinId=13BD1033E7474B04B99143A8111F37F6,PinName="B",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_MatchRosterWoundedTotal A286949F0645458E96F5F56DDA7AEDCA,),)
+   CustomProperties Pin (PinId=7493EC97A16A47DC9CB767CEB6D2A7D7,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DeltaRosterWoundedTotal 2411D20871AE4D40B3DD954D478FFBBC,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_MatchRosterWoundedTotal"
+   NodePosX=290
+   NodePosY=480
+   NodeGuid=30216FA13EF04313B937652D53C7D7AC
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",MemberName="Conv_StringToText")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=CC3F274313CE46C78E15D07423BC7875,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=83D92C44365F41169FD5CAD0CF47D792,PinName="InString",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="WOUNDED",)
+   CustomProperties Pin (PinId=A286949F0645458E96F5F56DDA7AEDCA,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_IsRosterWoundedTotal 13BD1033E7474B04B99143A8111F37F6,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_DeltaRosterWoundedTotal"
+   NodePosX=580
+   NodePosY=480
+   NodeGuid=AE16F4FCBFF9411A96373E3AD3595B23
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="SelectInt")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=C22F484AD456470FACBD61EA8DD5EE3E,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=2411D20871AE4D40B3DD954D478FFBBC,PinName="bPickA",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_IsRosterWoundedTotal 7493EC97A16A47DC9CB767CEB6D2A7D7,),)
+   CustomProperties Pin (PinId=45D321687D624495A4838B3489ADF454,PinName="A",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="1",)
+   CustomProperties Pin (PinId=B40A9B4D88934AAC8BBDB45DBB0AA42B,PinName="B",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="0",)
+   CustomProperties Pin (PinId=448BE19353144BEB8EDD80FB2F1DF315,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CountRosterWoundedTotal C471A7CDE2FB4AB0B3D9B97461626215,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CountRosterWoundedTotal"
+   NodePosX=870
+   NodePosY=480
+   NodeGuid=CAC4C7ED64864CA3BC0EAED7C163E28F
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="Add_IntInt")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=49D80C045A704BE18DF32821FA9B744A,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=7A0CD7CB0FA1441E850C0C8899662AB2,PinName="A",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadRosterWoundedTotal AAC343AC0C844751AB3925335A96E4C5,),)
+   CustomProperties Pin (PinId=C471A7CDE2FB4AB0B3D9B97461626215,PinName="B",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DeltaRosterWoundedTotal 448BE19353144BEB8EDD80FB2F1DF315,),)
+   CustomProperties Pin (PinId=B0BE7F6F87374CFCB7A9B43A75ED590F,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_SaveRosterWoundedTotal BDE253C8936B4CC2903B2B6DDBE5743F,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SWG_SaveRosterWoundedTotal"
+   NodePosX=1160
+   NodePosY=480
+   NodeGuid=C8AEC82105134C9D9B305EFB927C362B
+   VariableReference=(MemberName="RosterWoundedTotal",bSelfContext=True)
+   CustomProperties Pin (PinId=6C1C5200EE9E4EDEB7EA1F37C45F0F52,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_SaveRosterAliveTotal 57A326CFD38D46098515512BE0B0CD15,),)
+   CustomProperties Pin (PinId=CF0260331DF9495CA7FD3CBB6865C72B,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_SaveRosterDeadTotal EDFFA273988C402CAB617F4B040A0AE5,),)
+   CustomProperties Pin (PinId=BDE253C8936B4CC2903B2B6DDBE5743F,PinName="RosterWoundedTotal",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CountRosterWoundedTotal B0BE7F6F87374CFCB7A9B43A75ED590F,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_IsRosterDeadTotal"
+   NodePosX=1450
+   NodePosY=480
+   NodeGuid=33028B9F7D4C4E9B85460AC0F5E305B9
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",MemberName="EqualEqual_TextText")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=A9D570FB02C14D5D848B973EC8EFA2DE,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=126E46CDCE1A4AB9B35D316E57903990,PinName="A",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RosterCountStatusText B5A3091CC9BB44178272C41F8B83D3BB,),)
+   CustomProperties Pin (PinId=CBA0D41A286348978E41069EB2D267B3,PinName="B",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_MatchRosterDeadTotal C7D6E19C8FAB4C22B4A3DA42A3C293C2,),)
+   CustomProperties Pin (PinId=0644513ACFC94E6E8B741B5A36CFD306,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DeltaRosterDeadTotal A778D4E094444C38AF13C880FDD28B64,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_MatchRosterDeadTotal"
+   NodePosX=1740
+   NodePosY=480
+   NodeGuid=31E3242411F7402098ED8A24ACFF1A4F
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",MemberName="Conv_StringToText")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=9EBD01C6BCAB49648BE494ED7143E3C8,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=F7313169AE92442D89FA6137EA1EAB37,PinName="InString",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="DEAD",)
+   CustomProperties Pin (PinId=C7D6E19C8FAB4C22B4A3DA42A3C293C2,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_IsRosterDeadTotal CBA0D41A286348978E41069EB2D267B3,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_DeltaRosterDeadTotal"
+   NodePosX=2030
+   NodePosY=480
+   NodeGuid=B789D7CCF23C4D85BD71EEFEC47426F4
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="SelectInt")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=22BEC146CF9A46BD82A0992F6606A552,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=A778D4E094444C38AF13C880FDD28B64,PinName="bPickA",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_IsRosterDeadTotal 0644513ACFC94E6E8B741B5A36CFD306,),)
+   CustomProperties Pin (PinId=14BE2A7146154829A5F1383EE920BEA7,PinName="A",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="1",)
+   CustomProperties Pin (PinId=6BF8CEF602784725AF9AEA755D2ADDA7,PinName="B",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="0",)
+   CustomProperties Pin (PinId=410F1DB9A1AE4B148C6C867E2488E387,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CountRosterDeadTotal 61E7BB70A5BD41B9A3C3AA4CC04848EE,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CountRosterDeadTotal"
+   NodePosX=2320
+   NodePosY=480
+   NodeGuid=C79DF7239ED14E4C81026B3E94681277
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="Add_IntInt")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=C7B4D53238F544DD97F2E88CACBF39DA,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=12AB09B442AB4A889A19D7253257C5F9,PinName="A",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadRosterDeadTotal 09D51CCF41B04875B3A87092F53BDFC8,),)
+   CustomProperties Pin (PinId=61E7BB70A5BD41B9A3C3AA4CC04848EE,PinName="B",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DeltaRosterDeadTotal 410F1DB9A1AE4B148C6C867E2488E387,),)
+   CustomProperties Pin (PinId=25685F18C1654893958CD3DCA0912D3C,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_SaveRosterDeadTotal A84D9F7BF5EC4E81AEF30027C8BBEEC7,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SWG_SaveRosterDeadTotal"
+   NodePosX=0
+   NodePosY=720
+   NodeGuid=337F8ADA83794C1C875B092F156A7BBA
+   VariableReference=(MemberName="RosterDeadTotal",bSelfContext=True)
+   CustomProperties Pin (PinId=EDFFA273988C402CAB617F4B040A0AE5,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_SaveRosterWoundedTotal CF0260331DF9495CA7FD3CBB6865C72B,),)
+   CustomProperties Pin (PinId=73345083F2E3449DB3D8FE9A9EA01960,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=A84D9F7BF5EC4E81AEF30027C8BBEEC7,PinName="RosterDeadTotal",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CountRosterDeadTotal 25685F18C1654893958CD3DCA0912D3C,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_RenderedRosterSize"
+   NodePosX=290
+   NodePosY=720
+   NodeGuid=558A2BFA0CAC4FC5B7024B2492EF5BDF
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.PanelWidget'",MemberName="GetChildrenCount")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=902502A00C6F4E8DAF83501B5C502EE9,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.PanelWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_CountedRosterRows 64824CCA99BA4153BA22E3A524F80FE9,),)
+   CustomProperties Pin (PinId=0A017D577AA04F8181F7602BCD2679B7,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RosterSizeNumber BF69F1E69CAC4F4B803E858B42120F23,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_RosterSizeNumber"
+   NodePosX=580
+   NodePosY=720
+   NodeGuid=D3EB79F2A9724EF28D085FE80A07A2C2
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",MemberName="Conv_IntToString")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=EEBA7C46413945AFB41C8D9D3B3BAD7F,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=BF69F1E69CAC4F4B803E858B42120F23,PinName="InInt",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RenderedRosterSize 0A017D577AA04F8181F7602BCD2679B7,),)
+   CustomProperties Pin (PinId=0F50D0A5E63E47D7A670D299C5E298B6,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RosterSizeCaption AF3476FFEBEF4D90955238B475AEE511,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_RosterSizeCaption"
+   NodePosX=870
+   NodePosY=720
+   NodeGuid=E3FDA26BC20D4880A2E91AEA838D9BD3
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",MemberName="Concat_StrStr")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=65B2D0D981F4444EBCA6AC22DE6C8689,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=AF3476FFEBEF4D90955238B475AEE511,PinName="A",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RosterSizeNumber 0F50D0A5E63E47D7A670D299C5E298B6,),)
+   CustomProperties Pin (PinId=A5757DD582734196BD2CC0FFB0EF37AD,PinName="B",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="/6",)
+   CustomProperties Pin (PinId=C8F2120BD1DD41B1B92AE02350D50F5A,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RosterSizeText A73B20039F944FB89891E05F4F7F25E4,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_RosterSizeText"
+   NodePosX=1160
+   NodePosY=720
+   NodeGuid=C1957C61F87E4C9496D8622CB32151CE
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",MemberName="Conv_StringToText")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=23C98AC51A1C46B5BB6ACABFB8AFA6BB,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=A73B20039F944FB89891E05F4F7F25E4,PinName="InString",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RosterSizeCaption C8F2120BD1DD41B1B92AE02350D50F5A,),)
+   CustomProperties Pin (PinId=DBE041ADEF874C1C8B9D0AEB08B61EB2,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetHeaderCounts 43B14356258D428397904FA8E6044FF3,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadHeaderCounts"
+   NodePosX=1450
+   NodePosY=720
+   NodeGuid=A3CB4C50982849ECA2B1F08F002A5128
+   VariableReference=(bSelfContext=True,MemberName="HeaderCounts")
+   CustomProperties Pin (PinId=B91202E1771F4DE7928893FFC78CC312,PinName="HeaderCounts",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetHeaderCounts 083E304FC9474BF29911BC62655F9BF1,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_SetHeaderCounts"
+   NodePosX=1740
+   NodePosY=720
+   NodeGuid=B1735C3EA27F47AFAC6A00420B2A213A
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",MemberName="SetText")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=083E304FC9474BF29911BC62655F9BF1,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadHeaderCounts B91202E1771F4DE7928893FFC78CC312,),)
+   CustomProperties Pin (PinId=68502412B5DA40BF9297286873075E1D,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MacroInstance_SWG_CountRenderedRosterRows 5E9BDE5E1BFB4038A0E9ED3303B75884,),)
+   CustomProperties Pin (PinId=422DB9E9FB17421FB1C422797F327DDD,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetRosterTotals D65277A440D6482CA76C8362908CA8B8,),)
+   CustomProperties Pin (PinId=43B14356258D428397904FA8E6044FF3,PinName="InText",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RosterSizeText DBE041ADEF874C1C8B9D0AEB08B61EB2,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_ALIVERosterDigits"
+   NodePosX=2030
+   NodePosY=720
+   NodeGuid=ABF38AA37FC6403EBF00F0E25697DAC6
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",MemberName="Conv_IntToString")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=F7C525A445034E26A9D1462082BAE839,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=12DBD8E33C3F49769FE62C7062C959A3,PinName="InInt",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadRosterAliveTotal BA20160CBA6644239435F94F43F7D486,),)
+   CustomProperties Pin (PinId=108F13C1FF2645BEB8341252423E4689,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_ALIVERosterCaption 58F141B0C8F14C81B358E6681FC35094,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_ALIVERosterCaption"
+   NodePosX=2320
+   NodePosY=720
+   NodeGuid=6CD568924CCE4E73825D5AFBF5600609
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",MemberName="Concat_StrStr")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=738460D2B7D34F709D6F98FF2E69BED4,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=58F141B0C8F14C81B358E6681FC35094,PinName="A",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_ALIVERosterDigits 108F13C1FF2645BEB8341252423E4689,),)
+   CustomProperties Pin (PinId=5D551CA071C749CAA89B50D1ADCF8DF8,PinName="B",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue=" ALIVE",)
+   CustomProperties Pin (PinId=82461A253C7E47EEBCCB60E897378A76,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_WOUNDEDRosterDivider 9A01D46FF4994250B23F777D84BD8B1C,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_WOUNDEDRosterDigits"
+   NodePosX=0
+   NodePosY=960
+   NodeGuid=CAA87F1EC57D4947ADA1CB10C42ADAF1
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",MemberName="Conv_IntToString")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=6A0C7A90E33F46E1BCEF3C5CC69694C4,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=4BE8224830D34F33A8E8CE165DBCF194,PinName="InInt",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadRosterWoundedTotal AAC343AC0C844751AB3925335A96E4C5,),)
+   CustomProperties Pin (PinId=7A42B72A0AA34E6CAACCBD79777D74E9,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_WOUNDEDRosterCaption AFA471DF70A84BFCAA116508AECE7DD9,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_WOUNDEDRosterCaption"
+   NodePosX=290
+   NodePosY=960
+   NodeGuid=382A7B466ACC413BBC721955DCFA3C3D
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",MemberName="Concat_StrStr")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=E087A23BD7CA4BA8A20ECAA119D16000,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=AFA471DF70A84BFCAA116508AECE7DD9,PinName="A",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_WOUNDEDRosterDigits 7A42B72A0AA34E6CAACCBD79777D74E9,),)
+   CustomProperties Pin (PinId=172ABB19300D4BAA86EED483490AA0F9,PinName="B",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue=" WOUNDED",)
+   CustomProperties Pin (PinId=B35EBEE9F2B64F4EA07134E1FB855007,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_WOUNDEDJoinRosterFooter 4C0AD24CD562403C909D431ADE5DEC15,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_WOUNDEDRosterDivider"
+   NodePosX=580
+   NodePosY=960
+   NodeGuid=E88EB7B79D2341C99E5B54FC5A418BD8
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",MemberName="Concat_StrStr")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=1179361D7CDA4ABB8D6541E5F922E4B9,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=9A01D46FF4994250B23F777D84BD8B1C,PinName="A",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_ALIVERosterCaption 82461A253C7E47EEBCCB60E897378A76,),)
+   CustomProperties Pin (PinId=9C2F840584CC4BCAB32DCE755853EED9,PinName="B",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="   /   ",)
+   CustomProperties Pin (PinId=CF258B23BAFB4B918EE3B665349C6898,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_WOUNDEDJoinRosterFooter 6D6CEE7C19954337A8DA0A75D29E60C2,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_WOUNDEDJoinRosterFooter"
+   NodePosX=870
+   NodePosY=960
+   NodeGuid=0FF91E3F062740A196BEE7124056BB42
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",MemberName="Concat_StrStr")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=B0260FC56BAD4D0591718744927E0FE8,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=6D6CEE7C19954337A8DA0A75D29E60C2,PinName="A",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_WOUNDEDRosterDivider CF258B23BAFB4B918EE3B665349C6898,),)
+   CustomProperties Pin (PinId=4C0AD24CD562403C909D431ADE5DEC15,PinName="B",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_WOUNDEDRosterCaption B35EBEE9F2B64F4EA07134E1FB855007,),)
+   CustomProperties Pin (PinId=E654761D152949F584C50669680A35BD,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DEADRosterDivider 1E0C7F2D9360407FB5F5D89FBBCC2F03,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_DEADRosterDigits"
+   NodePosX=1160
+   NodePosY=960
+   NodeGuid=8BF0388B119948259F21AFA3627B4189
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",MemberName="Conv_IntToString")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=2FAFC7E9D61B48EC8CA1940B0A067FDE,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=A9CE5E617B09446CAD8F034D734ACF47,PinName="InInt",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadRosterDeadTotal 09D51CCF41B04875B3A87092F53BDFC8,),)
+   CustomProperties Pin (PinId=B22CD6EC97BF4D27BDD4D0E33F46604F,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DEADRosterCaption 91D1DDBD60DC43F7AB88B7BF57C23EDB,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_DEADRosterCaption"
+   NodePosX=1450
+   NodePosY=960
+   NodeGuid=54E51A0F10EF49F1AEBBA143206013DC
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",MemberName="Concat_StrStr")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=E7CEBB12666E4A46AEC2778C83F961FF,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=91D1DDBD60DC43F7AB88B7BF57C23EDB,PinName="A",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DEADRosterDigits B22CD6EC97BF4D27BDD4D0E33F46604F,),)
+   CustomProperties Pin (PinId=0023BC61641748829768FF9077F2ECE2,PinName="B",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue=" DEAD",)
+   CustomProperties Pin (PinId=F61D4E3348B94D86A1C6D035C42042A0,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DEADJoinRosterFooter B7D994C2484747FA98C11B78DE27D70C,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_DEADRosterDivider"
+   NodePosX=1740
+   NodePosY=960
+   NodeGuid=DCDD87BE87F54860AF2FC402D7BB982F
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",MemberName="Concat_StrStr")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=35BAE6120CC54398B528A4DF03953DFA,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=1E0C7F2D9360407FB5F5D89FBBCC2F03,PinName="A",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_WOUNDEDJoinRosterFooter E654761D152949F584C50669680A35BD,),)
+   CustomProperties Pin (PinId=796D19DA02284A14AB976EF9E7590E6C,PinName="B",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="   /   ",)
+   CustomProperties Pin (PinId=FB6F4F4412C3435EBE60E832227A6FE4,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DEADJoinRosterFooter B78F850C30A54619B16E14EEC392E27E,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_DEADJoinRosterFooter"
+   NodePosX=2030
+   NodePosY=960
+   NodeGuid=7BF04223D4B04252848FCD0569C50287
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",MemberName="Concat_StrStr")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=6682DDB3713147A6B3CBF7D07C1B08A5,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=B78F850C30A54619B16E14EEC392E27E,PinName="A",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DEADRosterDivider FB6F4F4412C3435EBE60E832227A6FE4,),)
+   CustomProperties Pin (PinId=B7D994C2484747FA98C11B78DE27D70C,PinName="B",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DEADRosterCaption F61D4E3348B94D86A1C6D035C42042A0,),)
+   CustomProperties Pin (PinId=53D69F4C1D3C43F2B3AD2DC51B0EDFC7,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RosterFooterText 490C4950A89046C0B963B3B5186A8617,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_RosterFooterText"
+   NodePosX=2320
+   NodePosY=960
+   NodeGuid=0C9AB4ADD14C41BEAC89D2A943872950
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",MemberName="Conv_StringToText")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=84A2C86A2B1E495890A123ED3CC5AC9E,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=490C4950A89046C0B963B3B5186A8617,PinName="InString",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_DEADJoinRosterFooter 53D69F4C1D3C43F2B3AD2DC51B0EDFC7,),)
+   CustomProperties Pin (PinId=87D266B4D44C4C11A00EDF5C4A690615,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetRosterTotals DBD39D9A85AB4450948BF0CFA4470006,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadRosterTotals"
+   NodePosX=0
+   NodePosY=1200
+   NodeGuid=EE358B0C42D94289822051364D3A2F8C
+   VariableReference=(bSelfContext=True,MemberName="RosterTotals")
+   CustomProperties Pin (PinId=F6717C5300864171A8E724BD55DDDFC6,PinName="RosterTotals",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetRosterTotals E5A48F5FC3B54B0D9CC1E2F54B4E42ED,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_SetRosterTotals"
+   NodePosX=290
+   NodePosY=1200
+   NodeGuid=C797A83EA4C049688EDFB0DFE1973BF8
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",MemberName="SetText")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=E5A48F5FC3B54B0D9CC1E2F54B4E42ED,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.TextBlock'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadRosterTotals F6717C5300864171A8E724BD55DDDFC6,),)
+   CustomProperties Pin (PinId=D65277A440D6482CA76C8362908CA8B8,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SetHeaderCounts 422DB9E9FB17421FB1C422797F327DDD,),)
+   CustomProperties Pin (PinId=14F191497C824DA0BD458D93D50539C1,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=DBD39D9A85AB4450948BF0CFA4470006,PinName="InText",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RosterFooterText 87D266B4D44C4C11A00EDF5C4A690615,),)
+End Object

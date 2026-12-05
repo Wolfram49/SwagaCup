@@ -1,0 +1,18 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_CollectedConfirmedRevives"
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=DDFC67009E76438CAE2AE98F89D02A96
+   VariableReference=(MemberParent="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",MemberName="ObserverConfirmedRevives")
+   CustomProperties Pin (PinId=FCD1C04428BC481DB60E2868EF9C8C09,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=C7A29235B5B443D9922B2D042057F491,PinName="ObserverConfirmedRevives",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CollectedRevivesText B9A4D37DCFEB4838BB13D904D758ADF2,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CollectedRevivesText"
+   NodePosX=260
+   NodePosY=0
+   NodeGuid=A1B64206B22B414D9674BA8A239AB954
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",MemberName="Conv_IntToString")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=0E60A846C02F4B80BC938266AB84F708,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetStringLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=B9A4D37DCFEB4838BB13D904D758ADF2,PinName="InInt",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_CollectedConfirmedRevives C7A29235B5B443D9922B2D042057F491,),)
+   CustomProperties Pin (PinId=47DC2FCE5FC044EB9F05D7B0B3D2CCEB,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object

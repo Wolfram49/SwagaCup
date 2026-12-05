@@ -1,0 +1,66 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_RecordConfirmedReviveAuthority"
+   NodePosX=0
+   NodePosY=105
+   NodeGuid=9D0AC25E2F0A4DA6A841B7DB877EDFBB
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="HasAuthority")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=A9D04625AFC7471E8585B4B7D3ACF5C8,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=7EF7ABE6B0E3470B90587092473B9F93,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_RecordConfirmedReviveServerOnly CCAB60C297E34033A1CE7DC5E68C2F32,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_RecordConfirmedReviveServerOnly"
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=F49C971569AA43A8B5A66D00032ABD54
+   CustomProperties Pin (PinId=4B2A8F8490D34EBDA8EF7F2A636FB03C,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_ExecutionSequence_SWG_RecordReviveThenFeed 2059F9435B53423EAFBAC1753CF37CCB,),)
+   CustomProperties Pin (PinId=02734364BA9D4E17BA32E4BC54BC77CE,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_CastReviverController EF37B6A3B0CD42608CA13A92F328F236,),)
+   CustomProperties Pin (PinId=CCAB60C297E34033A1CE7DC5E68C2F32,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_RecordConfirmedReviveAuthority 7EF7ABE6B0E3470B90587092473B9F93,),)
+   CustomProperties Pin (PinId=6C6FE67CEAC642079B600C71ECB2EED7,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_ExecutionSequence Name="K2Node_ExecutionSequence_SWG_RecordReviveThenFeed"
+   NodePosX=-255
+   NodePosY=0
+   NodeGuid=393BBF8BB67045C8A83A5514CD25AEBF
+   CustomProperties Pin (PinId=E8EFF6B3B02C4828B7906AE44245E60F,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=2059F9435B53423EAFBAC1753CF37CCB,PinName="then_0",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_RecordConfirmedReviveServerOnly 4B2A8F8490D34EBDA8EF7F2A636FB03C,),)
+   CustomProperties Pin (PinId=8B27B286B6CA404FB30F397570E4828F,PinName="then_1",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_DynamicCast Name="K2Node_DynamicCast_SWG_CastReviverController"
+   NodePosX=225
+   NodePosY=0
+   NodeGuid=7D0E8640F4B740B0BE70D258F906D459
+   TargetType="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'"
+   CustomProperties Pin (PinId=EF37B6A3B0CD42608CA13A92F328F236,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_RecordConfirmedReviveServerOnly 02734364BA9D4E17BA32E4BC54BC77CE,),)
+   CustomProperties Pin (PinId=B7904B738C0B425381463E69221707ED,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_StoreConfirmedRevives 176C12A4C8F44720B013A1D9E725288F,),)
+   CustomProperties Pin (PinId=7C8A85AA43B04F33B6EE3974F5A26D03,PinName="CastFailed",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=BA3E2BE42676404F96E99297180F4FF8,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=1B70BCD0402B4F8CA7015D3F8AD0A78B,PinName="AsBPObserverController",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_CurrentConfirmedRevives A9B6857161A24432AAE79868AE73A505,K2Node_VariableSet_SWG_StoreConfirmedRevives 8A24CA02F44745AF91FC536801E7DADF,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_CurrentConfirmedRevives"
+   NodePosX=460
+   NodePosY=180
+   NodeGuid=4B41FA8F34704F6AB5409D85C4B25456
+   VariableReference=(MemberParent="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",MemberName="ObserverConfirmedRevives")
+   CustomProperties Pin (PinId=A9B6857161A24432AAE79868AE73A505,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_CastReviverController 1B70BCD0402B4F8CA7015D3F8AD0A78B,),)
+   CustomProperties Pin (PinId=16C5E02CF54448D9B95B35C39602B5EF,PinName="ObserverConfirmedRevives",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_IncrementConfirmedRevives 8368E569A38D4255A7F751AB61C2C586,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_IncrementConfirmedRevives"
+   NodePosX=700
+   NodePosY=180
+   NodeGuid=63619C814F7D4D62B75542640BC94EEC
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="Add_IntInt")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=33152F51A85A41E0922752FE2554861F,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=8368E569A38D4255A7F751AB61C2C586,PinName="A",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_CurrentConfirmedRevives 16C5E02CF54448D9B95B35C39602B5EF,),)
+   CustomProperties Pin (PinId=92B367CEF95349189D1CBBF9B4CEEF43,PinName="B",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="1",)
+   CustomProperties Pin (PinId=15B0B6082F704344BFBDC0D17A9EA947,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_StoreConfirmedRevives 2F6047D30E4F4A1C89CCA85AAA3A5CF2,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SWG_StoreConfirmedRevives"
+   NodePosX=970
+   NodePosY=0
+   NodeGuid=8193A8CD52BD466B9B643A9389900C8F
+   VariableReference=(MemberParent="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",MemberName="ObserverConfirmedRevives")
+   CustomProperties Pin (PinId=176C12A4C8F44720B013A1D9E725288F,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_CastReviverController B7904B738C0B425381463E69221707ED,),)
+   CustomProperties Pin (PinId=CF54A50005E746569DE7F36E6E44B5AF,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=8A24CA02F44745AF91FC536801E7DADF,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_CastReviverController 1B70BCD0402B4F8CA7015D3F8AD0A78B,),)
+   CustomProperties Pin (PinId=2F6047D30E4F4A1C89CCA85AAA3A5CF2,PinName="ObserverConfirmedRevives",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_IncrementConfirmedRevives 15B0B6082F704344BFBDC0D17A9EA947,),)
+End Object

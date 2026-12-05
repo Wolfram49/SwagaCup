@@ -1,0 +1,43 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_ComponentBoundEvent Name="K2Node_ComponentBoundEvent_SWG_OpenObserverSettings"
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=8A78A9CCC7374BFF8674303F71324BB7
+   DelegatePropertyName="OnClicked"
+   DelegateOwnerClass="/Script/CoreUObject.Class'/Script/UMG.Button'"
+   ComponentPropertyName="OpenSettingsButton"
+   EventReference=(MemberParent="/Script/CoreUObject.Package'/Script/UMG'",MemberName="OnButtonClickedEvent__DelegateSignature")
+   bInternalEvent=True
+   CustomFunctionName="BndEvt__WBP_ObserverSettingsButton_OpenSettingsButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature"
+   CustomProperties Pin (PinId=9BF281721C5F49B68F3DC38421DEA1E7,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=1291BF26E2074842927CEAF29240E20D,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_SettingsOwnerController 97AE33E24CA84076AD011171552F72CE,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_SettingsButtonOwner"
+   NodePosX=0
+   NodePosY=145
+   NodeGuid=A5816DD36EB64E73B23C201BF54D49ED
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",MemberName="GetOwningPlayer")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=81630BB2860443949305CE2344D7C1A6,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=B410E4A3457E4841BE64920C76A2D6B1,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerController'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_SettingsOwnerController 18952389462247B18AFBD79EBE4D2791,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_DynamicCast Name="K2Node_DynamicCast_SWG_SettingsOwnerController"
+   NodePosX=360
+   NodePosY=0
+   NodeGuid=58078F345EBF434FA70E6A125F509F1D
+   TargetType="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'"
+   CustomProperties Pin (PinId=97AE33E24CA84076AD011171552F72CE,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_ComponentBoundEvent_SWG_OpenObserverSettings 1291BF26E2074842927CEAF29240E20D,),)
+   CustomProperties Pin (PinId=B5394E74986347729063198E506B8927,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_OpenSettingsForOwner 795DB8A6660F41C1967D3C7544FC7BEC,),)
+   CustomProperties Pin (PinId=C9C9825361E7475BBB6BA7DCCC3370BA,PinName="CastFailed",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=18952389462247B18AFBD79EBE4D2791,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SettingsButtonOwner B410E4A3457E4841BE64920C76A2D6B1,),)
+   CustomProperties Pin (PinId=839D3110384240B38F30A16289368984,PinName="AsBP Observer Controller",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_OpenSettingsForOwner ED644E73A43C4B7E90FB7A951867FFDD,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_OpenSettingsForOwner"
+   NodePosX=680
+   NodePosY=0
+   NodeGuid=5466718D6C944C0B97DC2D9248699AD6
+   FunctionReference=(MemberParent="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",MemberName="OpenObserverSettings")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=ED644E73A43C4B7E90FB7A951867FFDD,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_SettingsOwnerController 839D3110384240B38F30A16289368984,),)
+   CustomProperties Pin (PinId=795DB8A6660F41C1967D3C7544FC7BEC,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_SettingsOwnerController B5394E74986347729063198E506B8927,),)
+   CustomProperties Pin (PinId=B71ECD2F3F10456ABB19CD90BCD0E2CA,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object

@@ -1,0 +1,53 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_ResetMatchRevivesAuthority"
+   NodePosX=0
+   NodePosY=105
+   NodeGuid=6BAC3809B4524CBBB2EB9F26E35C882B
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="HasAuthority")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=BE5A9F1783494B8B950B6D49A7E1D6AF,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=3AFAFB771DA14BCE8BD7C603248E25BC,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_ResetMatchRevivesServerOnly C5245800E08D45DDBDAF2958C0228EAE,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_ResetMatchRevivesServerOnly"
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=18A27A56C1F149EC829EAA1D274A4054
+   CustomProperties Pin (PinId=CBE82D87813E4AB5A035FA2E5D8B5AB0,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=97A3278433174C94987C68BE684054E9,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_FindControllersForReviveReset B9C09BBC4DB245219561A4C716082A5A,),)
+   CustomProperties Pin (PinId=C5245800E08D45DDBDAF2958C0228EAE,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_ResetMatchRevivesAuthority 3AFAFB771DA14BCE8BD7C603248E25BC,),)
+   CustomProperties Pin (PinId=9A74E4E6B5D04AE38B7A90AE6F061E5F,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_FindControllersForReviveReset"
+   NodePosX=288
+   NodePosY=0
+   NodeGuid=2567E714084A42359ABA66246F36C4E4
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.GameplayStatics'",MemberName="GetAllActorsOfClass")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=B20D97FA7D4B40038C5FDFDE49488621,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.GameplayStatics'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=B9C09BBC4DB245219561A4C716082A5A,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_ResetMatchRevivesServerOnly 97A3278433174C94987C68BE684054E9,),)
+   CustomProperties Pin (PinId=EC5A4534D2AE49CCBD943B824D48D0E8,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MacroInstance_SWG_VisitControllersForReviveReset 1EA57A550B2849A2A69DBC29E2B0156C,),)
+   CustomProperties Pin (PinId=F6BCD84AD4A94373AE4F9F862C11C765,PinName="WorldContextObject",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=25B25ACB2BDE4515984A8E7B73450E5E,PinName="ActorClass",PinType.PinCategory="class",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultObject="/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C",)
+   CustomProperties Pin (PinId=34CAC3E839574014B0D48BA1DF5FF06D,PinName="OutActors",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=Array,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MacroInstance_SWG_VisitControllersForReviveReset 98619980DB6B4B88A4BF61BA7C97B424,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_MacroInstance Name="K2Node_MacroInstance_SWG_VisitControllersForReviveReset"
+   NodePosX=608
+   NodePosY=0
+   NodeGuid=FC47FEE0AA2840C1BB8A7FAC5D3FC590
+   MacroGraphReference=(MacroGraph="/Script/Engine.EdGraph'/Engine/EditorBlueprintResources/StandardMacros.StandardMacros:ForEachLoop'",GraphBlueprint="/Script/Engine.Blueprint'/Engine/EditorBlueprintResources/StandardMacros.StandardMacros'",GraphGuid=99DBFD5540A796041F72A5A9DA655026)
+   CustomProperties Pin (PinId=1EA57A550B2849A2A69DBC29E2B0156C,PinName="Exec",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_FindControllersForReviveReset EC5A4534D2AE49CCBD943B824D48D0E8,),)
+   CustomProperties Pin (PinId=98619980DB6B4B88A4BF61BA7C97B424,PinName="Array",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=Array,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_FindControllersForReviveReset 34CAC3E839574014B0D48BA1DF5FF06D,),)
+   CustomProperties Pin (PinId=3D9E554A462043B894A4CE91F89AD94E,PinName="LoopBody",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_ResetConfirmedRevives EF3D0A60A6D2471ABE5AED2F931CC716,),)
+   CustomProperties Pin (PinId=08E55FFF42B14BD9A611510D92B1DFD4,PinName="Array Element",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_ResetConfirmedRevives BA168A03673E4CE2A03FCEEE5C8C1655,),)
+   CustomProperties Pin (PinId=D7884B71AEE24B8FBE4ACDC744284FFA,PinName="Array Index",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=55A725BD2BF04185BF64054C44C1642C,PinName="Completed",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SWG_ResetConfirmedRevives"
+   NodePosX=912
+   NodePosY=0
+   NodeGuid=3D6B473A6DA3435F974D36517FECA55D
+   VariableReference=(MemberParent="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",MemberName="ObserverConfirmedRevives")
+   CustomProperties Pin (PinId=EF3D0A60A6D2471ABE5AED2F931CC716,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MacroInstance_SWG_VisitControllersForReviveReset 3D9E554A462043B894A4CE91F89AD94E,),)
+   CustomProperties Pin (PinId=F3270C33A3B54C04A77C09AD70A59946,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=305C6B60CEE74289936A19DD60893CDF,PinName="ObserverConfirmedRevives",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="0",)
+   CustomProperties Pin (PinId=BA168A03673E4CE2A03FCEEE5C8C1655,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/SwagaCup/Killfeed/BP_ObserverController.BP_ObserverController_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_MacroInstance_SWG_VisitControllersForReviveReset 08E55FFF42B14BD9A611510D92B1DFD4,),)
+End Object

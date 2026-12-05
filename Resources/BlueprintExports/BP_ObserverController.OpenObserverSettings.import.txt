@@ -1,0 +1,163 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_SettingsIsLocalController"
+   NodePosX=0
+   NodePosY=154
+   NodeGuid=1F6224F2867A4AA5AF502E4213FC6DB2
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.PlayerController'",MemberName="IsLocalController")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=8D286866A63747DFA8437AD5ED6A33D1,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerController'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=E9E2D0D090F34B9D9D293E4A06884627,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_CheckSettingsIsLocalController ECEE94A7D88442FEB4B5089ABD0CEAEB,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_CheckSettingsIsLocalController"
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=0141EA8582494B2F9402DEDC6093320A
+   CustomProperties Pin (PinId=35546412E4DF4C55B67B7D293A1A629A,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=0E179C0255A54DCDBFBD92A6B583BF23,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_CheckSettingsIsAdmin 6C252B3ED27A46FEB37030048497A0D0,),)
+   CustomProperties Pin (PinId=ECEE94A7D88442FEB4B5089ABD0CEAEB,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_SettingsIsLocalController E9E2D0D090F34B9D9D293E4A06884627,),)
+   CustomProperties Pin (PinId=1AFDA6AF2CB441AA99D365AA3994DFB1,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_SettingsIsAdmin"
+   NodePosX=260
+   NodePosY=154
+   NodeGuid=DB19633351BF4BD68CF1CD2C8CC2B166
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Squad.SQPlayerController'",MemberName="IsAdmin")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=E7AC1A32C99E4AB3B338A689DEB1021A,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQPlayerController'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=387A20755D99432FBE46FEE356213863,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_CheckSettingsIsAdmin 01A88ECDE61940BFA99AEA15EA79A6A0,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_CheckSettingsIsAdmin"
+   NodePosX=260
+   NodePosY=0
+   NodeGuid=44E49768D2C045AAA2D33F070FE4963A
+   CustomProperties Pin (PinId=6C252B3ED27A46FEB37030048497A0D0,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_CheckSettingsIsLocalController 0E179C0255A54DCDBFBD92A6B583BF23,),)
+   CustomProperties Pin (PinId=1317E2BE94294FB2AA47B58809FC1692,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_CheckSettingsIsCameraMan 7857963D0D9C4E0DB0907F34651A9BF1,),)
+   CustomProperties Pin (PinId=01A88ECDE61940BFA99AEA15EA79A6A0,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_SettingsIsAdmin 387A20755D99432FBE46FEE356213863,),)
+   CustomProperties Pin (PinId=C53EBBDC395145209BE6B441A108EF76,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_SettingsIsCameraMan"
+   NodePosX=520
+   NodePosY=154
+   NodeGuid=7F6F5330512B490797B32097ACC73FCC
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Squad.SQPlayerController'",MemberName="IsCameraMan")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=59A474AAB6D3443D8195B9F7BA5D25B4,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQPlayerController'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=7B28FB0760C349AF9D25343B1F825598,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_CheckSettingsIsCameraMan 06EF5EA0EDAC4CFA94D26EECEA171904,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_CheckSettingsIsCameraMan"
+   NodePosX=520
+   NodePosY=0
+   NodeGuid=45536556A4C6494B85732700B146FE9A
+   CustomProperties Pin (PinId=7857963D0D9C4E0DB0907F34651A9BF1,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_CheckSettingsIsAdmin 1317E2BE94294FB2AA47B58809FC1692,),)
+   CustomProperties Pin (PinId=95F2E6AC46E0405B8C3DC3AAB366C355,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_CheckSettingsIsAdminCamera 71C7B870CDCF4C6CBD83A8CC387DE531,),)
+   CustomProperties Pin (PinId=06EF5EA0EDAC4CFA94D26EECEA171904,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_SettingsIsCameraMan 7B28FB0760C349AF9D25343B1F825598,),)
+   CustomProperties Pin (PinId=7BE387C0BC644BE18362E890B68CF27D,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_SettingsIsAdminCamera"
+   NodePosX=780
+   NodePosY=154
+   NodeGuid=3282D523E79740A0853D0ACC2AD0F926
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Squad.SQPlayerController'",MemberName="IsAdminCamera")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=2615C46EE06E4C5980218EDFA2A9AF11,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQPlayerController'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=6C99C05BDC2C448195214DDA4C2B7416,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_CheckSettingsIsAdminCamera 4688160B75B842EFB1CB53BD3C666BB2,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_CheckSettingsIsAdminCamera"
+   NodePosX=780
+   NodePosY=0
+   NodeGuid=879FCE40D56546D4A0EC9934F1CC4E30
+   CustomProperties Pin (PinId=71C7B870CDCF4C6CBD83A8CC387DE531,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_CheckSettingsIsCameraMan 95F2E6AC46E0405B8C3DC3AAB366C355,),)
+   CustomProperties Pin (PinId=2A313F7294834D8292685A7E0DF461DE,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SettingsPanelExists 7050CE46530A49249BD6D56F84CD480D,),)
+   CustomProperties Pin (PinId=4688160B75B842EFB1CB53BD3C666BB2,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_SettingsIsAdminCamera 6C99C05BDC2C448195214DDA4C2B7416,),)
+   CustomProperties Pin (PinId=4010A0FF24BF414A922857EC6C10855F,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ExistingSettingsPanel"
+   NodePosX=1060
+   NodePosY=180
+   NodeGuid=0A0985EA77984B85A4BC7F92C89A59BA
+   VariableReference=(bSelfContext=True,MemberName="ObserverControlPanel")
+   CustomProperties Pin (PinId=00DDDFA75A3B4D38B9CB7F6031F77042,PinName="ObserverControlPanel",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/UMG.WidgetBlueprintGeneratedClass'/SwagaCup/ObserverHUD/Widgets/WBP_ObserverControlPanel.WBP_ObserverControlPanel_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_HasSettingsPanel 8422F1F27CEC4C0ABADA8C05D6D91AA0,K2Node_CallFunction_SWG_SettingsPanelIsDisplayed 11A8968DBB954A0F891F170BD1F4D491,K2Node_CallFunction_SWG_RemountControlPanel B993BCF5954D40C08E5DE1EA971EC533,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_HasSettingsPanel"
+   NodePosX=1300
+   NodePosY=180
+   NodeGuid=DFEA86058CA64BB893184EFA4AF72F70
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",MemberName="IsValid")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=F1EE7E6C71184D3F991738ECAD9030C2,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=8422F1F27CEC4C0ABADA8C05D6D91AA0,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ExistingSettingsPanel 00DDDFA75A3B4D38B9CB7F6031F77042,),)
+   CustomProperties Pin (PinId=B4647CBF5F01439A9802DE59D22708AF,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SettingsPanelExists 114624851AB5417F860C6F0B48C5ACC5,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_SettingsPanelExists"
+   NodePosX=1110
+   NodePosY=0
+   NodeGuid=D30A0661234E427987B75E21A7932CE7
+   CustomProperties Pin (PinId=7050CE46530A49249BD6D56F84CD480D,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_CheckSettingsIsAdminCamera 2A313F7294834D8292685A7E0DF461DE,),)
+   CustomProperties Pin (PinId=BC3E7A49A730403CA3D17346F3BEFA1E,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SettingsPanelOpen DBD96F4F0EED461EA95B80EBDFBD2E77,),)
+   CustomProperties Pin (PinId=114624851AB5417F860C6F0B48C5ACC5,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_HasSettingsPanel B4647CBF5F01439A9802DE59D22708AF,),)
+   CustomProperties Pin (PinId=1CD8936585744EF8B18C8CAECC08B5DA,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CreateWidget_SWG_CreateObserverControlPanel 83F018BEC33248AD9ED66E5FB8868C0D,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_SettingsPanelIsDisplayed"
+   NodePosX=1570
+   NodePosY=180
+   NodeGuid=DEAFCDAA6E9A4B85A19686AA0FD99141
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",MemberName="IsInViewport")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=11A8968DBB954A0F891F170BD1F4D491,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ExistingSettingsPanel 00DDDFA75A3B4D38B9CB7F6031F77042,),)
+   CustomProperties Pin (PinId=1853D15543A04CE99A8CFD92DB791482,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SettingsPanelOpen 6B416181C8B34101B061B2BF0285AA18,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_SettingsPanelOpen"
+   NodePosX=1570
+   NodePosY=0
+   NodeGuid=C1CE0C73CE554FF380538A30E725406D
+   CustomProperties Pin (PinId=DBD96F4F0EED461EA95B80EBDFBD2E77,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SettingsPanelExists BC3E7A49A730403CA3D17346F3BEFA1E,),)
+   CustomProperties Pin (PinId=E6CBE66CAB4E42DCA79CDA1FB5E869F1,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=6B416181C8B34101B061B2BF0285AA18,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_SettingsPanelIsDisplayed 1853D15543A04CE99A8CFD92DB791482,),)
+   CustomProperties Pin (PinId=D9242B0EC6DE486B907D7738E415C7D7,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_RemountControlPanel 0CCE98D6E22F4B35A82A077EADF03D05,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_RemountControlPanel"
+   NodePosX=1830
+   NodePosY=0
+   NodeGuid=616B640B0DFD43CEA7690927F865A472
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",MemberName="AddToViewport")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=B993BCF5954D40C08E5DE1EA971EC533,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ExistingSettingsPanel 00DDDFA75A3B4D38B9CB7F6031F77042,),)
+   CustomProperties Pin (PinId=0CCE98D6E22F4B35A82A077EADF03D05,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SettingsPanelOpen D9242B0EC6DE486B907D7738E415C7D7,),)
+   CustomProperties Pin (PinId=5441F891E38D47FB82FB89DB090ECE14,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=FD03184E2109449FAB79B3190D384DBB,PinName="ZOrder",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="21",)
+End Object
+Begin Object Class=/Script/UMGEditor.K2Node_CreateWidget Name="K2Node_CreateWidget_SWG_CreateObserverControlPanel"
+   NodePosX=1560
+   NodePosY=420
+   NodeGuid=97391D6AF498437683F91E518385EE2F
+   CustomProperties Pin (PinId=83F018BEC33248AD9ED66E5FB8868C0D,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SettingsPanelExists 1CD8936585744EF8B18C8CAECC08B5DA,),)
+   CustomProperties Pin (PinId=4A365F24B4B546FE8CF9D0F6B9C92D52,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_StoreObserverControlPanel EAC5893B458641DE8C3908413F7A3A32,),)
+   CustomProperties Pin (PinId=14342D70B24F40EE8760F41995F9CE97,PinName="Class",PinType.PinCategory="class",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultObject="/SwagaCup/ObserverHUD/Widgets/WBP_ObserverControlPanel.WBP_ObserverControlPanel_C",)
+   CustomProperties Pin (PinId=17A3C8D7F9504AC69BB544D0F276E3D1,PinName="OwningPlayer",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerController'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_Self_SWG_OwnerOfObserverControlPanel 3016B0F23E074858AA4DBDBBFA9CE37B,),)
+   CustomProperties Pin (PinId=4FA84547603D45B287AED05E13FCECDB,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/UMG.WidgetBlueprintGeneratedClass'/SwagaCup/ObserverHUD/Widgets/WBP_ObserverControlPanel.WBP_ObserverControlPanel_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_StoreObserverControlPanel DBAB9D6639564D71BF927AE332256ADB,K2Node_CallFunction_SWG_MountObserverControlPanel 2176C2CA01E8417182FFE921DC4C3A25,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_Self Name="K2Node_Self_SWG_OwnerOfObserverControlPanel"
+   NodePosX=1350
+   NodePosY=565
+   NodeGuid=3B9FC1C864A14401961E33F1D792213C
+   CustomProperties Pin (PinId=3016B0F23E074858AA4DBDBBFA9CE37B,PinName="self",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.PlayerController'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CreateWidget_SWG_CreateObserverControlPanel 17A3C8D7F9504AC69BB544D0F276E3D1,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SWG_StoreObserverControlPanel"
+   NodePosX=1830
+   NodePosY=420
+   NodeGuid=7AD1C34DC56B49C8A10A6349A5739439
+   VariableReference=(MemberName="ObserverControlPanel",bSelfContext=True)
+   CustomProperties Pin (PinId=EAC5893B458641DE8C3908413F7A3A32,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CreateWidget_SWG_CreateObserverControlPanel 4A365F24B4B546FE8CF9D0F6B9C92D52,),)
+   CustomProperties Pin (PinId=4C1E6A6F83854952A0A4FFCD15CD65D0,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_MountObserverControlPanel 205294A47301462986FD620B8AC6EC60,),)
+   CustomProperties Pin (PinId=DBAB9D6639564D71BF927AE332256ADB,PinName="ObserverControlPanel",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/UMG.WidgetBlueprintGeneratedClass'/SwagaCup/ObserverHUD/Widgets/WBP_ObserverControlPanel.WBP_ObserverControlPanel_C'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CreateWidget_SWG_CreateObserverControlPanel 4FA84547603D45B287AED05E13FCECDB,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_MountObserverControlPanel"
+   NodePosX=2105
+   NodePosY=420
+   NodeGuid=2E37746FCD0E4D2F99E5DDBE884FE8AE
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",MemberName="AddToViewport")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=2176C2CA01E8417182FFE921DC4C3A25,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/UMG.UserWidget'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CreateWidget_SWG_CreateObserverControlPanel 4FA84547603D45B287AED05E13FCECDB,),)
+   CustomProperties Pin (PinId=205294A47301462986FD620B8AC6EC60,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_StoreObserverControlPanel 4C1E6A6F83854952A0A4FFCD15CD65D0,),)
+   CustomProperties Pin (PinId=5CBF7035A2184D4F9B335F7A2A205600,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=94CC74EC3CDF4E2CB90D971AAD541D4C,PinName="ZOrder",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="21",)
+End Object

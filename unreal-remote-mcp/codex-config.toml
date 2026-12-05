@@ -1,0 +1,6 @@
+[mcp_servers.unreal]
+command = 'C:\Tools\unreal-remote-mcp\.venv\Scripts\python.exe'
+args = ['-B', 'C:\Tools\unreal-remote-mcp\server.py']
+
+[mcp_servers.unreal.env]
+UNREAL_REMOTE_EXECUTION_PY = 'A:\SquadEditor\SquadEditor\UnrealEngine\Engine\Plugins\Experimental\PythonScriptPlugin\Content\Python\remote_execution.py'

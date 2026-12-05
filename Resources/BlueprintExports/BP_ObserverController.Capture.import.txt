@@ -1,0 +1,461 @@
+
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_CaptureServerHook"
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=6AD2160D757745968F368A09A68F036E
+   CustomProperties Pin (PinId=634144B38A2A4A2DB361EA7519D48E1C,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=19E6DE90E711432AB1FB2BEC107B6289,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_AuthorizeCaptureSnapshot 503D4F17F39442E888A6CC8E5226F8CF,),)
+   CustomProperties Pin (PinId=B9D2C98CD4CF4B949568FC84F88F6B0E,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_CaptureHasAuthority 39C199D1CAE147608F6F4FBF95B1BA7D,),)
+   CustomProperties Pin (PinId=0408A3A7793D4F1AAC60D964DF876490,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CaptureHasAuthority"
+   NodePosX=15
+   NodePosY=135
+   NodeGuid=BAB324F665AE435A9E413BC249915AC3
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="HasAuthority")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=D2D854C4C4D34618A6231D46DE0915E3,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=39C199D1CAE147608F6F4FBF95B1BA7D,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_CaptureServerHook B9D2C98CD4CF4B949568FC84F88F6B0E,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_IsAdmin"
+   NodePosX=230
+   NodePosY=200
+   NodeGuid=5C2CEA95DF6A4F28B506E9AE456B3A07
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Squad.SQPlayerController'",MemberName="IsAdmin")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=3F2F8571E47E44A98AA401814A114C6B,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQPlayerController'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=71049A4EE34D4FA98B392FD4E1462CFC,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CaptureObserverRole 765BD427AB0D497991BB45A0E222B502,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_IsCameraMan"
+   NodePosX=435
+   NodePosY=200
+   NodeGuid=7BC092AA11C9447DBA3C25F9D0B6E8A9
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Squad.SQPlayerController'",MemberName="IsCameraMan")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=8C706164AFD642448F91E9DE1E1F2271,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQPlayerController'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=DFDF21C1EBD043A0AB216EF9AFAFCA57,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CaptureObserverRole C909AFE084994560840BC7BE87DCF4FB,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_IsAdminCamera"
+   NodePosX=640
+   NodePosY=200
+   NodeGuid=3BA84CC127194830A3AFC3AC9BF35B2C
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Squad.SQPlayerController'",MemberName="IsAdminCamera")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=ED219B7A42084CC5A078F5D7CB9839AC,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQPlayerController'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=5AE5919BBB65410590C7881A2EC20D4B,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CaptureObserverActive 8E1BA6AE81F4440F9EDA6BB8C3055C70,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CaptureObserverRole"
+   NodePosX=860
+   NodePosY=222
+   NodeGuid=4B24C995D7004B4FB1A7C0DBCCFF606B
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="BooleanAND")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=8A8098147B3B4BEE81DE1009EC08EC4F,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=765BD427AB0D497991BB45A0E222B502,PinName="A",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_IsAdmin 71049A4EE34D4FA98B392FD4E1462CFC,),)
+   CustomProperties Pin (PinId=C909AFE084994560840BC7BE87DCF4FB,PinName="B",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_IsCameraMan DFDF21C1EBD043A0AB216EF9AFAFCA57,),)
+   CustomProperties Pin (PinId=DF94EB0428EA4883AA2E0DBCC931D904,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CaptureObserverActive 859B147285FE4BAF81ED72180E6F2B94,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CaptureObserverActive"
+   NodePosX=1050
+   NodePosY=222
+   NodeGuid=E0C77A7FD78842A8BFFFFB7354140419
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="BooleanAND")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=24A0886F2F6741E0A15253F1DC6AEC31,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=859B147285FE4BAF81ED72180E6F2B94,PinName="A",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CaptureObserverRole DF94EB0428EA4883AA2E0DBCC931D904,),)
+   CustomProperties Pin (PinId=8E1BA6AE81F4440F9EDA6BB8C3055C70,PinName="B",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_IsAdminCamera 5AE5919BBB65410590C7881A2EC20D4B,),)
+   CustomProperties Pin (PinId=ADAAA9C27E5D48BFAF0767536CBE420A,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_AuthorizeCaptureSnapshot D72B58CBE2834FFEA0C2CA5D872C8C24,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_AuthorizeCaptureSnapshot"
+   NodePosX=1250
+   NodePosY=0
+   NodeGuid=1B8072A172604F1FB01DFB7963E810F5
+   CustomProperties Pin (PinId=503D4F17F39442E888A6CC8E5226F8CF,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_CaptureServerHook 19E6DE90E711432AB1FB2BEC107B6289,),)
+   CustomProperties Pin (PinId=CEA100B3130148DCBC9A117491EC5D0A,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SampleAtFiveHertz 21D40FA184B647E5BC4BF2B4234A8FD8,),)
+   CustomProperties Pin (PinId=D72B58CBE2834FFEA0C2CA5D872C8C24,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_CaptureObserverActive ADAAA9C27E5D48BFAF0767536CBE420A,),)
+   CustomProperties Pin (PinId=2615A98BC14C46EF9DAD59948DC19B7B,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_DiscardWhenCameraEnds FE7224A09B074CC88E406C198E598776,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_StoredCaptureSnapshot"
+   NodePosX=1000
+   NodePosY=425
+   NodeGuid=E4946C6E6A2C41758FF40C9BFD44638A
+   VariableReference=(bSelfContext=True,MemberName="ObserverCaptureSnapshot")
+   CustomProperties Pin (PinId=585911A0C5B5487E9C23EA8F96ABB4D8,PinName="ObserverCaptureSnapshot",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector4'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_PreviousCaptureFields B3CD698BECF843E6B9B7A7D9153C2188,K2Node_CallFunction_SWG_CaptureChanged 0AE460C2B8C34F2199FD3F6368DACA10,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_PreviousCaptureFields"
+   NodePosX=1260
+   NodePosY=420
+   NodeGuid=6B026918860D4067975C2401B46F2C1F
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="BreakVector4")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=96F5665842FE4BD29FA78F1027C1AD6B,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=B3CD698BECF843E6B9B7A7D9153C2188,PinName="InVec",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector4'",PinType.ContainerType=None,PinType.bIsReference=True,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_StoredCaptureSnapshot 585911A0C5B5487E9C23EA8F96ABB4D8,),)
+   CustomProperties Pin (PinId=5271B2B6CCE745248BC5098003D50518,PinName="X",Direction="EGPD_Output",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=80003218C3D841539F09044706F5D5D3,PinName="Y",Direction="EGPD_Output",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=030D034DCC1740FEBFD5918FD4DFA545,PinName="Z",Direction="EGPD_Output",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=A46C3E1B4C914CBAB5AE67A032203CFF,PinName="W",Direction="EGPD_Output",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_HadCaptureSnapshot 95AED632EABC439989AFD3CCBAECDE0F,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_HadCaptureSnapshot"
+   NodePosX=1520
+   NodePosY=459
+   NodeGuid=B0B55CB688D34A509CB57BB157A86955
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="Greater_DoubleDouble")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=1E1EDE296A89416592FA8303A067D933,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=95AED632EABC439989AFD3CCBAECDE0F,PinName="A",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_PreviousCaptureFields A46C3E1B4C914CBAB5AE67A032203CFF,),)
+   CustomProperties Pin (PinId=C30099D4432341F18E8FBA5A94D585FA,PinName="B",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="0.0",)
+   CustomProperties Pin (PinId=3BAFF57250D14FBAA5CB75371E56E0D0,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_DiscardWhenCameraEnds 58CC485F20604CE08E5C70AA028399D0,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_DiscardWhenCameraEnds"
+   NodePosX=1460
+   NodePosY=590
+   NodeGuid=DB3E740AE3AB44819147B974072FA532
+   CustomProperties Pin (PinId=FE7224A09B074CC88E406C198E598776,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_AuthorizeCaptureSnapshot 2615A98BC14C46EF9DAD59948DC19B7B,),)
+   CustomProperties Pin (PinId=6204862535514A99BFB6EF99BECEA5C0,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_ClearCaptureSnapshot 36EB9A9F0B36459A83522AB00E70E79D,),)
+   CustomProperties Pin (PinId=58CC485F20604CE08E5C70AA028399D0,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_HadCaptureSnapshot 3BAFF57250D14FBAA5CB75371E56E0D0,),)
+   CustomProperties Pin (PinId=9A061D865225465A91B80722EA0D24A6,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SWG_ClearCaptureSnapshot"
+   NodePosX=1710
+   NodePosY=590
+   NodeGuid=C5B785E674454FC38CD5B2DC8C25F332
+   VariableReference=(MemberName="ObserverCaptureSnapshot",bSelfContext=True)
+   CustomProperties Pin (PinId=36EB9A9F0B36459A83522AB00E70E79D,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_DiscardWhenCameraEnds 6204862535514A99BFB6EF99BECEA5C0,),)
+   CustomProperties Pin (PinId=A3CC83A1F5B6420B8FEBB9FC9FE83A40,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=54B2FA427744418CA1EB85D7390E170C,PinName="ObserverCaptureSnapshot",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector4'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="(X=0.0,Y=0.0,Z=0.0,W=0.0)",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CaptureGameClock"
+   NodePosX=1470
+   NodePosY=215
+   NodeGuid=D006A7599B084362931623FA366B8187
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.GameplayStatics'",MemberName="GetTimeSeconds")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=D69F2766719340EEAD772617C265C3BC,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.GameplayStatics'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=6C444422D7B6496C8ACF9F20E8F6B91D,PinName="WorldContextObject",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=6C151B3C261440268BF98CCE4112C9C1,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_FiveSamplesPerSecond AC797DD023DB4930AA5D3BD01800EB32,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_FiveSamplesPerSecond"
+   NodePosX=1690
+   NodePosY=225
+   NodeGuid=FC3CDB071FE146B3ACD979FF3AA570BD
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="Multiply_DoubleDouble")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=51081ABD190342DB94734114FC8FFC9E,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=AC797DD023DB4930AA5D3BD01800EB32,PinName="A",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CaptureGameClock 6C151B3C261440268BF98CCE4112C9C1,),)
+   CustomProperties Pin (PinId=94BD07D2B81B465B9E9D9A3D387C8F55,PinName="B",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="5.0",)
+   CustomProperties Pin (PinId=3D3B932BAB374256BEB8810C704FA81D,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SampleBucket 49B74F18EADE4BFB9EC98351A8B9FEF4,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_SampleBucket"
+   NodePosX=1880
+   NodePosY=230
+   NodeGuid=91D44F330C364EFB843222F3707F1288
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="FTrunc")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=CBCE3E8D20BB402790A29029811BDAFB,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=49B74F18EADE4BFB9EC98351A8B9FEF4,PinName="A",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_FiveSamplesPerSecond 3D3B932BAB374256BEB8810C704FA81D,),)
+   CustomProperties Pin (PinId=58F306B26C0141F99BFE316CD6BB62EF,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CaptureSampleIsDue 831F44CF3C624C8E929DE9BEE8E8BDED,K2Node_VariableSet_SWG_RememberSampleBucket 5736E63ABAD2472CBBE374E0A4BC32F9,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_PreviousSampleBucket"
+   NodePosX=1700
+   NodePosY=405
+   NodeGuid=9DD9BFCAC30842CCAA5080CF300C4E06
+   VariableReference=(bSelfContext=True,MemberName="ObserverNextCaptureSample")
+   CustomProperties Pin (PinId=7FFA5A5BF74C476DA7E43B4030A28BAA,PinName="ObserverNextCaptureSample",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CaptureSampleIsDue 3A70A659B31B45E0A654405C91E1653A,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CaptureSampleIsDue"
+   NodePosX=2070
+   NodePosY=230
+   NodeGuid=5D07468A18A343858A52C7168A4B517A
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="NotEqual_IntInt")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=16B471D851064F7BBF76A64339DC7569,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=831F44CF3C624C8E929DE9BEE8E8BDED,PinName="A",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SampleBucket 58F306B26C0141F99BFE316CD6BB62EF,),)
+   CustomProperties Pin (PinId=3A70A659B31B45E0A654405C91E1653A,PinName="B",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_PreviousSampleBucket 7FFA5A5BF74C476DA7E43B4030A28BAA,),)
+   CustomProperties Pin (PinId=6FCB3FACCA4C468D8727044ABF2A4A30,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SampleAtFiveHertz 5F2EFAAF79A04914A060BD0059CDC4A9,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_SampleAtFiveHertz"
+   NodePosX=2040
+   NodePosY=0
+   NodeGuid=FFDF77AC3C8F44C7B771B1D91E2D4B5A
+   CustomProperties Pin (PinId=21D40FA184B647E5BC4BF2B4234A8FD8,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_AuthorizeCaptureSnapshot CEA100B3130148DCBC9A117491EC5D0A,),)
+   CustomProperties Pin (PinId=91EC1256EF774C558FD4C0B96B012570,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_RememberSampleBucket F1240BC98C5C4829B40D713947609C45,),)
+   CustomProperties Pin (PinId=5F2EFAAF79A04914A060BD0059CDC4A9,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_CaptureSampleIsDue 6FCB3FACCA4C468D8727044ABF2A4A30,),)
+   CustomProperties Pin (PinId=953097D9ABA9423A97A2B6341D125C2E,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SWG_RememberSampleBucket"
+   NodePosX=2260
+   NodePosY=0
+   NodeGuid=4B90C47A63BF41A2948932272BD74BCC
+   VariableReference=(MemberName="ObserverNextCaptureSample",bSelfContext=True)
+   CustomProperties Pin (PinId=F1240BC98C5C4829B40D713947609C45,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SampleAtFiveHertz 91EC1256EF774C558FD4C0B96B012570,),)
+   CustomProperties Pin (PinId=907941FFA6F04298A42B4D20EDFBEC4C,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_HasCachedAntenna 1159D970F4F34B8D9AB2E0816E25A658,),)
+   CustomProperties Pin (PinId=5736E63ABAD2472CBBE374E0A4BC32F9,PinName="ObserverNextCaptureSample",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_SampleBucket 58F306B26C0141F99BFE316CD6BB62EF,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadAntennaComponent"
+   NodePosX=2250
+   NodePosY=440
+   NodeGuid=41AE60CD95C4423F9F58327C51F9DA79
+   VariableReference=(bSelfContext=True,MemberName="ObserverCaptureZone")
+   CustomProperties Pin (PinId=A5A89EC4774241F48D6A57DEFC11982F,PinName="ObserverCaptureZone",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_ValidCachedAntenna 26730EFBE00A42CA9E3A2DDAA0470325,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_ValidCachedAntenna"
+   NodePosX=2470
+   NodePosY=250
+   NodeGuid=441943CD0163478FBE5167BE6C47725A
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",MemberName="IsValid")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=B6DF1AF5567843DE850FEE8F2696A796,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=26730EFBE00A42CA9E3A2DDAA0470325,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadAntennaComponent A5A89EC4774241F48D6A57DEFC11982F,),)
+   CustomProperties Pin (PinId=A3BDAC7BC8EE4870990D9929B35D240E,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_HasCachedAntenna 4D78DE4A14444E5CBC26F48FA9272CAE,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_HasCachedAntenna"
+   NodePosX=2480
+   NodePosY=0
+   NodeGuid=C11F56CDD3FE4EE18A49CED9C536F201
+   CustomProperties Pin (PinId=1159D970F4F34B8D9AB2E0816E25A658,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_RememberSampleBucket 907941FFA6F04298A42B4D20EDFBEC4C,),)
+   CustomProperties Pin (PinId=BDDA5212D19B476B9D5B8E0F7F72AD24,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SendCaptureOnChange 439D1A6C6AD847BCAA3339B37C567AAD,),)
+   CustomProperties Pin (PinId=4D78DE4A14444E5CBC26F48FA9272CAE,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_ValidCachedAntenna A3BDAC7BC8EE4870990D9929B35D240E,),)
+   CustomProperties Pin (PinId=309A96083B5F4F0B9E362EE85BE47D0D,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_FindAntennaActor 357CB927F1344E5F951808C4BACB5049,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_FindAntennaActor"
+   NodePosX=2730
+   NodePosY=305
+   NodeGuid=6E96ED7EDF9A4F149C0627B887A50700
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.GameplayStatics'",MemberName="GetActorOfClass")
+   bDefaultsToPureFunc=False
+   CustomProperties Pin (PinId=D6B9ED6874B2482E85ADD4256629FCAE,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.GameplayStatics'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=357CB927F1344E5F951808C4BACB5049,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_HasCachedAntenna 309A96083B5F4F0B9E362EE85BE47D0D,),)
+   CustomProperties Pin (PinId=69B4A309ECA5441DACCFA868E79D4DA2,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_AntennaActorExists 769CD2CD6EAC4FDC9C1C590585CF80A3,),)
+   CustomProperties Pin (PinId=A5CD3031A1344483BC814215EC4C1281,PinName="WorldContextObject",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=8F5D72FF14E94AC0B2081608931BAA17,PinName="ActorClass",PinType.PinCategory="class",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultObject="/Game/Blueprints/Placeable/CaptureZones/BP_CaptureZone.BP_CaptureZone_C",)
+   CustomProperties Pin (PinId=8F52F8E8A46E4B00BD0D4610DB137B9F,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_FoundAntennaActor 19B7545CF36C4A3E83BA174FB17E1CF7,K2Node_CallFunction_SWG_GetAntennaComponent 225EF391774241A88AAD65707C6DF65A,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_FoundAntennaActor"
+   NodePosX=2970
+   NodePosY=470
+   NodeGuid=A77F6224FF8840B4A0C223A646543E53
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",MemberName="IsValid")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=6E4CC6FCAC6B4AAC94D333CAF8D8F054,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=19B7545CF36C4A3E83BA174FB17E1CF7,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_FindAntennaActor 8F52F8E8A46E4B00BD0D4610DB137B9F,),)
+   CustomProperties Pin (PinId=39A46B43850D4769B33EE0A4CD52A5F0,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_AntennaActorExists CFD3A672EEE440C0B8C2A11FA076E7A8,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_AntennaActorExists"
+   NodePosX=2980
+   NodePosY=305
+   NodeGuid=2A2E9081A9854CD5A709DBCDA5DD654E
+   CustomProperties Pin (PinId=769CD2CD6EAC4FDC9C1C590585CF80A3,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_FindAntennaActor 69B4A309ECA5441DACCFA868E79D4DA2,),)
+   CustomProperties Pin (PinId=17621262DDD043E2899EAAFA4CBA70F7,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_AntennaCaptureComponent 122034C706494BF6B58DCCD965A137FA,),)
+   CustomProperties Pin (PinId=CFD3A672EEE440C0B8C2A11FA076E7A8,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_FoundAntennaActor 39A46B43850D4769B33EE0A4CD52A5F0,),)
+   CustomProperties Pin (PinId=F237732DA3F8440D86DEABA9E9ABA59F,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_GetAntennaComponent"
+   NodePosX=3220
+   NodePosY=472
+   NodeGuid=03CAAD594A7146A3B2C14335CED22949
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.Actor'",MemberName="GetComponentByClass")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=225EF391774241A88AAD65707C6DF65A,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.Actor'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_FindAntennaActor 8F52F8E8A46E4B00BD0D4610DB137B9F,),)
+   CustomProperties Pin (PinId=D6B535C9DA5749F995F2A85C8CE3BF99,PinName="ComponentClass",PinType.PinCategory="class",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.ActorComponent'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultObject="/Script/Squad.SQCaptureZoneComponent",)
+   CustomProperties Pin (PinId=A51536ECEEF342B8905ACA07FA8554AB,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_AntennaCaptureComponent A6BAD4FB107048F3831DD07EE5C406C9,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_DynamicCast Name="K2Node_DynamicCast_SWG_AntennaCaptureComponent"
+   NodePosX=3440
+   NodePosY=305
+   NodeGuid=A4A4522BBBC94B309CC0893EC2184F8D
+   TargetType="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'"
+   CustomProperties Pin (PinId=122034C706494BF6B58DCCD965A137FA,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_AntennaActorExists 17621262DDD043E2899EAAFA4CBA70F7,),)
+   CustomProperties Pin (PinId=014BF1598DE94449A0621340E7EC50FC,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_ChooseAntennaOnly 63C51A490F714411BCBC5397B9A05964,),)
+   CustomProperties Pin (PinId=087E2F0A7AA648888DD08D0BB767FC65,PinName="CastFailed",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=A6BAD4FB107048F3831DD07EE5C406C9,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_GetAntennaComponent A51536ECEEF342B8905ACA07FA8554AB,),)
+   CustomProperties Pin (PinId=A5E72C9D6B8646CDA2A1048BAFF7AF82,PinName="AsSQCaptureZoneComponent",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadAntennaName AA9F844FACFE4389AB069917218D630C,K2Node_VariableSet_SWG_RememberAntenna EE87F9A98A4A42C7BDEE005A8ACF5BC3,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadAntennaName"
+   NodePosX=3400
+   NodePosY=665
+   NodeGuid=6E71FA56E87D4A37B863D83BB489FCD6
+   VariableReference=(MemberParent="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",MemberName="FlagName")
+   CustomProperties Pin (PinId=AA9F844FACFE4389AB069917218D630C,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_AntennaCaptureComponent A5E72C9D6B8646CDA2A1048BAFF7AF82,),)
+   CustomProperties Pin (PinId=1B6173B3A98B439EB180A622A044B27C,PinName="FlagName",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_OnlyDepotAntenna 7A563C6BA5D542C0BAFCD66E8BAF6869,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_OnlyDepotAntenna"
+   NodePosX=3690
+   NodePosY=665
+   NodeGuid=418DCAE8240C484C8054A1B369224873
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",MemberName="EqualEqual_TextText")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=D552BAEC81844AF89434EDA300E92181,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=7A563C6BA5D542C0BAFCD66E8BAF6869,PinName="A",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadAntennaName 1B6173B3A98B439EB180A622A044B27C,),)
+   CustomProperties Pin (PinId=75AAC43813374F298DB4988A50F5A23E,PinName="B",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_AntennaName FFB0BC00C4D24C6D95095DA5F6A81DAF,),)
+   CustomProperties Pin (PinId=3D7CCBF092EC407A8AD9ACDD764A6DD9,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_ChooseAntennaOnly 861D519B09E248DAAB8DDFEB405A7146,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_AntennaName"
+   NodePosX=3430
+   NodePosY=810
+   NodeGuid=C094E39BC69A4967B066A6171E2B4F92
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",MemberName="Conv_StringToText")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=41207C7C6C9044BDABC9308191FA957D,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetTextLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=F8E8338A1769420698067384AE4F81DC,PinName="InString",PinType.PinCategory="string",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="Antenna",)
+   CustomProperties Pin (PinId=FFB0BC00C4D24C6D95095DA5F6A81DAF,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="text",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_OnlyDepotAntenna 75AAC43813374F298DB4988A50F5A23E,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_ChooseAntennaOnly"
+   NodePosX=3680
+   NodePosY=430
+   NodeGuid=BD4AA516AC794C14ACF1E14B2DD8ED04
+   CustomProperties Pin (PinId=63C51A490F714411BCBC5397B9A05964,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_AntennaCaptureComponent 014BF1598DE94449A0621340E7EC50FC,),)
+   CustomProperties Pin (PinId=714B845E7ED9484C8E05BAF96C260618,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_RememberAntenna 411B41664CD44241ACAA7F55E2F6D812,),)
+   CustomProperties Pin (PinId=861D519B09E248DAAB8DDFEB405A7146,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_OnlyDepotAntenna 3D7CCBF092EC407A8AD9ACDD764A6DD9,),)
+   CustomProperties Pin (PinId=F08010E651DD4856BD621D738D370A46,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SWG_RememberAntenna"
+   NodePosX=3710
+   NodePosY=305
+   NodeGuid=72EDA7179C8146719AB1ED7FF408944E
+   VariableReference=(MemberName="ObserverCaptureZone",bSelfContext=True)
+   CustomProperties Pin (PinId=411B41664CD44241ACAA7F55E2F6D812,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_ChooseAntennaOnly 714B845E7ED9484C8E05BAF96C260618,),)
+   CustomProperties Pin (PinId=0CD202C84B0D4107B05C9ECE52F419DE,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SendCaptureOnChange 439D1A6C6AD847BCAA3339B37C567AAD,),)
+   CustomProperties Pin (PinId=EE87F9A98A4A42C7BDEE005A8ACF5BC3,PinName="ObserverCaptureZone",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_DynamicCast_SWG_AntennaCaptureComponent A5E72C9D6B8646CDA2A1048BAFF7AF82,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_AntennaForSample"
+   NodePosX=3690
+   NodePosY=800
+   NodeGuid=5E153DE9A1684592AD8B83466D056C44
+   VariableReference=(bSelfContext=True,MemberName="ObserverCaptureZone")
+   CustomProperties Pin (PinId=71F3DF2453ED4E40B6BC4C2EDDDD0588,PinName="ObserverCaptureZone",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadCapturePercent 2AB8932F4FB746A4A5CE57FD37B0EEAE,K2Node_VariableGet_SWG_ReadOwningTeam 0CDD942C28844B96B79361DE195A263A,K2Node_VariableGet_SWG_ReadCapturingTeam 05ED6E52DB92497B9F590897FBEED274,K2Node_VariableGet_SWG_ReadCapturePercentDirection CC139653E8C84FB4AFED5B7BE76F82CE,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_PackCaptureSnapshot"
+   NodePosX=4410
+   NodePosY=690
+   NodeGuid=03F0C6AD31B9402A92DEB87D88E703D7
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="MakeVector4")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=CAD542D025E04779A6C0C629C24622CA,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=5ED5C56263AE4DA5AC3FFF85486EECDA,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector4'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CaptureChanged 5045543C632C461DAA336ED75E92C30D,K2Node_VariableSet_SWG_PublishOwnerCaptureSnapshot F3E1D8098EDE4B6C8F4129E3B36106CB,),)
+   CustomProperties Pin (PinId=92FD6748E5CF4B32B2876878373B13C0,PinName="X",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadCapturePercent 359322BF475E4F489299095C7B57982E,),)
+   CustomProperties Pin (PinId=5BE6229DD72F4C15BE1DE0ABF2C022F2,PinName="Y",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_OwningTeamDouble C1AA3B6A46E64CAFB8C501493F11D129,),)
+   CustomProperties Pin (PinId=0D525757AD134D90AC5296BDEF68F32F,PinName="Z",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CapturingTeamDouble 2D2E57330A054FC8A5E406BC8576FDFC,),)
+   CustomProperties Pin (PinId=0650D190E93A488ABC28459DDDAB69AC,PinName="W",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CapturePercentDirectionDouble 1AA6F6FC475C4586AB3AF6690BA9CB58,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadCapturePercent"
+   NodePosX=3870
+   NodePosY=430
+   NodeGuid=ECD715F6E0324E05A557F0810B0031D7
+   VariableReference=(MemberParent="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",MemberName="CapturePercent")
+   CustomProperties Pin (PinId=2AB8932F4FB746A4A5CE57FD37B0EEAE,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_AntennaForSample 71F3DF2453ED4E40B6BC4C2EDDDD0588,),)
+   CustomProperties Pin (PinId=359322BF475E4F489299095C7B57982E,PinName="CapturePercent",Direction="EGPD_Output",PinType.PinCategory="real",PinType.PinSubCategory="float",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_PackCaptureSnapshot 92FD6748E5CF4B32B2876878373B13C0,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadOwningTeam"
+   NodePosX=3870
+   NodePosY=609
+   NodeGuid=2B3852730FC6434E99C2104E0166E442
+   VariableReference=(MemberParent="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",MemberName="OwningTeam")
+   CustomProperties Pin (PinId=0CDD942C28844B96B79361DE195A263A,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_AntennaForSample 71F3DF2453ED4E40B6BC4C2EDDDD0588,),)
+   CustomProperties Pin (PinId=23034A8FF263420BA41AAB771E43229D,PinName="OwningTeam",Direction="EGPD_Output",PinType.PinCategory="byte",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_OwningTeamInt 63B7A9318E9E49599361C33410901A0D,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_OwningTeamInt"
+   NodePosX=4080
+   NodePosY=609
+   NodeGuid=A653872C0E1B41148DC7F30F93B0E499
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="Conv_ByteToInt")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=6EF52EBDC80741D1B4227C83FE58D122,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=63B7A9318E9E49599361C33410901A0D,PinName="InByte",PinType.PinCategory="byte",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadOwningTeam 23034A8FF263420BA41AAB771E43229D,),)
+   CustomProperties Pin (PinId=437DA4D44D3A4114BC93CBE4C19F873C,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_OwningTeamDouble 21F39DBBD5234BEDB9EFCD99CCC27D70,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_OwningTeamDouble"
+   NodePosX=4240
+   NodePosY=609
+   NodeGuid=2D6AA50E5EF14C73A33E10FF7614F690
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="Conv_IntToDouble")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=1897AB568A7347868FE77735D9608E1C,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=21F39DBBD5234BEDB9EFCD99CCC27D70,PinName="InInt",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_OwningTeamInt 437DA4D44D3A4114BC93CBE4C19F873C,),)
+   CustomProperties Pin (PinId=C1AA3B6A46E64CAFB8C501493F11D129,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_PackCaptureSnapshot 5BE6229DD72F4C15BE1DE0ABF2C022F2,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadCapturingTeam"
+   NodePosX=3870
+   NodePosY=788
+   NodeGuid=5A1D17DE8C16442099E1307C71365757
+   VariableReference=(MemberParent="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",MemberName="CapturingTeam")
+   CustomProperties Pin (PinId=05ED6E52DB92497B9F590897FBEED274,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_AntennaForSample 71F3DF2453ED4E40B6BC4C2EDDDD0588,),)
+   CustomProperties Pin (PinId=7CBDA78D3DA945FAAB302569349878CF,PinName="CapturingTeam",Direction="EGPD_Output",PinType.PinCategory="byte",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CapturingTeamInt 5FFB3D0F9EFE40AF8AEF97C7BE815015,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CapturingTeamInt"
+   NodePosX=4080
+   NodePosY=788
+   NodeGuid=17E642C2EF45480E9A9362CA30420E45
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="Conv_ByteToInt")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=0D9FB1B31C2D4D7AA94A157DC32A2852,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=5FFB3D0F9EFE40AF8AEF97C7BE815015,PinName="InByte",PinType.PinCategory="byte",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadCapturingTeam 7CBDA78D3DA945FAAB302569349878CF,),)
+   CustomProperties Pin (PinId=D842D37664D0440EAECBA0316A0AE2F1,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CapturingTeamDouble B6E4EE6685444D12AD7C97D4DC5EDFAC,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CapturingTeamDouble"
+   NodePosX=4240
+   NodePosY=788
+   NodeGuid=AFE67987F0A24246B0D2C02D391B0659
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="Conv_IntToDouble")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=51FFAB6DDD1B4F729FC1C818CE3D80BB,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=B6E4EE6685444D12AD7C97D4DC5EDFAC,PinName="InInt",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CapturingTeamInt D842D37664D0440EAECBA0316A0AE2F1,),)
+   CustomProperties Pin (PinId=2D2E57330A054FC8A5E406BC8576FDFC,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_PackCaptureSnapshot 0D525757AD134D90AC5296BDEF68F32F,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_SWG_ReadCapturePercentDirection"
+   NodePosX=3870
+   NodePosY=967
+   NodeGuid=2B38B7BC418E40F083087FAC5CF72B32
+   VariableReference=(MemberParent="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",MemberName="CapturePercentDirection")
+   CustomProperties Pin (PinId=CC139653E8C84FB4AFED5B7BE76F82CE,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Squad.SQCaptureZoneComponent'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_AntennaForSample 71F3DF2453ED4E40B6BC4C2EDDDD0588,),)
+   CustomProperties Pin (PinId=4F90817FBF254553B404269F3A68CE31,PinName="CapturePercentDirection",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CaptureDirectionAndValidity 5E9AD1248E3C44E0A868317158B073CF,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CaptureDirectionAndValidity"
+   NodePosX=4080
+   NodePosY=960
+   NodeGuid=AB4333933B9B436FAB7D008D172DA05A
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="Add_IntInt")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=90742CFDCF8546B3AC186166022AA84B,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=5E9AD1248E3C44E0A868317158B073CF,PinName="A",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_ReadCapturePercentDirection 4F90817FBF254553B404269F3A68CE31,),)
+   CustomProperties Pin (PinId=52223067FB1B41EAA46C72D5D525B621,PinName="B",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="1",)
+   CustomProperties Pin (PinId=4C1FD5C67C05471DB2B9369D734FD537,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CapturePercentDirectionDouble CC6E626BB39847FEBEFB761FC84AEDC0,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CapturePercentDirectionDouble"
+   NodePosX=4240
+   NodePosY=967
+   NodeGuid=0736B0134D084553B562590B91917E2A
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="Conv_IntToDouble")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=093035ABA9F74714B41209C134B0DF6E,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=CC6E626BB39847FEBEFB761FC84AEDC0,PinName="InInt",PinType.PinCategory="int",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_CaptureDirectionAndValidity 4C1FD5C67C05471DB2B9369D734FD537,),)
+   CustomProperties Pin (PinId=1AA6F6FC475C4586AB3AF6690BA9CB58,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_PackCaptureSnapshot 0650D190E93A488ABC28459DDDAB69AC,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_SWG_CaptureChanged"
+   NodePosX=4630
+   NodePosY=510
+   NodeGuid=82C3951DC20D481DA43B08D8FF1D07F4
+   FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",MemberName="NotEqualExactly_Vector4Vector4")
+   bDefaultsToPureFunc=True
+   CustomProperties Pin (PinId=357497267CD84202BA4A147141945383,PinName="self",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=True,)
+   CustomProperties Pin (PinId=0AE460C2B8C34F2199FD3F6368DACA10,PinName="A",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector4'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableGet_SWG_StoredCaptureSnapshot 585911A0C5B5487E9C23EA8F96ABB4D8,),)
+   CustomProperties Pin (PinId=5045543C632C461DAA336ED75E92C30D,PinName="B",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector4'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_PackCaptureSnapshot 5ED5C56263AE4DA5AC3FFF85486EECDA,),)
+   CustomProperties Pin (PinId=9D2F88DCBAF64BA4B1B6771B59661844,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SendCaptureOnChange 70560AAEB6CF4B44AB600BC262A3C5F6,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_SWG_SendCaptureOnChange"
+   NodePosX=4860
+   NodePosY=0
+   NodeGuid=F293D48275504FEBA95BD0562AD3FC0C
+   CustomProperties Pin (PinId=439D1A6C6AD847BCAA3339B37C567AAD,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_HasCachedAntenna BDDA5212D19B476B9D5B8E0F7F72AD24,K2Node_VariableSet_SWG_RememberAntenna 0CD202C84B0D4107B05C9ECE52F419DE,),)
+   CustomProperties Pin (PinId=8C3C1B5BE8514E0B9DADD3F78C13E49C,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_VariableSet_SWG_PublishOwnerCaptureSnapshot 2722866C4AD944F188E9F3611E99A50A,),)
+   CustomProperties Pin (PinId=70560AAEB6CF4B44AB600BC262A3C5F6,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,DefaultValue="true",LinkedTo=(K2Node_CallFunction_SWG_CaptureChanged 9D2F88DCBAF64BA4B1B6771B59661844,),)
+   CustomProperties Pin (PinId=1AB09000B23648BCADC4CB2DC7396B1B,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_SWG_PublishOwnerCaptureSnapshot"
+   NodePosX=5100
+   NodePosY=0
+   NodeGuid=4C888A5C08A34E31BF23FFFBFC565DB4
+   VariableReference=(MemberName="ObserverCaptureSnapshot",bSelfContext=True)
+   CustomProperties Pin (PinId=2722866C4AD944F188E9F3611E99A50A,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_IfThenElse_SWG_SendCaptureOnChange 8C3C1B5BE8514E0B9DADD3F78C13E49C,),)
+   CustomProperties Pin (PinId=877E73612B38444CA6E9FB490FD14936,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,)
+   CustomProperties Pin (PinId=F3E1D8098EDE4B6C8F4129E3B36106CB,PinName="ObserverCaptureSnapshot",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector4'",PinType.ContainerType=None,PinType.bIsReference=False,bHidden=False,LinkedTo=(K2Node_CallFunction_SWG_PackCaptureSnapshot 5ED5C56263AE4DA5AC3FFF85486EECDA,),)
+End Object
