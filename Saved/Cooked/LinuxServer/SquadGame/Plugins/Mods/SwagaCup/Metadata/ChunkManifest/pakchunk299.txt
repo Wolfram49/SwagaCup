@@ -1,0 +1,6 @@
+..\Squad\Plugins\Mods\SwagaCup\Saved\Cooked\LinuxServer\SquadGame\Plugins\Mods\SwagaCup\Content\Maps\Assets\BP\BP_L83A1_Smoke_Medic
+..\Squad\Plugins\Mods\SwagaCup\Saved\Cooked\LinuxServer\SquadGame\Plugins\Mods\SwagaCup\Content\Maps\Assets\BP\BP_Proj_L83a1_Med
+..\Squad\Plugins\Mods\SwagaCup\Saved\Cooked\LinuxServer\SquadGame\Plugins\Mods\SwagaCup\Content\Maps\Assets\BP\BP_SWG_C7A2_M203A1_C79A2_UGL_HE
+..\Squad\Plugins\Mods\SwagaCup\Saved\Cooked\LinuxServer\SquadGame\Plugins\Mods\SwagaCup\Content\Maps\Assets\BP\BP_SWG_C7A2_M203A1_C79A2_UGL_Smoke
+..\Squad\Plugins\Mods\SwagaCup\Saved\Cooked\LinuxServer\SquadGame\Plugins\Mods\SwagaCup\Content\Maps\Assets\BP\BP_SWG_Infantry_Ammobag_CAF
+..\Squad\Plugins\Mods\SwagaCup\Saved\Cooked\LinuxServer\SquadGame\Plugins\Mods\SwagaCup\Content\Maps\Assets\BP\P_SmokeHeavyDual_Med

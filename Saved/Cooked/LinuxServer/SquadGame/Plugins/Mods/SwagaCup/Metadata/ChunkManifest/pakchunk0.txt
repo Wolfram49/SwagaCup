@@ -1,0 +1,7 @@
+..\Squad\Plugins\Mods\SwagaCup\Saved\Cooked\LinuxServer\SquadGame\Plugins\Mods\SwagaCup\Content\Maps\6x6\Gameplay_Layers\Depot\Light\SATGraphicsCurve_TemperatureByDaytime
+..\Squad\Plugins\Mods\SwagaCup\Saved\Cooked\LinuxServer\SquadGame\Plugins\Mods\SwagaCup\Content\Maps\6x6\Gameplay_Layers_Data\SWG_6x6_LayerTable
+..\Squad\Plugins\Mods\SwagaCup\Saved\Cooked\LinuxServer\SquadGame\Plugins\Mods\SwagaCup\Content\Maps\6x6\Gameplay_Layers_Data\SWG_Depot_6x6
+..\Squad\Plugins\Mods\SwagaCup\Saved\Cooked\LinuxServer\SquadGame\Plugins\Mods\SwagaCup\Content\Maps\Assets\BP\BP_SWG_M4M203_M150_UGL_HE
+..\Squad\Plugins\Mods\SwagaCup\Saved\Cooked\LinuxServer\SquadGame\Plugins\Mods\SwagaCup\Content\Maps\Assets\BP\BP_SWG_M4M203_M150_UGL_Smoke
+..\Squad\Plugins\Mods\SwagaCup\Saved\Cooked\LinuxServer\SquadGame\Plugins\Mods\SwagaCup\Content\ObserverHUD\Camera\M_ObserverPlayerCamera
+..\Squad\Plugins\Mods\SwagaCup\Saved\Cooked\LinuxServer\SquadGame\Plugins\Mods\SwagaCup\Content\Settings\Gameplay\GameModes\BP_SWG_GameMode_6x6_Backup_ObserverPIE
