@@ -1,8 +1,0 @@
-[CookSettings]
-Version=21F52B9EDD4D456AB1AF381CA172BD28
-LegacyBuildDependencies=true
-ExecutableHashInvalidModule=A:/SquadEditor/SquadEditor/UnrealEngine/Engine/Binaries/Win64/
-CookMode=CookByTheBook
-DLCName=SwagaCup
-BasedOnReleaseVersion=20
-

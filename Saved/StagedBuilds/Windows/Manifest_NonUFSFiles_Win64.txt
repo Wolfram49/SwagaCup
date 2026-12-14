@@ -1,2 +1,0 @@
-SquadGame/Plugins/Mods/SwagaCup/SwagaCup.uplugin	2026-12-06T14:50:56.327Z
-SquadGame/Plugins/SwagaCup.upluginmanifest	2026-12-11T12:21:58.245Z
